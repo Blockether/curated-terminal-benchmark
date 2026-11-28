@@ -8,10 +8,10 @@
 # GitHub keeps the workflow artifact for 7 days. Keep the local copy until the round is sealed.
 [build]
 repo = "Blockether/vis"
-run_id = 46079032876
-commit = "62ab967f5f38187b5e7a90b67f03259e200b082c"
+run_id = 46183876041
+commit = "f21c3f9c79f124edcae353b76c80777594be6d11"
 asset = "vis-agent-linux-arm64.tar.gz"
-sha256 = "dff34574c65ca2c0be5965edff02a457e5213c8306cd1118712d81e44c27a190"
+sha256 = "daabe212412ddd192acdb520442e8eb5f9bddec2822a3a3cb0e8183c8b5379ab"
 
 # A profile sets each switch of one Vis agent:
 #   toggles     engine toggles for --toggles; council.run needs subagents = true (default off)
