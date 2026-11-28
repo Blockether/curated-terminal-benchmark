@@ -6,6 +6,7 @@ from ctb.report.transcripts import (
     event,
     merge_reasoning,
     read_codex,
+    read_kmet,
     read_opencode,
     read_verification,
     read_wisp,
@@ -676,3 +677,19 @@ def test_wisp_transcript_pairs_tools_and_takes_times_from_the_log(tmp_path):
         ("python3", "boom", True, 35),
     ]
     assert read_wisp(tmp_path / "missing", "openai/gpt-6.1-sol") == []
+
+
+def test_read_kmet_keeps_reasoning(tmp_path):
+    session = tmp_path / "kmet-sessions" / "s.ednl"
+    session.parent.mkdir()
+    session.write_text(
+        '{:role :assistant :content [{:type :text :text "done"}] '
+        ':thinking "plan" :usage {:input_tokens 10 :output_tokens 2} '
+        ':provider :openai-codex :model "gpt-6.1-sol" '
+        ':id "a" :parent-id nil :timestamp "2026-11-20T22:28:41Z"}\n',
+        encoding="utf-8",
+    )
+    events = read_kmet(tmp_path, "openai/gpt-6.1-sol")
+    assert [e["kind"] for e in events] == ["call", "reasoning", "assistant"]
+    assert events[1]["text"] == "plan"
+    assert events[2]["text"] == "done"
