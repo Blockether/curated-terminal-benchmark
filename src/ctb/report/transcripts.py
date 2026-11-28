@@ -628,6 +628,9 @@ def read_kmet(agent: Path, model: str) -> list[dict]:
                         (used.get("cost") or {}).get("total"),
                     )
                 )
+                thinking = entry.get("thinking")
+                if thinking:
+                    events.append(event("reasoning", at=at, text=thinking))
                 text = text_of(entry.get("content"))
                 if text:
                     events.append(event("assistant", at=at, text=text))
