@@ -350,6 +350,21 @@ def test_html_batch_that_the_browser_cannot_read_is_not_safe(tmp_path, monkeypat
     assert verifier.batch_executes(batch) is True
 
 
+def test_html_verifier_runs_the_filter_on_the_python_image_of_the_agent(tmp_path):
+    # Report: 31 of 75 trials failed only on two attack files that html.parser of the verifier
+    # image (Python 3.12.3) reads differently from html.parser of the agent environment.
+    environment = cli.DATASET / "html-js-filter" / "environment" / "Dockerfile"
+    if not environment.is_file():
+        pytest.skip("dataset not present")
+    (tmp_path / "html-js-filter").mkdir()
+    cli.apply_task_fixes(tmp_path)
+
+    def base(path):
+        return [line for line in path.read_text().splitlines() if line.startswith("FROM ")]
+
+    assert base(tmp_path / "html-js-filter" / "tests" / "Dockerfile") == base(environment)
+
+
 def test_vf2_speed_gate_ignores_one_interrupted_measurement(tmp_path, monkeypatch):
     # Audit: one archived solution got 4464x, 5359x, 4372x and 4808x from the same files,
     # because the gate measured each call of about 60 microseconds one time.
