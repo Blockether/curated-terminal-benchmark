@@ -15,7 +15,7 @@ from ctb.resources import files_footprint
 KMET = "/installed-agent/kmet"
 STREAM = "kmet.edn"
 # The pinned master commit of github.com/kmetia/kmet-agent.
-COMMIT = "bded17fbf3deaaed907abba358eebfdc9c92f2e2"
+COMMIT = "ab7340a72a0d5420a94053e874c9dde4a48763fd"
 ARCHIVE_NAME = f"kmet-{COMMIT[:8]}-{arch.KMET}.tar.gz"
 # The Codex catalog of kmet has no gpt-6.2-sol yet. This models.edn adds it with the values of
 # the gpt-6.1-sol entry: 6.2 Sol has the same efforts, rates and limits.
