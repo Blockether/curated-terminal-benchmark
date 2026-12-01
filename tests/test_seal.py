@@ -5,6 +5,7 @@ import json
 import pytest
 
 from ctb import arch, cli, credentials, matrix
+from ctb.agents import kmet
 
 
 @pytest.fixture
@@ -90,7 +91,7 @@ def test_run_records_each_trial_once(root, monkeypatch, capsys):
     cli.run(run_args())
     assert "done kmet" in capsys.readouterr().out and len(calls) == 1
     record = json.loads((root / "jobs/r/ctb-runs.json").read_text())
-    assert record[0]["pins"]["kmet"] == cli.KMET_COMMIT and record[0]["parallel"] == 1
+    assert record[0]["pins"]["kmet"] == kmet.COMMIT and record[0]["parallel"] == 1
 
 
 def write_result(root, job, reward):
@@ -152,7 +153,7 @@ def test_rows_read_the_trials_of_a_round_and_skip_job_results(root):
     assert cli.rows(root / "jobs/r") == [
         {
             "agent": "kmet",
-            "model": "openai/gpt-6.1-sol",
+            "model": "openai/gpt-6.2-sol",
             "task": "terminal-bench/html-js-filter",
             "reward": 1.0,
             "error": None,
@@ -167,7 +168,7 @@ def test_summary_counts_the_level_of_a_dataset_task_name(root, capsys):
     write_result(root, "kmet__openai__html-js-filter", 1.0)
     cli.summary(argparse.Namespace(round="r", json=None))
     columns = capsys.readouterr().out.splitlines()[1].split()
-    assert columns[:3] == ["kmet", "openai/gpt-6.1-sol", "1/1"]
+    assert columns[:3] == ["kmet", "openai/gpt-6.2-sol", "1/1"]
     assert sorted(columns[3:5]) == ["0/0", "1/1"]
 
 

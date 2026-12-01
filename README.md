@@ -1,12 +1,12 @@
 # Curated Terminal-Bench
 
 Compare coding agents on 12 CPU-only Terminal-Bench tasks with Harbor.
-New runs use **GPT `gpt-6.1-sol`, medium reasoning**.
+New runs use **GPT `gpt-6.2-sol`, medium reasoning**.
 
-Agents: Codex, OpenCode, Pi, Kmet, Xi, Samizdat, Wisp, Vis solo and Vis team.
+Agents: Codex, OpenCode, Pi, Kmet, Kmet eval-only, Samizdat, Wisp, Vis solo and Vis team. Xi is paused, because it does not use prompt caching yet; it runs only when `--agents` names it.
 Xi runs one-shot prompts on its Codex provider with the ChatGPT subscription login. Its rules allow all tool calls, because a one-shot prompt has no client to answer permission questions. Its trace patch writes each model request and tool call with its time to `xi-trace.jsonl`. The local patches are in `HARNESS-VERSIONS.md`.
 Samizdat and Wisp reach GPT through the host proxy in `src/ctb/proxy.py`. Both speak the Responses wire: the proxy relays their requests and events unchanged and adds only the login and the shared `text.verbosity` when a request does not set it. The proxy log records the provider usage of each request.
-The experiment arms `kmet-eval-only`, `kmet-codemode`, `kmet-shell-only` and `pi-shell-only` select tools with `--tools`. A run without `--agents` skips them too.
+`kmet-eval-only` selects only the eval tool with `--tools eval`. The experiment arm `pi-shell-only` selects only bash with `--tools bash`; a run without `--agents` skips it.
 
 ## Layout
 

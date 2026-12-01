@@ -1,6 +1,5 @@
 """kmet (github.com/kmetia/kmet-agent) in one-shot print mode."""
 
-import hashlib
 import shlex
 from collections.abc import Mapping
 
@@ -10,16 +9,35 @@ from harbor.models.agent.context import AgentContext
 from ctb import arch, credentials
 from ctb.agents.base import EFFORT, CuratedAgent, min_token_seconds
 from ctb.lines import lines
-from ctb.paths import ARTIFACTS, ROOT
+from ctb.paths import ARTIFACTS
 from ctb.resources import files_footprint
 
 KMET = "/installed-agent/kmet"
 STREAM = "kmet.edn"
-# GPT fills the unused optional `tail` of the read tool with 0, and kmet refuses `tail` next to
-# `offset`. The patch reads `tail` 0 as no tail; it changes nothing else.
-PATCHES = ("kmet-read-tail-zero.patch",)
-PATCH_SHA = hashlib.sha256(b"".join((ROOT / "patches" / p).read_bytes() for p in PATCHES))
-ARCHIVE_NAME = f"kmet-b52aa118-{PATCH_SHA.hexdigest()[:8]}-{arch.KMET}.tar.gz"
+# The pinned master commit of github.com/kmetia/kmet-agent.
+COMMIT = "bded17fbf3deaaed907abba358eebfdc9c92f2e2"
+ARCHIVE_NAME = f"kmet-{COMMIT[:8]}-{arch.KMET}.tar.gz"
+# The Codex catalog of kmet has no gpt-6.2-sol yet. This models.edn adds it with the values of
+# the gpt-6.1-sol entry: 6.2 Sol has the same efforts, rates and limits.
+MODELS_EDN = """{:providers
+ {:openai-codex
+  {:models
+   [{:id "gpt-6.2-sol"
+     :name "GPT-6.2 Sol"
+     :api :openai-codex-responses
+     :base-url "https://chatgpt.com/backend-api"
+     :reasoning true
+     :thinking-level-map {:high "high" :low "low" :max "max" :medium "medium"
+                          :minimal "low" :off nil :xhigh "xhigh"}
+     :input [:text :image]
+     :cost {:input 2 :output 10 :cache-read 0.1 :cache-write 2.5}
+     :context-window 500000
+     :max-tokens 128000
+     :compat {:supports-openai-grammar-tools true
+              :supports-tool-search true
+              :supports-additional-tools true
+              :supports-mid-convo-system-messages true}}]}}}
+"""
 
 
 class Kmet(CuratedAgent):
@@ -37,7 +55,10 @@ class Kmet(CuratedAgent):
 
     def secret_files(self) -> dict[str, str]:
         access = credentials.codex_vis(min_token_seconds())
-        return {".kmet/agent/auth.edn": credentials.kmet_auth_edn("openai-codex", access)}
+        return {
+            ".kmet/agent/auth.edn": credentials.kmet_auth_edn("openai-codex", access),
+            ".kmet/agent/models.edn": MODELS_EDN,
+        }
 
     def command(self, instruction: str) -> str:
         model = f"openai-codex/{self.model}"
@@ -91,23 +112,3 @@ class KmetEvalOnly(Kmet):
     @staticmethod
     def name() -> str:
         return "kmet-eval-only"
-
-
-class KmetCodemode(Kmet):
-    """kmet with only the codemode tool selected (`--tools codemode`), everything else as kmet."""
-
-    TOOLS = "codemode"
-
-    @staticmethod
-    def name() -> str:
-        return "kmet-codemode"
-
-
-class KmetShellOnly(Kmet):
-    """kmet with only the bash tool selected (`--tools bash`), everything else as kmet."""
-
-    TOOLS = "bash"
-
-    @staticmethod
-    def name() -> str:
-        return "kmet-shell-only"

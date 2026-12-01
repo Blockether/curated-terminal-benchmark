@@ -11,7 +11,7 @@ from ctb.report import transcripts
 from ctb.report.trials import summarize
 
 
-def agent(model="openai/gpt-6.1-sol") -> Xi:
+def agent(model="openai/gpt-6.2-sol") -> Xi:
     return Xi(logs_dir="/tmp/ctb-test-logs", model_name=model)
 
 
@@ -35,7 +35,7 @@ def test_xi_runs_one_prompt_with_the_benchmark_model():
     instruction = "fix 'this'"
     command = agent().command(instruction)
     assert f"printf %s {shlex.quote(instruction)} | xi prompt" in command
-    assert "--model openai/gpt-6.1-sol --json" in command
+    assert "--model openai/gpt-6.2-sol --json" in command
     assert "CODEX_HOME=$HOME/.codex" in command
     assert "> /logs/agent/xi.json 2> /logs/agent/xi-stderr.log" in command
     assert 'cp -a "$HOME/.config/xi/sessions/." /logs/agent/xi-sessions/' in command
@@ -72,7 +72,7 @@ TRACE = (
 
 
 def test_xi_counts_the_usage_of_every_request(tmp_path):
-    run = Xi(logs_dir=tmp_path, model_name="openai/gpt-6.1-sol")
+    run = Xi(logs_dir=tmp_path, model_name="openai/gpt-6.2-sol")
     (tmp_path / xi.TRACE).write_text(TRACE)
     context = SimpleNamespace(n_input_tokens=None, n_cache_tokens=None, n_output_tokens=None)
     run.populate_context_post_run(context)
@@ -109,7 +109,7 @@ def test_xi_transcript_has_the_calls_and_tool_times_that_the_report_needs(tmp_pa
         {"type": "assistant", "message": {"content": [{"type": "text", "text": "done"}]}},
     ]
     (session / "s.jsonl").write_text("".join(json.dumps(r) + "\n" for r in records))
-    events = transcripts.read_xi(tmp_path, "openai/gpt-6.1-sol")
+    events = transcripts.read_xi(tmp_path, "openai/gpt-6.2-sol")
     assert [e["kind"] for e in events] == ["user", "call", "tool", "call", "assistant"]
     summary = summarize(events)
     assert (summary["provider_calls"], summary["provider_ms"], summary["tool_calls"]) == (2, 80, 1)

@@ -18,7 +18,7 @@ EFFORT = "medium"
 VERBOSITY = "low"
 REASONING_SUMMARY = "auto"
 AGENT_HOME = "/tmp/ctb-home"
-FAMILIES = {"openai": "gpt-6.1-sol"}
+FAMILIES = {"openai": "gpt-6.2-sol"}
 
 
 def min_token_seconds() -> int:
@@ -37,7 +37,7 @@ def proxy_env() -> tuple[str, str]:
 
 
 def split_model(model_name: str | None) -> tuple[str, str]:
-    """Accept only the model of this benchmark: `openai/gpt-6.1-sol`."""
+    """Accept only the model of this benchmark: `openai/gpt-6.2-sol`."""
     family, _, model = (model_name or "").partition("/")
     if FAMILIES.get(family) != model:
         allowed = ", ".join(f"{f}/{m}" for f, m in FAMILIES.items())

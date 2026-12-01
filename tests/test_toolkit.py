@@ -27,7 +27,7 @@ def test_every_agent_wraps_its_harbor_class_with_the_toolkit(name):
 def test_every_agent_command_gets_the_toolkit_path():
     environment = AsyncMock()
     environment.exec.return_value = SimpleNamespace(return_code=0, stdout="", stderr="")
-    kmet = Kmet(logs_dir=Path("/tmp/ctb-test-logs"), model_name="openai/gpt-6.1-sol")
+    kmet = Kmet(logs_dir=Path("/tmp/ctb-test-logs"), model_name="openai/gpt-6.2-sol")
     asyncio.run(kmet.exec_as_agent(environment, command="python3 -V"))
     command = environment.exec.await_args.kwargs["command"]
     assert toolkit.PATH_SETUP + "python3 -V" in command
@@ -149,7 +149,7 @@ def test_real_adapter_run_receives_shared_instruction(name, tmp_path, monkeypatc
     from ctb import credentials
     from ctb.agents import opencode
 
-    instance = harbor_class(AGENTS[name].harbor)(logs_dir=tmp_path, model_name="openai/gpt-6.1-sol")
+    instance = harbor_class(AGENTS[name].harbor)(logs_dir=tmp_path, model_name="openai/gpt-6.2-sol")
     captured = []
 
     def command(instruction):

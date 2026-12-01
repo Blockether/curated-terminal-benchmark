@@ -28,7 +28,7 @@ def test_default_matrix_runs_every_agent_but_the_arms():
         "vis-team",
         "codex",
         "kmet",
-        "xi",
+        "kmet-eval-only",
         "samizdat",
         "wisp",
         "opencode",
@@ -36,14 +36,9 @@ def test_default_matrix_runs_every_agent_but_the_arms():
     ]
 
 
-def test_kmet_eval_only_is_an_experiment_arm():
-    spec = matrix.AGENTS["kmet-eval-only"]
-    assert spec.experiment
-    assert spec.families == ("openai",)
-    assert "kmet-eval-only" not in matrix.DEFAULT_AGENTS.split(",")
-    assert [t.job for t in matrix.trials(["kmet-eval-only"], ["openai"], ["x"])] == [
-        "kmet-eval-only__openai__x"
-    ]
+def test_paused_xi_runs_only_by_name():
+    assert matrix.AGENTS["xi"].paused
+    assert [t.job for t in matrix.trials(["xi"], ["openai"], ["x"])] == ["xi__openai__x"]
 
 
 def test_the_public_agent_list_names_every_harness_and_its_pause():
@@ -81,12 +76,12 @@ def test_curated_tasks_exist_and_need_no_gpu():
 
 
 def test_only_the_two_benchmark_models_are_accepted():
-    assert split_model("openai/gpt-6.1-sol") == ("openai", "gpt-6.1-sol")
+    assert split_model("openai/gpt-6.2-sol") == ("openai", "gpt-6.2-sol")
     with pytest.raises(ValueError):
         split_model("anthropic/claude-sonnet-4-5")
 
 
 def test_active_matrix_is_gpt_only_without_claude_code():
-    assert matrix.MODELS == {"openai": "openai/gpt-6.1-sol"}
+    assert matrix.MODELS == {"openai": "openai/gpt-6.2-sol"}
     assert "claude-code" not in matrix.AGENTS
     assert all(spec.families == ("openai",) for spec in matrix.AGENTS.values())

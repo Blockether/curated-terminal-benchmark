@@ -20,7 +20,7 @@ from ctb.agents.base import EFFORT, VERBOSITY, min_token_seconds, split_model, s
 from ctb.lines import lines
 from ctb.toolkit import Toolkit, shared_instruction
 
-OPENCODE_VERSION = "2.2.5"
+OPENCODE_VERSION = "2.4.3"
 #: OpenCode 2 is published as @opencode/cli; the opencode-ai package stops at 1.x.
 OPENCODE_PACKAGE = "@opencode/cli"
 #: OpenCode keeps a SQLite database and a git snapshot store in XDG_DATA_HOME. Keep them off

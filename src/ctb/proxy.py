@@ -22,7 +22,7 @@ from ctb import credentials
 from ctb.agents.base import REASONING_SUMMARY, VERBOSITY
 
 CODEX_URL = "https://chatgpt.com/backend-api/codex/responses"
-MODELS = ("gpt-6.1-sol",)
+MODELS = ("gpt-6.2-sol",)
 TOKEN_MIN_S = 120
 TIMEOUT_S = 900
 

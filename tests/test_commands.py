@@ -15,7 +15,7 @@ from harbor.models.agent.context import AgentContext
 
 from ctb import arch, cli, credentials
 from ctb.agents import vis
-from ctb.agents.kmet import Kmet, KmetCodemode, KmetEvalOnly, KmetShellOnly
+from ctb.agents.kmet import Kmet, KmetEvalOnly
 from ctb.agents.opencode import (
     LOCAL_DATA,
     OpenCode,
@@ -40,16 +40,16 @@ def agent(cls, model, logs=Path("/tmp/ctb-test-logs")):
 
 
 def test_vis_team_uses_the_gateway_path_with_council_on():
-    team = agent(VisTeam, "openai/gpt-6.1-sol").command("do 'it'")
-    solo = agent(VisSolo, "openai/gpt-6.1-sol").command("x")
+    team = agent(VisTeam, "openai/gpt-6.2-sol").command("do 'it'")
+    solo = agent(VisSolo, "openai/gpt-6.2-sol").command("x")
     assert (
         "--name team --persist --toggles verbosity=low,council=true,subagents=true"
         in team
     )
     assert "--db :memory" not in team
-    assert "openai-codex/gpt-6.1-sol --reasoning-effort medium" in team
+    assert "openai-codex/gpt-6.2-sol --reasoning-effort medium" in team
     assert "--name solo --db :memory --toggles verbosity=low,council=false" in solo
-    assert "openai-codex/gpt-6.1-sol" in solo
+    assert "openai-codex/gpt-6.2-sol" in solo
     assert "--trajectory /logs/agent/trajectory.json --full-trace-json-stream" in solo
     assert "'do '\"'\"'it'\"'\"''" in team
 
@@ -103,18 +103,18 @@ def pinned(tmp_path, monkeypatch):
 
 
 def test_vis_profile_kwarg_sets_every_switch(pinned):
-    lean = VisSolo(logs_dir=Path("/tmp/l"), model_name="openai/gpt-6.1-sol", profile="lean")
+    lean = VisSolo(logs_dir=Path("/tmp/l"), model_name="openai/gpt-6.2-sol", profile="lean")
     command = lean.command("x")
     assert (
         "--name lean --db :memory --toggles verbosity=low,council=false,fold_hints=off" in command
     )
-    assert "--extensions none --model openai-codex/gpt-6.1-sol --reasoning-effort high" in command
+    assert "--extensions none --model openai-codex/gpt-6.2-sol --reasoning-effort high" in command
     config = json.loads(command.split("printf %s ", 1)[1].split(" > ", 1)[0].strip("'"))
     # The overlay replaces a list; it merges only tables.
     assert config["providers"] == [{"id": "openai-codex", "timeout_s": 9}]
-    assert config["default_model"] == "gpt-6.1-sol"
+    assert config["default_model"] == "gpt-6.2-sol"
     with pytest.raises(ValueError, match="Unknown Vis profile 'nope'; use one of lean, solo"):
-        VisSolo(logs_dir=Path("/tmp/l"), model_name="openai/gpt-6.1-sol", profile="nope")
+        VisSolo(logs_dir=Path("/tmp/l"), model_name="openai/gpt-6.2-sol", profile="nope")
 
 
 def test_vis_profile_build_pins_its_own_build(pinned):
@@ -124,7 +124,7 @@ def test_vis_profile_build_pins_its_own_build(pinned):
         + "[profiles.next]\npersist = true\n"
         + f'build = {{ run_id = 43, commit = "{"b" * 40}", sha256 = "c" }}\n'
     )
-    model = "openai/gpt-6.1-sol"
+    model = "openai/gpt-6.2-sol"
     later = VisSolo(logs_dir=Path("/tmp/l"), model_name=model, profile="next")
     assert (later.build["run_id"], later.build["commit"]) == (43, "b" * 40)
     assert later.build["asset"] == build["asset"]
@@ -134,8 +134,8 @@ def test_vis_profile_build_pins_its_own_build(pinned):
 
 
 def test_vis_arms_use_the_task_python_and_keep_the_task_text():
-    team = agent(VisTeam, "openai/gpt-6.1-sol").command("do 'it'")
-    solo = agent(VisSolo, "openai/gpt-6.1-sol").command("x")
+    team = agent(VisTeam, "openai/gpt-6.2-sol").command("do 'it'")
+    solo = agent(VisSolo, "openai/gpt-6.2-sol").command("x")
     for command in (team, solo):
         config = json.loads(command.split("printf %s ", 1)[1].split(" > ", 1)[0].strip("'"))
         assert config["python"]["environment"] == "project"
@@ -158,7 +158,7 @@ def test_vis_instruction_note_goes_after_the_task(pinned):
         vis.SETTINGS.read_text()
         + f"[profiles.noted]\npersist = true\ninstruction_note = {json.dumps(note)}\n"
     )
-    noted = VisSolo(logs_dir=Path("/tmp/l"), model_name="openai/gpt-6.1-sol", profile="noted")
+    noted = VisSolo(logs_dir=Path("/tmp/l"), model_name="openai/gpt-6.2-sol", profile="noted")
     expected = shlex.quote(f"do 'it'\n\n{note}")
     assert f"-- {expected} >" in noted.command("do 'it'")
 
@@ -211,7 +211,7 @@ def test_vis_api_key_provider_gets_the_key_only_in_the_environment(pinned, monke
 
 def test_vis_installs_only_the_pinned_build(pinned):
     _, data = pinned
-    solo = VisSolo(logs_dir=Path("/tmp/l"), model_name="openai/gpt-6.1-sol")
+    solo = VisSolo(logs_dir=Path("/tmp/l"), model_name="openai/gpt-6.2-sol")
     solo.exec_as_root = AsyncMock()
     solo.exec_as_agent = AsyncMock()
     solo._get_system_package_manager = AsyncMock(return_value="apt-get")
@@ -303,11 +303,11 @@ def test_vis_metrics_come_from_the_result_frame(pinned, tmp_path):
     ]
     (tmp_path / "vis-trace.jsonl").write_text("\n".join(map(json.dumps, frames)) + "\n")
     context = AgentContext()
-    agent(VisSolo, "openai/gpt-6.1-sol", tmp_path).populate_context_post_run(context)
+    agent(VisSolo, "openai/gpt-6.2-sol", tmp_path).populate_context_post_run(context)
     assert tokens(context) == (100, 80, 7)
     assert context.cost_usd is None
     metadata = context.metadata["vis"]
-    assert metadata["model"] == "openai/gpt-6.1-sol"
+    assert metadata["model"] == "openai/gpt-6.2-sol"
     assert metadata["profile"] == "solo"
     assert metadata["instruction_note"] is None
     assert metadata["build"] == {"run_id": 7, "commit": "a" * 40, "sha256": pinned[0]["sha256"]}
@@ -377,9 +377,9 @@ def test_run_record_holds_the_engine(tmp_path, monkeypatch):
 
 def test_run_pins_hold_the_version_of_each_harness():
     assert cli.pins()["harnesses"] == {
-        "codex": "0.166.0",
-        "opencode": "2.2.5",
-        "pi": "1.5.0",
+        "codex": "0.172.0",
+        "opencode": "2.4.3",
+        "pi": "1.7.0",
         "xi": "0.6.0",
     }
 
@@ -398,26 +398,32 @@ def test_parallel_run_records_keep_every_record(tmp_path, monkeypatch):
 
 
 def test_kmet_selects_subscription_auth_and_medium_effort():
-    kmet = agent(Kmet, "openai/gpt-6.1-sol").command("x")
-    assert "--model openai-codex/gpt-6.1-sol --thinking medium" in kmet
+    kmet = agent(Kmet, "openai/gpt-6.2-sol").command("x")
+    assert "--model openai-codex/gpt-6.2-sol --thinking medium" in kmet
     assert "KMET_CODING_AGENT_DIR=$HOME/.kmet/agent" in kmet
     assert "--mode edn --session-dir /logs/agent/kmet-sessions" in kmet
 
 
-@pytest.mark.parametrize(
-    ("cls", "name", "tool"),
-    [
-        (KmetEvalOnly, "kmet-eval-only", "eval"),
-        (KmetCodemode, "kmet-codemode", "codemode"),
-        (KmetShellOnly, "kmet-shell-only", "bash"),
-    ],
-)
-def test_kmet_arms_select_only_their_tool(cls, name, tool):
-    kmet = agent(Kmet, "openai/gpt-6.1-sol").command("x")
-    one = agent(cls, "openai/gpt-6.1-sol").command("x")
-    assert cls.name() == name and AGENTS[name].experiment
-    assert f"--tools {tool} " in one
-    assert one.replace(f"--tools {tool} ", "", 1) == kmet
+def test_kmet_models_edn_defines_the_benchmark_model(monkeypatch):
+    # kmet refuses a model that its Codex catalog does not have; models.edn adds it.
+    from edn_format import Keyword, loads
+
+    from ctb import credentials
+    from ctb.matrix import MODELS
+
+    access = credentials.Access("t", 9_999_999_999_000, "acct")
+    monkeypatch.setattr(credentials, "codex_vis", lambda _seconds: access)
+    edn = loads(agent(Kmet, MODELS["openai"]).secret_files()[".kmet/agent/models.edn"])
+    models = edn[Keyword("providers")][Keyword("openai-codex")][Keyword("models")]
+    assert [m[Keyword("id")] for m in models] == [MODELS["openai"].split("/")[1]]
+
+
+def test_kmet_eval_only_selects_only_the_eval_tool():
+    kmet = agent(Kmet, "openai/gpt-6.2-sol").command("x")
+    one = agent(KmetEvalOnly, "openai/gpt-6.2-sol").command("x")
+    assert KmetEvalOnly.name() == "kmet-eval-only"
+    assert "--tools eval " in one
+    assert one.replace("--tools eval ", "", 1) == kmet
 
 
 def test_kmet_eval_only_uses_the_kmet_install_without_harbor_kwargs():
@@ -435,7 +441,7 @@ def test_builtin_agents_get_effort_and_a_pinned_version_as_harbor_kwargs():
         "--ak",
         "reasoning_summary=auto",
         "--ak",
-        "version=0.166.0",
+        "version=0.172.0",
     ]
 
 
@@ -445,18 +451,18 @@ def test_agent_setup_gets_more_time_than_the_harbor_default():
 
 
 def test_opencode_and_pi_use_the_chatgpt_subscription_with_medium_effort():
-    opencode = agent(OpenCode, "openai/gpt-6.1-sol")
+    opencode = agent(OpenCode, "openai/gpt-6.2-sol")
     assert opencode.options.variant == "medium"
-    assert opencode._version == "2.2.5"
+    assert opencode._version == "2.4.3"
     # OpenCode 2 has no --variant flag; the variant follows the model after `#`.
-    assert "--model='openai/gpt-6.1-sol#medium'" in opencode.run_command("x")
+    assert "--model='openai/gpt-6.2-sol#medium'" in opencode.run_command("x")
     pi = Pi(
         logs_dir=Path("/tmp/ctb-test-logs"),
-        model_name="openai/gpt-6.1-sol",
+        model_name="openai/gpt-6.2-sol",
         reasoning_effort="medium",
     )
     assert pi.options.thinking == "medium"
-    assert pi._version == "1.5.0"
+    assert pi._version == "1.7.0"
     assert pi.model_connection.provider == "openai-codex"
     command = harbor_command(Trial(AGENTS["pi"], "openai", "t"), Path("/j"), 0.25)
     assert command[-2:] == ["--ak", "reasoning_effort=medium"]
@@ -464,14 +470,14 @@ def test_opencode_and_pi_use_the_chatgpt_subscription_with_medium_effort():
 
 def test_only_the_gpt_model_runs():
     for cls in (OpenCode, Pi):
-        with pytest.raises(ValueError, match="Use --model openai/gpt-6.1-sol"):
+        with pytest.raises(ValueError, match="Use --model openai/gpt-6.2-sol"):
             agent(cls, "anthropic/claude-opus-5-5")
-    assert "--extension" not in agent(Pi, "openai/gpt-6.1-sol").build_cli_flags()
+    assert "--extension" not in agent(Pi, "openai/gpt-6.2-sol").build_cli_flags()
 
 
 def test_pi_shell_only_selects_only_the_bash_tool():
-    pi = agent(Pi, "openai/gpt-6.1-sol").build_cli_flags()
-    shell_only = agent(PiShellOnly, "openai/gpt-6.1-sol").build_cli_flags()
+    pi = agent(Pi, "openai/gpt-6.2-sol").build_cli_flags()
+    shell_only = agent(PiShellOnly, "openai/gpt-6.2-sol").build_cli_flags()
     assert PiShellOnly.name() == "pi-shell-only"
     assert shell_only == " ".join(part for part in ("--tools bash", pi) if part)
     command = harbor_command(Trial(AGENTS["pi-shell-only"], "openai", "t"), Path("/j"), 0.25)
@@ -480,10 +486,10 @@ def test_pi_shell_only_selects_only_the_bash_tool():
 
 
 def test_opencode_sends_low_gpt_verbosity():
-    gpt = agent(OpenCode, "openai/gpt-6.1-sol")
+    gpt = agent(OpenCode, "openai/gpt-6.2-sol")
     # OpenCode sets GPT verbosity only for gpt-5.x ids, so ctb sends pi's `low` itself.
     assert gpt._opencode_config["provider"] == {
-        "openai": {"models": {"gpt-6.1-sol": {"options": {"textVerbosity": "low"}}}}
+        "openai": {"models": {"gpt-6.2-sol": {"options": {"textVerbosity": "low"}}}}
     }
 
 
@@ -521,7 +527,7 @@ def test_wisp_tokens_include_subagent_sessions(tmp_path):
         (sessions / name / "wisp.run.json").write_text(json.dumps(setup))
         (sessions / name / "wisp.usage").write_text(json.dumps(usage) + "\n")
     context = AgentContext()
-    agent(Wisp, "openai/gpt-6.1-sol", tmp_path).populate_context_post_run(context)
+    agent(Wisp, "openai/gpt-6.2-sol", tmp_path).populate_context_post_run(context)
     assert tokens(context) == (200, 160, 14)
     assert context.metadata["wisp"] == {"requests": 2, "subagents": 1}
 
@@ -533,7 +539,7 @@ def test_kmet_tokens_come_from_completed_native_messages(tmp_path):
         "{:input_tokens 105 :output_tokens 7 :input_tokens_details {:cached_tokens 80 :cache_write_tokens 5}}}}\n"
     )
     context = AgentContext()
-    agent(Kmet, "openai/gpt-6.1-sol", tmp_path).populate_context_post_run(context)
+    agent(Kmet, "openai/gpt-6.2-sol", tmp_path).populate_context_post_run(context)
     assert tokens(context) == (105, 80, 7)
 
 
@@ -566,7 +572,7 @@ def test_opencode_watchdog_reports_a_silent_run_without_a_final_answer_as_a_hang
 
 
 def test_opencode_data_stays_off_the_host_mounted_logs_directory():
-    env = agent(OpenCode, "openai/gpt-6.1-sol").opencode_env()
+    env = agent(OpenCode, "openai/gpt-6.2-sol").opencode_env()
     assert env["XDG_DATA_HOME"] == f"{LOCAL_DATA}/xdg-data"
     assert env["XDG_STATE_HOME"] == f"{LOCAL_DATA}/xdg-state"
     # The pinned OpenCode must not update itself during a run.
@@ -574,7 +580,7 @@ def test_opencode_data_stays_off_the_host_mounted_logs_directory():
 
 
 def test_opencode_installs_the_pinned_opencode_2_package():
-    opencode = agent(OpenCode, "openai/gpt-6.1-sol")
+    opencode = agent(OpenCode, "openai/gpt-6.2-sol")
     commands = []
 
     async def fake_exec(environment, command, env=None, **kwargs):
@@ -583,12 +589,12 @@ def test_opencode_installs_the_pinned_opencode_2_package():
     opencode.ensure_system_dependencies = AsyncMock()
     opencode.exec_as_agent = fake_exec
     asyncio.run(opencode.install(None))
-    assert "npm i -g @opencode/cli@2.2.5 && opencode --version" in commands[0]
+    assert "npm i -g @opencode/cli@2.4.3 && opencode --version" in commands[0]
     assert "opencode-ai" not in commands[0]
 
 
 def test_opencode_setup_writes_its_config_and_database_without_a_login():
-    opencode = agent(OpenCode, "openai/gpt-6.1-sol")
+    opencode = agent(OpenCode, "openai/gpt-6.2-sol")
     calls = []
 
     async def fake_exec(environment, command, env=None, **kwargs):
@@ -608,7 +614,7 @@ def test_opencode_setup_writes_its_config_and_database_without_a_login():
 def test_opencode_run_only_imports_the_login_into_a_clean_database(monkeypatch):
     # The timed run must not write the config again, and a second run after the database of the
     # first run was deleted must start from the clean copy.
-    opencode = agent(OpenCode, "openai/gpt-6.1-sol")
+    opencode = agent(OpenCode, "openai/gpt-6.2-sol")
     commands = []
 
     async def fake_exec(environment, command, env=None, **kwargs):
@@ -632,7 +638,7 @@ def test_opencode_run_only_imports_the_login_into_a_clean_database(monkeypatch):
 def test_opencode_gets_the_instruction_verbatim_on_stdin():
     # OpenCode 2.2.0 reads the words after `--` twice and quotes each one that has a space.
     instruction = '--start\nSay "it\'s" and C:\\x'
-    command = agent(OpenCode, "openai/gpt-6.1-sol").run_command(instruction)
+    command = agent(OpenCode, "openai/gpt-6.2-sol").run_command(instruction)
     pipe = command.split("; ", 1)[1]
     assert pipe.startswith(f"printf '%s' {shlex.quote(instruction)} | opencode run --standalone ")
     assert " -- " not in pipe and "--variant" not in pipe
@@ -680,7 +686,7 @@ def test_kmet_ignores_interleaved_tool_events_for_usage(tmp_path):
         "{:input_tokens 105 :output_tokens 7 :input_tokens_details {:cached_tokens 80}}}}\n"
     )
     context = AgentContext()
-    agent(Kmet, "openai/gpt-6.1-sol", tmp_path).populate_context_post_run(context)
+    agent(Kmet, "openai/gpt-6.2-sol", tmp_path).populate_context_post_run(context)
     assert tokens(context) == (105, 80, 7)
 
 
@@ -690,7 +696,7 @@ def test_kmet_reads_a_message_with_unicode_line_separators(tmp_path):
         "{:input_tokens 105 :output_tokens 7 :input_tokens_details {:cached_tokens 80}}}}\n"
     )
     context = AgentContext()
-    agent(Kmet, "openai/gpt-6.1-sol", tmp_path).populate_context_post_run(context)
+    agent(Kmet, "openai/gpt-6.2-sol", tmp_path).populate_context_post_run(context)
     assert tokens(context) == (105, 80, 7)
 
 
@@ -725,7 +731,7 @@ def test_opencode_tokens_come_from_the_session_export(tmp_path):
     (tmp_path / "opencode").mkdir()
     (tmp_path / "opencode" / "session.json").write_text(json.dumps(exported))
     context = AgentContext()
-    agent(OpenCode, "openai/gpt-6.1-sol", tmp_path).populate_context_post_run(context)
+    agent(OpenCode, "openai/gpt-6.2-sol", tmp_path).populate_context_post_run(context)
     assert tokens(context) == (310, 200, 28)  # Visible output plus reasoning.
     assert context.cost_usd is None
 
@@ -738,7 +744,7 @@ def test_opencode_without_a_session_export_keeps_the_json_line_totals(tmp_path):
         + opencode_finish("stop", used)
     )
     context = AgentContext()
-    agent(OpenCode, "openai/gpt-6.1-sol", tmp_path).populate_context_post_run(context)
+    agent(OpenCode, "openai/gpt-6.2-sol", tmp_path).populate_context_post_run(context)
     assert tokens(context) == (150, 50, 20)
 
 
@@ -772,7 +778,7 @@ def test_task_fixes_skip_a_task_that_the_dataset_does_not_have(tmp_path):
 
 
 def test_vis_unpacks_its_extensions_and_keeps_its_runtime_apart(pinned):
-    command = agent(VisSolo, "openai/gpt-6.1-sol").command("x")
+    command = agent(VisSolo, "openai/gpt-6.2-sol").command("x")
     runtime = "$HOME/.vis-runtime"
     assert (
         "export VIS_HOME=$HOME/.vis && "
@@ -787,7 +793,7 @@ def test_vis_unpacks_its_extensions_and_keeps_its_runtime_apart(pinned):
 
 
 def test_vis_keeps_its_logs_and_exit_status(pinned):
-    command = agent(VisSolo, "openai/gpt-6.1-sol").command("x")
+    command = agent(VisSolo, "openai/gpt-6.2-sol").command("x")
     assert command.endswith(
         "2> /logs/agent/vis-stderr.log; status=$?; "
         "cp -R $HOME/.vis/logs /logs/agent/vis-logs 2>/dev/null; exit $status"
@@ -801,7 +807,7 @@ def test_opencode_deletes_its_login_when_the_login_import_fails(monkeypatch, tmp
 
     monkeypatch.setattr(credentials, "codex_vis", lambda minimum: credentials.Access("A", 1))
     monkeypatch.setattr(module, "stage_files", AsyncMock())
-    opencode = agent(OpenCode, "openai/gpt-6.1-sol", tmp_path)
+    opencode = agent(OpenCode, "openai/gpt-6.2-sol", tmp_path)
     root = []
 
     async def fake_exec(environment, command, env=None, **kwargs):

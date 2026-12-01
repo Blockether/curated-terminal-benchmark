@@ -24,16 +24,16 @@ def samizdat(model, logs=Path("/tmp/ctb-test-logs")):
 
 
 def test_samizdat_reaches_the_model_through_the_proxy(proxy_vars):
-    gpt = samizdat("openai/gpt-6.1-sol").config()
+    gpt = samizdat("openai/gpt-6.2-sol").config()
     assert ':base-url "http://host.containers.internal:5555/v1"' in gpt
-    assert ':model "gpt-6.1-sol"' in gpt and ':reasoning-effort "medium"' in gpt
+    assert ':model "gpt-6.2-sol"' in gpt and ':reasoning-effort "medium"' in gpt
     assert ":type :openai-responses" in gpt and ':text-verbosity "low"' in gpt
     assert ":approval {:mode :yolo}" in gpt and "k3y" not in gpt
-    assert samizdat("openai/gpt-6.1-sol").secret_env() == {"CTB_PROXY_KEY": "k3y"}
+    assert samizdat("openai/gpt-6.2-sol").secret_env() == {"CTB_PROXY_KEY": "k3y"}
 
 
 def test_samizdat_command_runs_one_run_in_the_task_directory(proxy_vars):
-    command = samizdat("openai/gpt-6.1-sol").command("say 'hi'")
+    command = samizdat("openai/gpt-6.2-sol").command("say 'hi'")
     assert "HARNESS_ROOT=$root" in command and "samizdat_drive.py" in command
     assert "--headless" in command
     assert "HARNESS_DB=/logs/agent/samizdat.sqlite3" in command
@@ -47,7 +47,7 @@ def test_samizdat_needs_the_proxy(monkeypatch):
     monkeypatch.delenv("CTB_PROXY_URL", raising=False)
     monkeypatch.delenv("CTB_PROXY_KEY", raising=False)
     with pytest.raises(RuntimeError, match="CTB_PROXY_URL"):
-        samizdat("openai/gpt-6.1-sol").secret_env()
+        samizdat("openai/gpt-6.2-sol").secret_env()
     trial = matrix.Trial(matrix.AGENTS["samizdat"], "openai", "t")
     with pytest.raises(credentials.CredentialError):
         host_env(trial, Path("/tmp"))
@@ -70,7 +70,7 @@ def test_samizdat_tokens_come_from_the_saved_run(tmp_path, proxy_vars):
         json.dumps({"run": {"status": "completed", "usage": usage}})
     )
     context = AgentContext()
-    samizdat("openai/gpt-6.1-sol", tmp_path).populate_context_post_run(context)
+    samizdat("openai/gpt-6.2-sol", tmp_path).populate_context_post_run(context)
     assert (context.n_input_tokens, context.n_cache_tokens, context.n_output_tokens) == (100, 80, 7)
     assert context.metadata == {"samizdat": {"status": "completed", "turns": 3}}
 
@@ -79,9 +79,9 @@ def test_codex_requests_of_one_conversation_share_a_prompt_cache_key():
     def body(*turns):
         messages = [{"role": "system", "content": "sys"}, {"role": "user", "content": "task"}]
         messages += [{"role": "user", "content": t} for t in turns]
-        return codex_body({"model": "gpt-6.1-sol", "messages": messages})
+        return codex_body({"model": "gpt-6.2-sol", "messages": messages})
 
-    other = codex_body({"model": "gpt-6.1-sol", "messages": [{"role": "user", "content": "b"}]})
+    other = codex_body({"model": "gpt-6.2-sol", "messages": [{"role": "user", "content": "b"}]})
     assert body()["prompt_cache_key"] == body("more")["prompt_cache_key"]
     assert body()["prompt_cache_key"] != other["prompt_cache_key"]
 
@@ -89,7 +89,7 @@ def test_codex_requests_of_one_conversation_share_a_prompt_cache_key():
 def test_codex_requests_get_the_gpt_settings_of_every_agent():
     body = codex_body(
         {
-            "model": "gpt-6.1-sol",
+            "model": "gpt-6.2-sol",
             "messages": [{"role": "user", "content": "a"}],
             "reasoning_effort": "medium",
         }
@@ -119,7 +119,7 @@ def test_samizdat_exports_full_turn_text(tmp_path):
 def test_samizdat_uses_the_pinned_build_of_this_cpu(proxy_vars):
     from ctb.agents.samizdat import ARCHIVE_NAME, COMMIT, SAMIZDAT, VERSION
 
-    instance = samizdat("openai/gpt-6.1-sol")
+    instance = samizdat("openai/gpt-6.2-sol")
     assert VERSION == COMMIT[:8]
     assert instance.ARCHIVE.name == ARCHIVE_NAME == f"samizdat-{VERSION}-{arch.GNU}-linux.tar.gz"
     assert SAMIZDAT == f"/installed-agent/samizdat-{VERSION}-{arch.GNU}-linux/samizdat"
@@ -133,7 +133,7 @@ def test_samizdat_installs_runtime_libraries(tmp_path, monkeypatch):
     from ctb.agents.base import CuratedAgent
 
     monkeypatch.setattr(CuratedAgent, "install", AsyncMock())
-    agent = samizdat("openai/gpt-6.1-sol", tmp_path)
+    agent = samizdat("openai/gpt-6.2-sol", tmp_path)
     monkeypatch.setattr(agent, "_get_system_package_manager", AsyncMock(return_value="apt-get"))
     execute = AsyncMock()
     monkeypatch.setattr(agent, "exec_as_root", execute)
@@ -171,7 +171,7 @@ def test_samizdat_tool_times_come_from_the_harness_events(tmp_path):
             (kind, f"2026-11-23T{at}Z"),
         )
     db.commit()
-    events = transcripts.read_samizdat(tmp_path, "openai/gpt-6.1-sol")
+    events = transcripts.read_samizdat(tmp_path, "openai/gpt-6.2-sol")
     db.close()
     [tool] = [e for e in events if e["kind"] == "tool"]
     assert (tool["ms"], tool["ms_source"]) == (43, "derived")

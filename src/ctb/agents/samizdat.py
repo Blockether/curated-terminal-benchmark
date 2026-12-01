@@ -13,12 +13,12 @@ from ctb import arch
 from ctb.agents.base import EFFORT, VERBOSITY, CuratedAgent, proxy_env
 from ctb.paths import ARTIFACTS
 
-# The newest main commit on 21 November 2026; release v0.3.3 is older.
-COMMIT = "daf7a373e1f0164ea3c688c832a849de68620696"
+# The newest main commit on 30 November 2026; release v0.3.3 is older.
+COMMIT = "b9a0ca0e9850e30b542614d89bab551423e4f7c3"
 VERSION = COMMIT[:8]
-# The latest jolt release, which samizdat CI also builds with. Jolt has no arm64 Linux release,
+# The latest jolt release, which samizdat CI also builds with; samizdat needs 0.8.32 or later. Jolt has no arm64 Linux release,
 # so `ctb fetch` builds this tag from source on arm64.
-JOLT_VERSION = "v0.8.28"
+JOLT_VERSION = "v0.8.32"
 ARCHIVE_NAME = f"samizdat-{VERSION}-{arch.GNU}-linux.tar.gz"
 SAMIZDAT = f"/installed-agent/samizdat-{VERSION}-{arch.GNU}-linux/samizdat"
 RUN_LOG = "samizdat-run.json"

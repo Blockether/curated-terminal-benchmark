@@ -7,7 +7,7 @@ from pathlib import Path
 from ctb.agents.base import REASONING_SUMMARY
 from ctb.paths import ROOT
 
-MODELS = {"openai": "openai/gpt-6.1-sol"}
+MODELS = {"openai": "openai/gpt-6.2-sol"}
 
 
 @dataclass(frozen=True)
@@ -38,29 +38,13 @@ AGENTS = {
             ("openai",),
             effort_kwarg=True,
             agent_kwargs=(f"reasoning_summary={REASONING_SUMMARY}",),
-            version="0.166.0",
+            version="0.172.0",
         ),
         AgentSpec("kmet", "ctb.agents.kmet:Kmet", ("openai",)),
-        AgentSpec("xi", "ctb.agents.xi:Xi", ("openai",)),
-        # The same kmet arm with one tool selected: eval, codemode or bash; run it by name.
-        AgentSpec(
-            "kmet-eval-only",
-            "ctb.agents.kmet:KmetEvalOnly",
-            ("openai",),
-            experiment=True,
-        ),
-        AgentSpec(
-            "kmet-codemode",
-            "ctb.agents.kmet:KmetCodemode",
-            ("openai",),
-            experiment=True,
-        ),
-        AgentSpec(
-            "kmet-shell-only",
-            "ctb.agents.kmet:KmetShellOnly",
-            ("openai",),
-            experiment=True,
-        ),
+        # The same kmet arm with only the eval tool selected.
+        AgentSpec("kmet-eval-only", "ctb.agents.kmet:KmetEvalOnly", ("openai",)),
+        # Xi does not use prompt caching yet.
+        AgentSpec("xi", "ctb.agents.xi:Xi", ("openai",), paused=True),
         # Samizdat reaches GPT through the host proxy (ctb.proxy).
         AgentSpec("samizdat", "ctb.agents.samizdat:Samizdat", ("openai",), proxy=True),
         # Wisp cannot refresh a ChatGPT token, so it also uses the host proxy.

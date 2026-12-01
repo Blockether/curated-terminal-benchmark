@@ -16,9 +16,7 @@ from ctb.report.comparison import setup_id
 SELECTION = {
     "codex": tuple(f"gpt-23a3a92/r{n}" for n in range(1, 6)),
     "kmet": tuple(f"kmet-0557d54/r{n}" for n in range(1, 6)),
-    "kmet-codemode": tuple(f"kmet-0557d54/r{n}" for n in range(1, 6)),
     "kmet-eval-only": tuple(f"kmet-0557d54/r{n}" for n in range(1, 6)),
-    "kmet-shell-only": tuple(f"kmet-0557d54/r{n}" for n in range(1, 6)),
     # Round 4 is a repeat: in gpt-23a3a92/r4 one call lost its usage, so the round had no cost.
     "opencode": (
         *(f"gpt-23a3a92/r{n}" for n in (1, 2, 3)),
@@ -632,11 +630,9 @@ AGENTS = {
     "opencode": ("OpenCode", False, "https://github.com/anomalyco/opencode"),
     "pi": ("Pi", False, "https://github.com/earendil-works/pi"),
     "kmet": ("Kmet", False, "https://github.com/kmetia/kmet-agent"),
-    "xi": ("Xi", False, "https://xi-agent.com/"),
-    # Experiment arms: the same Kmet with one tool selected by `--tools`.
+    "xi": ("Xi", True, "https://xi-agent.com/"),
+    # The same Kmet with only the eval tool selected by `--tools`.
     "kmet-eval-only": ("Kmet eval-only", False, "https://github.com/kmetia/kmet-agent"),
-    "kmet-codemode": ("Kmet codemode", False, "https://github.com/kmetia/kmet-agent"),
-    "kmet-shell-only": ("Kmet shell-only", False, "https://github.com/kmetia/kmet-agent"),
     "wisp": ("Wisp", False, "https://github.com/xificurC/wisp"),
     "samizdat": ("Samizdat", False, "https://github.com/samizdat-code/samizdat"),
 }

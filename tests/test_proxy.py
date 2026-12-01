@@ -19,7 +19,7 @@ def test_codex_returns_when_the_response_completes(monkeypatch, terminal):
                 {
                     "type": terminal,
                     "response": {
-                        "model": "gpt-6.1-sol",
+                        "model": "gpt-6.2-sol",
                         "usage": {"input_tokens": 18, "output_tokens": 5},
                     },
                 }
@@ -32,7 +32,7 @@ def test_codex_returns_when_the_response_completes(monkeypatch, terminal):
         proxy.credentials, "codex_vis", lambda _: SimpleNamespace(token="test", account_id="test")
     )
     monkeypatch.setattr(proxy, "_open", lambda *args: nullcontext(events()))
-    reply, usage = proxy.call_codex({"model": "gpt-6.1-sol", "messages": []})
+    reply, usage = proxy.call_codex({"model": "gpt-6.2-sol", "messages": []})
     assert reply["message"]["content"] == "OK"
     assert usage["prompt_tokens"] == 18
     assert usage["completion_tokens"] == 5
@@ -52,7 +52,7 @@ def test_codex_stops_and_reports_terminal_errors(monkeypatch, terminal):
     )
     monkeypatch.setattr(proxy, "_open", lambda *args: nullcontext(events()))
     with pytest.raises(proxy.UpstreamError, match="Failed"):
-        proxy.call_codex({"model": "gpt-6.1-sol", "messages": []})
+        proxy.call_codex({"model": "gpt-6.2-sol", "messages": []})
 
 
 def test_codex_reports_a_stream_that_ends_without_a_response(monkeypatch):
@@ -64,7 +64,7 @@ def test_codex_reports_a_stream_that_ends_without_a_response(monkeypatch):
     )
     monkeypatch.setattr(proxy, "_open", lambda *args: nullcontext(events()))
     with pytest.raises(proxy.UpstreamError, match="without a response") as error:
-        proxy.call_codex({"model": "gpt-6.1-sol", "messages": []})
+        proxy.call_codex({"model": "gpt-6.2-sol", "messages": []})
     assert error.value.status == 502
 
 
@@ -84,7 +84,7 @@ def test_codex_body_keeps_tool_result_images():
             ],
         },
     ]
-    items = proxy.codex_body({"model": "gpt-6.1-sol", "messages": messages})["input"]
+    items = proxy.codex_body({"model": "gpt-6.2-sol", "messages": messages})["input"]
     assert items[0]["content"] == [{"type": "input_text", "text": "Read the score."}]
     assert items[-1]["content"] == [
         {"type": "input_text", "text": "Attached image(s) from tool result:"},
@@ -104,14 +104,14 @@ def test_a_streaming_client_gets_text_tool_calls_and_usage(monkeypatch, tmp_path
     usage = {"prompt_tokens": 10, "completion_tokens": 3, "total_tokens": 13}
     usage["prompt_tokens_details"] = {"cached_tokens": 4}
     reply = {"message": {"role": "assistant", "content": "Hi", "tool_calls": [call]}}
-    reply |= {"finish_reason": "tool_calls", "model": "gpt-6.1-sol"}
+    reply |= {"finish_reason": "tool_calls", "model": "gpt-6.2-sol"}
     monkeypatch.setattr(proxy, "call_codex", lambda req: (dict(reply), usage))
     server = proxy.Proxy(tmp_path / "proxy.jsonl").start()
     try:
         client = OpenAI(api_key=server.key, base_url=f"http://127.0.0.1:{server.port}/v1")
         chunks = list(
             client.chat.completions.create(
-                model="gpt-6.1-sol",
+                model="gpt-6.2-sol",
                 messages=[{"role": "user", "content": "x"}],
                 stream=True,
                 stream_options={"include_usage": True},
@@ -139,7 +139,7 @@ def test_a_responses_client_gets_the_upstream_stream_unchanged(monkeypatch, tmp_
         "response": {
             "id": "resp_1",
             "object": "response",
-            "model": "gpt-6.1-sol",
+            "model": "gpt-6.2-sol",
             "status": "completed",
             "output": [],
             "usage": {
@@ -168,7 +168,7 @@ def test_a_responses_client_gets_the_upstream_stream_unchanged(monkeypatch, tmp_
         client = OpenAI(api_key=server.key, base_url=f"http://127.0.0.1:{server.port}/v1")
         events = list(
             client.responses.create(
-                model="gpt-6.1-sol",
+                model="gpt-6.2-sol",
                 input=[{"type": "message", "role": "user", "content": "x"}],
                 stream=True,
                 store=False,

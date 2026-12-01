@@ -5,6 +5,7 @@ import fcntl
 import hashlib
 import json
 import os
+import re
 import shutil
 import signal
 import statistics
@@ -44,11 +45,9 @@ COMPOSE = ARTIFACTS / "docker-compose"
 # Tracked verifier fixes, copied over the downloaded dataset before each run.
 TASK_FIXES = ROOT / "task-fixes"
 VERIFIER = "ctb.verifier:Verifier"
-# Pinned master commit.
-KMET_REPO, KMET_COMMIT = (
-    "https://github.com/kmetia/kmet-agent.git",
-    "b52aa1186c5f6e3968b15f2bfc23ea59e5851f07",
-)
+KMET_REPO = "https://github.com/kmetia/kmet-agent.git"
+# The kmet libraries in deps.edn. The bb build reads each one from a sibling checkout.
+KMET_LIBRARY = re.compile(r'kmet/([\w-]+)\s+\{:git/url\s+"([^"]+)"\s+:git/sha\s+"([0-9a-f]{40})"\}')
 SAMIZDAT_REPO = "https://github.com/yogthos/samizdat.git"
 # Task containers reach the host proxy here (Podman's name for the host).
 PROXY_HOST = "host.containers.internal"
@@ -85,7 +84,7 @@ def checkout(repo: str, commit: str, name: str) -> Path:
     if not path.is_dir():
         SRC.mkdir(parents=True, exist_ok=True)
         sh(["git", "clone", "-q", repo, str(path)])
-    sh(["git", "fetch", "-q", "origin"], cwd=path)
+    sh(["git", "fetch", "-q", "--tags", "origin"], cwd=path)
     sh(["git", "checkout", "-q", "--force", commit], cwd=path)
     sh(["git", "clean", "-qfd", "-e", "target-linux"], cwd=path)
     return path
@@ -165,8 +164,9 @@ def fetch_toolkit() -> Path:
 def fetch_kmet() -> Path:
     archive = ARTIFACTS / kmet.ARCHIVE_NAME
     if not archive.is_file():
-        path = checkout(KMET_REPO, KMET_COMMIT, "kmet-agent")
-        apply_patches(path, *kmet.PATCHES)
+        path = checkout(KMET_REPO, kmet.COMMIT, "kmet-agent")
+        for name, repo, commit in KMET_LIBRARY.findall((path / "deps.edn").read_text()):
+            checkout(repo, commit, name)
         env = dict(os.environ, PATH=f"{ARTIFACTS / 'tools'}:{os.environ['PATH']}")
         sh(["bb", "dist", arch.KMET], cwd=path, env=env)
         pack(path / "target/dist" / arch.KMET / "kmet", archive, "kmet")
@@ -537,7 +537,7 @@ def pins() -> dict:
             "setup_note_sha256": hashlib.sha256(toolkit.SETUP_NOTE.encode()).hexdigest(),
             "inventory_schema": 1,
         },
-        "kmet": KMET_COMMIT,
+        "kmet": kmet.COMMIT,
         "samizdat": samizdat.COMMIT,
         "jolt": samizdat.JOLT_VERSION,
         "wisp": wisp.COMMIT,

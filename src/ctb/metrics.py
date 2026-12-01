@@ -16,6 +16,7 @@ SUBAGENT_TOOLS = frozenset({"spawn_agent", "task"})
 #: The trials run on subscriptions, so a cost is the API equivalent, not a bill.
 PRICES = {
     "gpt-6.1-sol": (2e-06, 1e-07, 1e-05),
+    "gpt-6.2-sol": (2e-06, 1e-07, 1e-05),
 }
 PHASES = ("environment_setup", "agent_setup", "agent_execution", "verifier")
 

@@ -15,7 +15,7 @@ from ctb.agents.base import EFFORT, agent_home, min_token_seconds, split_model, 
 from ctb.resources import npm_footprint
 from ctb.toolkit import TOOLKIT, Toolkit
 
-PI_VERSION = "1.5.0"
+PI_VERSION = "1.7.0"
 AUTH = ".pi/agent/auth.json"
 
 
