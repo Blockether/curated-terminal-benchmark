@@ -197,13 +197,7 @@ The seal hook checks hashes, evidence coverage and credentials before accepting 
 Stage the transcript manifest with its result seals; keep the referenced evidence available locally.
 Missing files, unsafe links or incomplete scans block the commit.
 
-An audit of the 42 sealed rounds in `results/` found:
-
-- Each seal has a valid digest and no run from a changed checkout. Each run has one trial at a time, the same model, effort and timeout multiplier, and the same toolkit pin. The result hash of each row matches the local result file in the 37 rounds that still have local job files.
-- Each trial records the toolkit inventory of its agent and of its verifier. The two are equal in each trial, and all trials of those 37 rounds have the same inventory. The setup of an agent stops when the installed packages are not the pins.
-- The series of five rounds of the ten other agents have the same checksum for each task, and all of them ran native on arm64.
-- The published Vis row does not have that setup: it is one round (`gpt-vis-solo-057-43a8048`) of Vis 0.5.7, it ran emulated, and it has an older `interleaved-vigenere`. The sealed round `vis-solo-58b9058/r1` has the setup of the other series, but it is one round, not five.
-- All sealed rounds are older than the task fixes from c8fe3ab and the toolkit pins of 3591c6d. Do not compare a new round with them. A comparison needs each agent on the same commit.
+`results/` holds only rounds of `openai/gpt-6.2-sol`. The results of the earlier model are removed; Git history keeps them.
 
 Enable the tracked hook in your checkout after installing dependencies:
 

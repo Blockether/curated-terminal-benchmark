@@ -1,4 +1,5 @@
 import copy
+import json
 import re
 import tempfile
 import unittest
@@ -60,15 +61,27 @@ class PublicReportTests(unittest.TestCase):
 
     def test_an_interrupted_trial_is_replaced_by_its_repeat(self):
         root = Path(__file__).resolve().parents[1]
-        data = p.from_seals(root)
-        (agent, name, task), repeat = next(iter(p.REPLACED.items()))
-        run = p.SELECTION[agent].index(name) + 1
-        [row] = [r for r in data["rows"] if (r["agent"], r["run"], r["task"]) == (agent, run, task)]
-        seal = p.read(root / "results" / (repeat + ".json"))
-        self.assertEqual(row["result_sha256"], seal["rows"][0]["result_sha256"])
+        name = p.SELECTION["codex"][0]
+        seal = p.read(root / "results" / (name + ".json"))
+        [row] = [r for r in seal["rows"] if r["agent"] == "codex"][:1]
+        task = row["task"].removeprefix("terminal-bench/")
+        repeat = {**copy.deepcopy(seal), "round": "repeat"}
+        repeat["rows"] = [{**row, "result_sha256": "e" * 64}]
+        row["error"] = "RuntimeError"
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            for body in (seal, repeat):
+                body["digest"] = p.digest(body)
+                path = out / "results" / (body["round"] + ".json")
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(json.dumps(body))
+            with mock.patch.dict(p.REPLACED, {("codex", name, task): "repeat"}):
+                data = p.from_seals(out)
+        [new] = [r for r in data["rows"] if (r["agent"], r["run"], r["task"]) == ("codex", 1, task)]
+        self.assertEqual(new["result_sha256"], "e" * 64)
         self.assertEqual(
-            data["sources"][agent][run - 1]["replaced"],
-            [{"task": task, "round": repeat, "seal_sha256": seal["digest"]}],
+            data["sources"]["codex"][0]["replaced"],
+            [{"task": task, "round": "repeat", "seal_sha256": repeat["digest"]}],
         )
 
     def test_render_has_real_results_and_no_external_requests(self):
@@ -120,10 +133,10 @@ class PublicReportTests(unittest.TestCase):
     def test_head_marks_the_agents_with_an_emulated_round(self):
         for agent, sources in self.data["sources"].items():
             for source in sources:
-                source["emulated"] = agent == "vis-solo"
+                source["emulated"] = agent == "pi"
         text = p.render(self.data, self.metrics).decode()
         self.assertIn(f"{p.NATIVE} {p.RERUN}", text)
-        self.assertIn(">Vis</a>*", text)
+        self.assertIn(">Pi</a>*", text)
         self.assertNotIn(">Codex</a>*", text)
         self.assertNotIn("Rosetta", text)
 

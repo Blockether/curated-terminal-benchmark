@@ -12,39 +12,17 @@ from pathlib import Path
 from ctb.report import render as layout
 from ctb.report.comparison import setup_id
 
+#: The model of every published trial, at medium reasoning.
+MODEL = "openai/gpt-6.2-sol"
 #: The sealed rounds of each agent, in order: round 1 first. Each round has every task once.
+#: Add a round here only after it is sealed.
+RUN, ROUNDS = "gpt-7613e59", 1
 SELECTION = {
-    "codex": tuple(f"gpt-23a3a92/r{n}" for n in range(1, 6)),
-    "kmet": tuple(f"kmet-0557d54/r{n}" for n in range(1, 6)),
-    "kmet-eval-only": tuple(f"kmet-0557d54/r{n}" for n in range(1, 6)),
-    # Round 4 is a repeat: in gpt-23a3a92/r4 one call lost its usage, so the round had no cost.
-    "opencode": (
-        *(f"gpt-23a3a92/r{n}" for n in (1, 2, 3)),
-        "opencode-0557d54/r1",
-        "gpt-23a3a92/r5",
-    ),
-    "pi": tuple(f"gpt-23a3a92/r{n}" for n in range(1, 6)),
-    "samizdat": tuple(f"samizdat-da4c221/r{n}" for n in range(1, 6)),
-    "vis-solo": ("gpt-vis-solo-057-43a8048",),
-    "wisp": tuple(f"gpt-wisp-5818f6d/r{n}" for n in range(1, 6)),
-    "xi": tuple(f"xi-93f57e6/r{n}" for n in range(1, 6)),
+    a: tuple(f"{RUN}/r{n}" for n in range(1, ROUNDS + 1)) for a in ("codex", "opencode", "pi")
 }
 #: Trials that infrastructure interrupted, repeated alone with the same harness commit:
 #: (agent, round, task) -> the round of the repeat. The repeat must have the same setup.
-REPLACED = {
-    # The provider connection failed (TLS bad_record_mac) and Kmet did not retry.
-    ("kmet-eval-only", "kmet-0557d54/r2", "interleaved-vigenere"): "kmet-retry-0557d54/r1",
-    # The Codex backend failed (TLS handshake EPROTO or server_is_overloaded) and Xi did not retry.
-    ("xi", "xi-93f57e6/r2", "kv-live-surgery"): "xi-retry-93f57e6/r2",
-    ("xi", "xi-93f57e6/r2", "photonic-waveguide-routing"): "xi-retry-93f57e6/r1",
-    ("xi", "xi-93f57e6/r4", "react-lead-form"): "xi-retry-93f57e6/r3",
-    ("xi", "xi-93f57e6/r4", "vf2-speedup-networkx"): "xi-retry-93f57e6/r5",
-    ("xi", "xi-93f57e6/r5", "bun-sourcemap-leak"): "xi-retry-93f57e6/r1",
-    ("xi", "xi-93f57e6/r5", "kv-live-surgery"): "xi-retry-93f57e6/r3",
-    ("xi", "xi-93f57e6/r5", "vf2-speedup-networkx"): "xi-retry-93f57e6/r6",
-    # The verifier of the task timed out after its 60 s limit and wrote no result.
-    ("samizdat", "samizdat-da4c221/r1", "music-harmony"): "samizdat-retry-da4c221/r1",
-}
+REPLACED = {}
 TASKS = (
     "bun-sourcemap-leak",
     "html-js-filter",
@@ -232,7 +210,7 @@ def from_seals(root):
             }
         )
         for _, row in trials:
-            require(row["model"] == "openai/gpt-6.1-sol")
+            require(row["model"] == MODEL)
             require(type(row["reward"]) in (int, float, type(None)))
             require(row["reward"] in (None, 0, 1))
             task = row["task"]
@@ -595,7 +573,7 @@ def public_trials(data, metrics):
                 "id": r["result_sha256"],
                 "task_checksum": m["task_checksum"],
                 "setup": m["setup"],
-                "model": "openai/gpt-6.1-sol",
+                "model": MODEL,
                 "round": next(
                     (x["round"] for x in source["replaced"] if x["task"] == r["task"]),
                     source["round"],
@@ -676,7 +654,7 @@ def description():
     names = agent_names()
     return (
         f"{', '.join(names[:-1])} and {names[-1]} on {len(TASKS)} CPU-only Terminal-Bench 4.0 "
-        "tasks with GPT-6.1-sol: pass rates, cost, tokens, run time and sanitized transcripts."
+        "tasks with GPT-6.2-sol: pass rates, cost, tokens, run time and sanitized transcripts."
     )
 
 
@@ -689,7 +667,7 @@ def head(data):
     # An agent with an emulated round gets a mark: its rounds will run again natively.
     rerun = {agent_key(a) for a, s in data["sources"].items() if any(r["emulated"] for r in s)}
     note = NATIVE + (f" {RERUN}" if rerun else "")
-    return head_html(versions, len(TASKS), "GPT-6.1-sol with medium reasoning", note, rerun)
+    return head_html(versions, len(TASKS), "GPT-6.2-sol with medium reasoning", note, rerun)
 
 
 def local_head(trials):

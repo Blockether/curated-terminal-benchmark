@@ -54,48 +54,24 @@ more than one round, the page shows a Mean tab first: the mean ± the sample sta
 the values per round, and the passes per task. Then it shows one tab for each round. The URL keeps
 the selected tab (`view=round-2`) and the General or Normalized tab (`tab=normalized`).
 
-The comparison selects 12 tasks for each of eight agents: Vis (solo, v0.5.7), Codex, OpenCode, Pi,
-Wisp, Kmet, Xi and Samizdat. Codex, OpenCode and Pi have the five rounds of run `gpt-23a3a92` (`gpt-23a3a92/r1` to
-`r5`), natively on arm64. Wisp (pin `9cddabc`) has the five rounds of run `gpt-wisp-5818f6d`
-(`gpt-wisp-5818f6d/r1` to `r5`), natively on arm64. In round 3 the OpenCode trial of kv-live-surgery is a repeat on harness
-`3cafc66`, which changed only the report and the Kmet arms: the first attempt exited with an error and
-recorded no cost. A source lists each harness commit of its agent. Each trial gets the setup of the
-last run record of its agent that started before the trial. OpenCode round 4 is the repeat round `opencode-0557d54/r1`: in `gpt-23a3a92/r4`, a WebSocket close
-(code 1012) left one call of vf2-speedup-networkx without usage, so that round had no cost. Kmet (pin
-`b52aa11`) and its arm `kmet-eval-only` have the five rounds of run
-`kmet-0557d54`, natively on arm64, with the local patch for the `tail` 0 refusal of the read tool. The arm
-shows as a separate agent. The codemode and bash-only arms are removed from the comparison. They replace the rounds `gpt-kmet-2-16bbdc8`, `kmet-tools-3cafc66/r1` and
-`kmet-89fa382`. Vis has one round. Each published trial must have each compared value: cost, tokens,
-calls, tool calls, tool errors and times. The publication refuses a trial without one of them and names it.
-One trial is a repeat: the `kmet-eval-only` trial of interleaved-vigenere in `kmet-0557d54/r2` comes from
-`kmet-retry-0557d54/r1` at the same harness commit. The provider connection failed (TLS `bad_record_mac`)
-and Kmet did not retry. `public_report.REPLACED` names the repeat. The report accepts a repeat only for a trial
-with an error and with the same task checksum, agent version and setup. Other trials are not substituted.
-Xi 0.6.0 has the five rounds of run `xi-93f57e6`, natively on arm64, with the shared GPT settings and the
-local trace patch. In seven Xi trials the Codex backend failed (TLS handshake `EPROTO` or
-`server_is_overloaded`) and Xi did not retry: kv-live-surgery and photonic-waveguide-routing in round 2,
-react-lead-form and vf2-speedup-networkx in round 4, and bun-sourcemap-leak, kv-live-surgery and
-vf2-speedup-networkx in round 5. Each was repeated at the same harness commit until one attempt had no
-provider failure, in the repeat rounds `xi-retry-93f57e6/r1` to `r6`. A round has each task once. Repeats that
-failed again stay sealed but are not selected. In the five main rounds, 7 of 1958 model requests failed,
-and Xi ends a session on the first failed request. The comparison thus measures how Xi
-solves the tasks over a working connection, not how it handles provider failures.
-Samizdat (commit `daf7a373`, jolt v0.8.28) has the five rounds of run `samizdat-da4c221`, natively on
-arm64, on the Responses wire. jolt limits its heap to 25% of the container memory by default. In the
-4 GB tasks of the first run, `samizdat-5f7010e/r1`, this 1 GiB limit ran out in the model call of turn 4
-to 7. That round is not sealed. The adapter now sets `JOLT_MAX_HEAP=2g` in every task, the limit that
-the 8 GB tasks had. In one trial, music-harmony in round 1, the verifier timed out after its 60 s limit
-and wrote no result. It was repeated at the same harness commit in the repeat round
-`samizdat-retry-da4c221/r1`.
-The Wisp rounds `gpt-wisp-5818f6d` replace the single rounds `gpt-wisp-ab49003` and `gpt-wisp-62106d1`.
-In `gpt-wisp-62106d1`, the proxy did not send `load_image` images to the model, and the `wisp` command for
-subagents was not on PATH. Subagent tokens are part of the Wisp cost.
-The first Kmet round is not sealed because an untracked file made its run record dirty. A seal proves
-that recorded hashes did not change, not fairness or correctness. The rounds ran in a Podman VM
-on an Apple Silicon Mac: a MacBook Pro with Apple M4 Max (14 cores, 36 GB) and a VM with 12 CPUs and
-24 GiB. The Vis round ran the linux/amd64 tasks under Rosetta emulation. A run record without an engine
-predates native runs and counts as emulated. The page says that the agents ran natively and marks an
-agent with an emulated round with `*`: its rounds will run again natively. New rounds on that host need `--allow-emulation`.
+All published trials use `openai/gpt-6.2-sol` with medium reasoning (`public_report.MODEL`).
+The publication refuses a trial of another model. The comparison selects 12 tasks for Codex,
+OpenCode and Pi, from the run `gpt-7613e59` (`gpt-7613e59/r1` to `r5`), natively on arm64.
+Add a round to `public_report.ROUNDS` only after it is sealed. The other agents join when they have
+sealed rounds of the same model. The results of the earlier model (gpt-6.1-sol) are removed from
+`results/` and from the page. Git history keeps them.
+
+A source lists each harness commit of its agent. Each trial gets the setup of the last run record of
+its agent that started before the trial. Each published trial must have each compared value: cost,
+tokens, calls, tool calls, tool errors and times. The publication refuses a trial without one of
+them and names it. `public_report.REPLACED` names a trial that infrastructure interrupted and its
+repeat round. The report accepts a repeat only for a trial with an error and with the same task
+checksum, agent version and setup. Other trials are not substituted.
+
+A seal proves that recorded hashes did not change, not fairness or correctness. The rounds run in
+a Podman VM on an Apple Silicon Mac: a MacBook Pro with Apple M4 Max (14 cores, 36 GB) and a VM
+with 12 CPUs and 24 GiB. A run record without an engine counts as emulated. The page marks an
+agent with an emulated round with `*`. New rounds on a host of another CPU need `--allow-emulation`.
 
 `results/*-transcripts-seal.json` contains local evidence paths and hashes, not file contents.
 Each round is audited and committed separately within the same expansion budget. No evidence

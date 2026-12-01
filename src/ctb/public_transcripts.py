@@ -313,7 +313,7 @@ def export(root, out):
         result_path = root / source["result"]
         report.require(content_hash(result_path.read_bytes()) == row["result_sha256"])
         events = transcripts.read_events(
-            transcripts.harness(row["agent"]), result_path.parent / "agent", "openai/gpt-6.1-sol"
+            transcripts.harness(row["agent"]), result_path.parent / "agent", report.MODEL
         )
         if not events:
             result = report.read(result_path)
