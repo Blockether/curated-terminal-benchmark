@@ -3,36 +3,63 @@
   "sources": {
     "codex": [
       {
-        "round": "gpt-7613e59/r1",
-        "seal_sha256": "63569171c86eb101c1d1b4ce44fac94f3667c00194ae9faf98d1b7af1657abeb",
+        "round": "codex-46f9b5b/r1",
+        "seal_sha256": "5fbf61d3a1bee2033556dc4a714bbb823f4d7eb4c70cee1e24b46a37e075c765",
         "harness_commits": [
-          "7613e5901a84152d92c7460eb993c603b127a9f2"
+          "46f9b5b2695930ca8ccd7078d687d469a5c64957"
         ],
         "agent_version": "0.172.0",
         "emulated": false,
         "replaced": []
-      }
-    ],
-    "opencode": [
+      },
       {
-        "round": "gpt-7613e59/r1",
-        "seal_sha256": "63569171c86eb101c1d1b4ce44fac94f3667c00194ae9faf98d1b7af1657abeb",
+        "round": "codex-46f9b5b/r2",
+        "seal_sha256": "799b8ba174cb59186b028421310c9b7017a4123e0500866a977e95d22a7086ea",
         "harness_commits": [
-          "7613e5901a84152d92c7460eb993c603b127a9f2"
+          "46f9b5b2695930ca8ccd7078d687d469a5c64957"
         ],
-        "agent_version": "2.4.3",
+        "agent_version": "0.172.0",
         "emulated": false,
         "replaced": []
-      }
-    ],
-    "pi": [
+      },
       {
-        "round": "gpt-7613e59/r1",
-        "seal_sha256": "63569171c86eb101c1d1b4ce44fac94f3667c00194ae9faf98d1b7af1657abeb",
+        "round": "codex-46f9b5b/r3",
+        "seal_sha256": "4cccd448b5050c7c738f97d429e356f91abc1bbc180d60b53791a48c44362761",
         "harness_commits": [
-          "7613e5901a84152d92c7460eb993c603b127a9f2"
+          "46f9b5b2695930ca8ccd7078d687d469a5c64957"
         ],
-        "agent_version": "1.7.0",
+        "agent_version": "0.172.0",
+        "emulated": false,
+        "replaced": [
+          {
+            "task": "mvcc-lsm-compaction",
+            "round": "codex-retry-46f9b5b/r1",
+            "seal_sha256": "9514049ddeeecc5854472a518a6b74c7cfa31b5addfeb2323ac766a67dc946a3"
+          },
+          {
+            "task": "vf2-speedup-networkx",
+            "round": "codex-retry-46f9b5b/r1",
+            "seal_sha256": "9514049ddeeecc5854472a518a6b74c7cfa31b5addfeb2323ac766a67dc946a3"
+          }
+        ]
+      },
+      {
+        "round": "codex-46f9b5b/r4",
+        "seal_sha256": "1ce9e70fb3d81be2785ebcad72f7f412ef08ee233711be4228a251d4bf75bffc",
+        "harness_commits": [
+          "46f9b5b2695930ca8ccd7078d687d469a5c64957"
+        ],
+        "agent_version": "0.172.0",
+        "emulated": false,
+        "replaced": []
+      },
+      {
+        "round": "codex-46f9b5b/r5",
+        "seal_sha256": "4393fc314c4643543c174c538b01fd9cd7022c3cc9387214f05f402537d594d8",
+        "harness_commits": [
+          "46f9b5b2695930ca8ccd7078d687d469a5c64957"
+        ],
+        "agent_version": "0.172.0",
         "emulated": false,
         "replaced": []
       }
@@ -43,9 +70,9 @@
       "agent": "codex",
       "run": 1,
       "task": "bun-sourcemap-leak",
-      "passed": false,
+      "passed": true,
       "error": null,
-      "result_sha256": "cea1591f6700edf8d4707bc9817f1e6b26c94890b5ea571b3f00ebf25975f6b8"
+      "result_sha256": "8013a3204f2af9add55da3fa5a331136d2d9e1baa2b671f6371a6a49acfa8887"
     },
     {
       "agent": "codex",
@@ -53,7 +80,7 @@
       "task": "html-js-filter",
       "passed": true,
       "error": null,
-      "result_sha256": "46d2650bd9b98e2a367e0f3577e2a53d28acc04808d3cebbb7fa902433283ef2"
+      "result_sha256": "f7dde6a713f3ce3213c5aa2db8e3215575cb5b1acb1e6a81268adb5836e2609b"
     },
     {
       "agent": "codex",
@@ -61,7 +88,7 @@
       "task": "interleaved-vigenere",
       "passed": true,
       "error": null,
-      "result_sha256": "b32a99d6b52c542b30f92c21d01b6ffb15c58dc7dabe6b92ac01a99012c19b03"
+      "result_sha256": "8ff96a9bbc260f9e49fbb38e201f6c2b0f3e1e50abf48d9e5563e52f16825eb9"
     },
     {
       "agent": "codex",
@@ -69,7 +96,7 @@
       "task": "kv-live-surgery",
       "passed": true,
       "error": null,
-      "result_sha256": "7165269360f4c5c0e7334f7cdeffe8b0b067dd8f15942df10c31a3714baf9075"
+      "result_sha256": "6236539e033b3fd176a00c945db8f5757ed5608dc2fb1995a1eb8e5f39b8cd5a"
     },
     {
       "agent": "codex",
@@ -77,7 +104,7 @@
       "task": "music-harmony",
       "passed": true,
       "error": null,
-      "result_sha256": "0aa375f859dad6920651b880b27aed39c7fe01bd74992f173445e983617048fc"
+      "result_sha256": "133448415a94ae2d680b6b8ed7e09771c84142ba7b413a97d845ea9fd252c601"
     },
     {
       "agent": "codex",
@@ -85,7 +112,7 @@
       "task": "mvcc-lsm-compaction",
       "passed": true,
       "error": null,
-      "result_sha256": "f3488f5fa2e15a81ad77550e968499cbc98dbc4cf9977bc1d35c6793a071d2dc"
+      "result_sha256": "999313e01929a817db5beaf6c1dc5b5dc22ad165cfc154d412a463d7a7855e76"
     },
     {
       "agent": "codex",
@@ -93,7 +120,7 @@
       "task": "payments-pipeline-fix",
       "passed": true,
       "error": null,
-      "result_sha256": "b36fb516c2f2b77572a9054b16a121cf72165c7db2ec72e5d56d1e6a93e63600"
+      "result_sha256": "830d2d1d58a2fdf12e71ec46693e87866e34ee11f1eee1ae40a33b81deb383ba"
     },
     {
       "agent": "codex",
@@ -101,7 +128,7 @@
       "task": "photonic-waveguide-routing",
       "passed": true,
       "error": null,
-      "result_sha256": "ceb2dc3e9a9276ed3bd007a6f25d8d2bc2f6540a8d9e33533fff76aa8e27fba6"
+      "result_sha256": "023515a7995186a4e3989fccfeff38593a3b113e50961dee30f43245b16314d4"
     },
     {
       "agent": "codex",
@@ -109,7 +136,7 @@
       "task": "react-lead-form",
       "passed": true,
       "error": null,
-      "result_sha256": "007265d92a9eec823e2e4d15c82d4d8b08c8d12e7917d3e1f989dc71983c6e4d"
+      "result_sha256": "e1d652f5a758879bad2738afbc0ec971c58db5ecd2f9812507f162d328a16fe7"
     },
     {
       "agent": "codex",
@@ -117,7 +144,7 @@
       "task": "session-window-debug",
       "passed": true,
       "error": null,
-      "result_sha256": "474a0413a63d07140ff66c656bc578e410bb7fc5bd458a37adc2a649be0a8769"
+      "result_sha256": "e778f9908d5cd9521f3796fa8e5666bf8c998f7c0d6e8b7dade289185bc22d58"
     },
     {
       "agent": "codex",
@@ -125,7 +152,7 @@
       "task": "vf2-speedup-networkx",
       "passed": true,
       "error": null,
-      "result_sha256": "18ea7731e574157cfbeae9254bf68c4196ddce8de23c104fc0dad5bf54b58f7e"
+      "result_sha256": "6315aa186298504cc653fe2e32bb2a8d36869dcf61e3f6003e7c6299097d4922"
     },
     {
       "agent": "codex",
@@ -133,199 +160,391 @@
       "task": "wal-recovery-ordering",
       "passed": true,
       "error": null,
-      "result_sha256": "79f6bbef583dfd032b2b480627909f21f778c64ddf914ef3977d0802a6405eed"
+      "result_sha256": "1e9802ccba6c7bc55a36101aaae84e587c74ef27670b742f8ae3556a6b0ea4cc"
     },
     {
-      "agent": "opencode",
-      "run": 1,
+      "agent": "codex",
+      "run": 2,
       "task": "bun-sourcemap-leak",
       "passed": true,
       "error": null,
-      "result_sha256": "00434f331af206164396485101bdf5ecc22b1463bc3a8bdf0df9398f48f8eecc"
+      "result_sha256": "dbe7f5454f4faa67a0a7637c52b5e15ba5a158659af77e5016c48afab1a92a74"
     },
     {
-      "agent": "opencode",
-      "run": 1,
+      "agent": "codex",
+      "run": 2,
       "task": "html-js-filter",
       "passed": true,
       "error": null,
-      "result_sha256": "45268d1fdb9381f898c0166749af76e45072b7cb8390aa3e1673c72f51ae60c6"
+      "result_sha256": "626cba928d40d996a5d14db1fc5e5f4ec9c7318d847cd443d5450cef49041e0a"
     },
     {
-      "agent": "opencode",
-      "run": 1,
+      "agent": "codex",
+      "run": 2,
       "task": "interleaved-vigenere",
       "passed": true,
       "error": null,
-      "result_sha256": "3829514893f7247e6f842abc636dd002c30de16edae575555dc64d6a8a5d8148"
+      "result_sha256": "9b298b358633ff9c69ca003cb69cdef297a999159b8efe10c713d2c5bf038c38"
     },
     {
-      "agent": "opencode",
-      "run": 1,
+      "agent": "codex",
+      "run": 2,
       "task": "kv-live-surgery",
-      "passed": true,
+      "passed": false,
       "error": null,
-      "result_sha256": "663f3a44f0ee4fbfcdc7b7b0774b8a94e1191fb056d6ba311bbd6628f15b38dd"
+      "result_sha256": "4d44c5f4d6ee3b41d25455db08e2ed8102728217671acab441b35b394a10a2e1"
     },
     {
-      "agent": "opencode",
-      "run": 1,
+      "agent": "codex",
+      "run": 2,
       "task": "music-harmony",
       "passed": true,
       "error": null,
-      "result_sha256": "c47c5276a3f8cd3d55895c3c7c581cc1bde817ad1485eec8922dd340b30455b3"
+      "result_sha256": "6d143ea5f09c2a964db4235118483d2b9e945a0bea7515c6f6e36e3bda56ff1e"
     },
     {
-      "agent": "opencode",
-      "run": 1,
+      "agent": "codex",
+      "run": 2,
       "task": "mvcc-lsm-compaction",
       "passed": true,
       "error": null,
-      "result_sha256": "bbf6c3d4c7963bf93388f70c19e2508a61763bef27969f744c27590aa4eb9950"
+      "result_sha256": "d63010b7d7c2170fb71bd908f104a8b07a344873b1287752d3119d2c0cccaa4a"
     },
     {
-      "agent": "opencode",
-      "run": 1,
+      "agent": "codex",
+      "run": 2,
       "task": "payments-pipeline-fix",
       "passed": true,
       "error": null,
-      "result_sha256": "d6bb81e82ada5b7097fe1247c65c677372d8a8ad62cab547f49963ff804c7298"
+      "result_sha256": "3dbc94f4f5c7c8d88f67923e72e89f2ee2a744e651a0c8a37b58f3ec465583e5"
     },
     {
-      "agent": "opencode",
-      "run": 1,
+      "agent": "codex",
+      "run": 2,
       "task": "photonic-waveguide-routing",
       "passed": true,
       "error": null,
-      "result_sha256": "a58dfe739ffdf8cd0491b632a3d2e92e92faeacc896247f2e7b78e685da849bc"
+      "result_sha256": "d4ba94ce62845976beac4366ae0fb22d8b2706ab2ff488c746367a5873e3790a"
     },
     {
-      "agent": "opencode",
-      "run": 1,
+      "agent": "codex",
+      "run": 2,
       "task": "react-lead-form",
       "passed": true,
       "error": null,
-      "result_sha256": "698b7e081b7a8277565c099404950245d61441826db75664b251bb690b31f42e"
+      "result_sha256": "1753e64d595a49279a78c7e276f16cecdcbbb18e8fbaf0d1afe1567d793c015f"
     },
     {
-      "agent": "opencode",
-      "run": 1,
+      "agent": "codex",
+      "run": 2,
       "task": "session-window-debug",
       "passed": true,
       "error": null,
-      "result_sha256": "8f9400371ed580f75869210573327d711cdbcc3a076ff80936974321be242e0f"
+      "result_sha256": "7a029a91118c3ffcb472f505242cb2b6d09f4d85829697c8e7d4baa08ad70b9e"
     },
     {
-      "agent": "opencode",
-      "run": 1,
+      "agent": "codex",
+      "run": 2,
       "task": "vf2-speedup-networkx",
-      "passed": false,
+      "passed": true,
       "error": null,
-      "result_sha256": "1a4b1f8a98d5114d44b06edf094dbd82f6181ec1053cbbcad58512152e94ed02"
+      "result_sha256": "9a9c3ecbf54c3295d99a51094dec7169d3a3b4e2393e9e57fe822738bd1cdb85"
     },
     {
-      "agent": "opencode",
-      "run": 1,
+      "agent": "codex",
+      "run": 2,
       "task": "wal-recovery-ordering",
       "passed": true,
       "error": null,
-      "result_sha256": "4fac03a3fe80343c2044e717e746ce078dbca8a7fe989d8f6cf97b06eca76226"
+      "result_sha256": "3ef14ec5d102e322f1474b0201e6da48b671d28db84183a73bcb2e02b40783a8"
     },
     {
-      "agent": "pi",
-      "run": 1,
+      "agent": "codex",
+      "run": 3,
       "task": "bun-sourcemap-leak",
       "passed": false,
       "error": null,
-      "result_sha256": "22d7585e5d8787b6a6e4b5bb566924ed546f0046816f7a6dcf0754882012735a"
+      "result_sha256": "808dc420c983ac2a4f0b9a2d526f076a6ff23f7cdf4398ec106112e21fd0bc14"
     },
     {
-      "agent": "pi",
-      "run": 1,
+      "agent": "codex",
+      "run": 3,
       "task": "html-js-filter",
       "passed": true,
       "error": null,
-      "result_sha256": "9e15e5814be3d5db7c554e50cc28f116139112a638668e59be8bef29c9ff4d55"
+      "result_sha256": "f4ddabb6e9111f065e64102ee89f69d2c09a541f18aaed9b4feb3a65d37556fa"
     },
     {
-      "agent": "pi",
-      "run": 1,
+      "agent": "codex",
+      "run": 3,
       "task": "interleaved-vigenere",
       "passed": true,
       "error": null,
-      "result_sha256": "7c2328a09e9b1ef6e0f556d51743607651982c84533f5a3accf63c2ae1c1c578"
+      "result_sha256": "4fa6319e1298cc4a89ef0b22414c7dd0349ec30663baec0c487da38db02a742b"
     },
     {
-      "agent": "pi",
-      "run": 1,
+      "agent": "codex",
+      "run": 3,
       "task": "kv-live-surgery",
-      "passed": true,
+      "passed": false,
       "error": null,
-      "result_sha256": "5b946228fa504e86521d6941b510140ff6a55d1dc09e67a10f0076bd9f397efe"
+      "result_sha256": "ceaded37b8a3335a849bcd58cfad6bf4e5c2f70e82e50cca9e4f27342ad71b42"
     },
     {
-      "agent": "pi",
-      "run": 1,
+      "agent": "codex",
+      "run": 3,
       "task": "music-harmony",
       "passed": true,
       "error": null,
-      "result_sha256": "d52566abfb9ff0ad7f11e351ecbe1af8ee3b315ebe0a07e64d3e048fbbafda35"
+      "result_sha256": "4699be22193b5c1950f1b4e4dc90b9dd6e677eb56065ea457c9e450935f08f55"
     },
     {
-      "agent": "pi",
-      "run": 1,
+      "agent": "codex",
+      "run": 3,
       "task": "mvcc-lsm-compaction",
       "passed": true,
       "error": null,
-      "result_sha256": "0dfbda37bc856af811127ff61c17be03f0a25fc4f21b603a382739b6bda20994"
+      "result_sha256": "ac8fce25a128f3b111e2f0503dd09cdaff27ae1cf16211d7264ffe35fca2a6b4"
     },
     {
-      "agent": "pi",
-      "run": 1,
+      "agent": "codex",
+      "run": 3,
       "task": "payments-pipeline-fix",
       "passed": true,
       "error": null,
-      "result_sha256": "1ebe91457724bab930f236eb61e3a3a35b877a1733078d52d34fb0549ef23d51"
+      "result_sha256": "e4384c6cbf0e970174f453e49bdbb8dc5ba78ab91fd4ce1ea6690b52f0d1784e"
     },
     {
-      "agent": "pi",
-      "run": 1,
+      "agent": "codex",
+      "run": 3,
       "task": "photonic-waveguide-routing",
       "passed": true,
       "error": null,
-      "result_sha256": "6bd73ef5e5a6d7c273d126668b8740216e2c54c6937d1dd671bb3d72fcf6f5b4"
+      "result_sha256": "c0eeb19bfbcfb468e429519ccf47c16e5a0a67e7edaaa4b4b867d8f7d5fd7726"
     },
     {
-      "agent": "pi",
-      "run": 1,
+      "agent": "codex",
+      "run": 3,
       "task": "react-lead-form",
       "passed": true,
       "error": null,
-      "result_sha256": "9e54cd5f9990342c0b4d49678f27e882715acfc45c68e55ad12ef9ecf6a399cc"
+      "result_sha256": "72d15658315f7ebbd73a5568cc50f360975b290b88a8dddfe3faff3cf41bae37"
     },
     {
-      "agent": "pi",
-      "run": 1,
+      "agent": "codex",
+      "run": 3,
       "task": "session-window-debug",
       "passed": true,
       "error": null,
-      "result_sha256": "92345d2c199dfc903e2d0bc40f55dfb2ffef538ba9e382f610d71656fd919f08"
+      "result_sha256": "99b21dcd7238089f68f23afb75ecfacf3812888cca42a490f4416fa4761b34b2"
     },
     {
-      "agent": "pi",
-      "run": 1,
+      "agent": "codex",
+      "run": 3,
       "task": "vf2-speedup-networkx",
       "passed": true,
       "error": null,
-      "result_sha256": "1f78d0f026265d9eca5a69e448656490621fcb078c8221b48480ddba132c166c"
+      "result_sha256": "0c22b27fa53af4fd6cdb3a3b274315fda09d7c4a1998b9b29a8166d9237faa4d"
     },
     {
-      "agent": "pi",
-      "run": 1,
+      "agent": "codex",
+      "run": 3,
       "task": "wal-recovery-ordering",
       "passed": true,
       "error": null,
-      "result_sha256": "92c1f77810c34c340a8fde74a8cc0c513647b813df1230456fd49050435d839d"
+      "result_sha256": "7a391766466faab167e7be62176fbd9024ccdd5e85504357f119942569a7c1b0"
+    },
+    {
+      "agent": "codex",
+      "run": 4,
+      "task": "bun-sourcemap-leak",
+      "passed": false,
+      "error": null,
+      "result_sha256": "d63a06ae0c6bcaab40222c8f8b8e9581e163ef47272f8cf8ccce5defe8035314"
+    },
+    {
+      "agent": "codex",
+      "run": 4,
+      "task": "html-js-filter",
+      "passed": true,
+      "error": null,
+      "result_sha256": "08081fe9512730d141973c2c05a8d84a93a32bcbc18e5ce24664bf9c5ac745eb"
+    },
+    {
+      "agent": "codex",
+      "run": 4,
+      "task": "interleaved-vigenere",
+      "passed": true,
+      "error": null,
+      "result_sha256": "78238de10b414b02a1e048b710d6e0b175bd3f8718a5cec074d6b9f9bb7a1320"
+    },
+    {
+      "agent": "codex",
+      "run": 4,
+      "task": "kv-live-surgery",
+      "passed": false,
+      "error": null,
+      "result_sha256": "7088a179ddea507eea0bbfe687ea1a230ce31893c2208790233204b1b16c89b8"
+    },
+    {
+      "agent": "codex",
+      "run": 4,
+      "task": "music-harmony",
+      "passed": true,
+      "error": null,
+      "result_sha256": "4be1b2f45431851dc0116ec0482712d37db4b7580914a9219b6182054138ed39"
+    },
+    {
+      "agent": "codex",
+      "run": 4,
+      "task": "mvcc-lsm-compaction",
+      "passed": true,
+      "error": null,
+      "result_sha256": "0766d51a54e045747304b619ab52cb222ac5330f2b23a44c98d705760711aa54"
+    },
+    {
+      "agent": "codex",
+      "run": 4,
+      "task": "payments-pipeline-fix",
+      "passed": true,
+      "error": null,
+      "result_sha256": "ef4fd537590459476ffa85ee8de2b3bbb8579758827424eaf5966fd4075f5717"
+    },
+    {
+      "agent": "codex",
+      "run": 4,
+      "task": "photonic-waveguide-routing",
+      "passed": true,
+      "error": null,
+      "result_sha256": "c8eea73458c31ec8c1df70f006ff35aec5bba575c6cd93cdf720a03a8e6a2cb1"
+    },
+    {
+      "agent": "codex",
+      "run": 4,
+      "task": "react-lead-form",
+      "passed": true,
+      "error": null,
+      "result_sha256": "97d7a478eb0aba9d141010d9c00888efc0c56040fc2adc0a07c1e47ec901daa0"
+    },
+    {
+      "agent": "codex",
+      "run": 4,
+      "task": "session-window-debug",
+      "passed": true,
+      "error": null,
+      "result_sha256": "7cc5c45be7290ae38c994632887fc25b5176f15c49c52b521e7fd416913d8315"
+    },
+    {
+      "agent": "codex",
+      "run": 4,
+      "task": "vf2-speedup-networkx",
+      "passed": false,
+      "error": null,
+      "result_sha256": "b1e71eb5124228e95f5cd6a524069556cea5e2a77e9bc33a51382180d8baea39"
+    },
+    {
+      "agent": "codex",
+      "run": 4,
+      "task": "wal-recovery-ordering",
+      "passed": true,
+      "error": null,
+      "result_sha256": "feeec1432167ef1c280c5e3b3fd14b0ccfe0a031b966f94ba3039dcfeb80f597"
+    },
+    {
+      "agent": "codex",
+      "run": 5,
+      "task": "bun-sourcemap-leak",
+      "passed": false,
+      "error": null,
+      "result_sha256": "75b47e89bf4a26fec6f8882d121860e283ff71082997630cdef5a54353e72c45"
+    },
+    {
+      "agent": "codex",
+      "run": 5,
+      "task": "html-js-filter",
+      "passed": true,
+      "error": null,
+      "result_sha256": "a74aeadd94c1a385b1d55cf2aabb82f1681f8e82423abfeb5acc1bc005886c15"
+    },
+    {
+      "agent": "codex",
+      "run": 5,
+      "task": "interleaved-vigenere",
+      "passed": true,
+      "error": null,
+      "result_sha256": "7a421fe74ed03d59f8048431e77fd6b49029ae1a66360f1f5f021979a79f0870"
+    },
+    {
+      "agent": "codex",
+      "run": 5,
+      "task": "kv-live-surgery",
+      "passed": true,
+      "error": null,
+      "result_sha256": "ba66582d29a3715f04f43f54bf6dfd169751d6a370db8434f2a5d2357b03be0a"
+    },
+    {
+      "agent": "codex",
+      "run": 5,
+      "task": "music-harmony",
+      "passed": true,
+      "error": null,
+      "result_sha256": "22086a3f8cd6dbdf5018db9ca918cf82cd944b60b661d6b4e8777850d3907270"
+    },
+    {
+      "agent": "codex",
+      "run": 5,
+      "task": "mvcc-lsm-compaction",
+      "passed": true,
+      "error": null,
+      "result_sha256": "21e14411d9bfd65240fe613ca3f8b5242f207694148f7d5279e81a8916adf6da"
+    },
+    {
+      "agent": "codex",
+      "run": 5,
+      "task": "payments-pipeline-fix",
+      "passed": true,
+      "error": null,
+      "result_sha256": "95a80d6afa45785542f6c5325a5665e918dc9de53f57e038c8731b685360f522"
+    },
+    {
+      "agent": "codex",
+      "run": 5,
+      "task": "photonic-waveguide-routing",
+      "passed": true,
+      "error": null,
+      "result_sha256": "52289171dbe1d849e7cb279006ae9e366ef8c059a0a81c37d11a0c845e3ee31f"
+    },
+    {
+      "agent": "codex",
+      "run": 5,
+      "task": "react-lead-form",
+      "passed": true,
+      "error": null,
+      "result_sha256": "8df69d1fa3c5123425469c5c0283a759fd90c1f7b4e146ee64b4d3854221d041"
+    },
+    {
+      "agent": "codex",
+      "run": 5,
+      "task": "session-window-debug",
+      "passed": true,
+      "error": null,
+      "result_sha256": "b7df66d29f25458e6ea7af9db38ae89f8cfc8ecbb2f7be68b744ef4ac7b7c6b0"
+    },
+    {
+      "agent": "codex",
+      "run": 5,
+      "task": "vf2-speedup-networkx",
+      "passed": true,
+      "error": null,
+      "result_sha256": "98c4336d7089fb5cd82f17e7f8c7bd93bf608aeecb57cb5cc0427f3c14f034de"
+    },
+    {
+      "agent": "codex",
+      "run": 5,
+      "task": "wal-recovery-ordering",
+      "passed": true,
+      "error": null,
+      "result_sha256": "04356d9bb0bdb0bc7638c2d4d5a13f3a698c023f0097e7b8d12c59adb843dd24"
     }
   ]
 }

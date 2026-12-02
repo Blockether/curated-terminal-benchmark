@@ -75,7 +75,11 @@ class PublicReportTests(unittest.TestCase):
                 path = out / "results" / (body["round"] + ".json")
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text(json.dumps(body))
-            with mock.patch.dict(p.REPLACED, {("codex", name, task): "repeat"}):
+            # Only the first round is in the folder; the real repeats are not.
+            with (
+                mock.patch.dict(p.SELECTION, {"codex": (name,)}, clear=True),
+                mock.patch.dict(p.REPLACED, {("codex", name, task): "repeat"}, clear=True),
+            ):
                 data = p.from_seals(out)
         [new] = [r for r in data["rows"] if (r["agent"], r["run"], r["task"]) == ("codex", 1, task)]
         self.assertEqual(new["result_sha256"], "e" * 64)
@@ -133,11 +137,10 @@ class PublicReportTests(unittest.TestCase):
     def test_head_marks_the_agents_with_an_emulated_round(self):
         for agent, sources in self.data["sources"].items():
             for source in sources:
-                source["emulated"] = agent == "pi"
+                source["emulated"] = agent == "codex"
         text = p.render(self.data, self.metrics).decode()
         self.assertIn(f"{p.NATIVE} {p.RERUN}", text)
-        self.assertIn(">Pi</a>*", text)
-        self.assertNotIn(">Codex</a>*", text)
+        self.assertIn(">Codex</a>*", text)
         self.assertNotIn("Rosetta", text)
 
     def test_metrics_reject_unknown_text_and_invalid_numbers(self):

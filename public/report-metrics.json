@@ -1,2156 +1,2978 @@
 {
-  "cea1591f6700edf8d4707bc9817f1e6b26c94890b5ea571b3f00ebf25975f6b8": {
+  "8013a3204f2af9add55da3fa5a331136d2d9e1baa2b671f6371a6a49acfa8887": {
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 1172700.0,
-    "agent_ms": 788000.0,
-    "cost": 0.5549,
-    "provider_calls": 27,
-    "provider_ms": 770556.0,
-    "provider_timed": 27,
-    "tool_calls": 26,
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 942800.0,
+    "agent_ms": 838400.0,
+    "cost": 0.7173,
+    "provider_calls": 37,
+    "provider_ms": 832698.0,
+    "provider_timed": 37,
+    "tool_calls": 36,
     "tool_errors": 1,
     "provider_errors": 0,
-    "tool_ms": 9200.0,
+    "tool_ms": 1600.0,
+    "tools": {
+      "exec": {
+        "calls": 36,
+        "errors": 1,
+        "ms": 1600.0,
+        "timed": 36
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796167057577.178,
+        "end": 1796167060678.3298
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796167060678.458,
+        "end": 1796167117172.75
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796167117173.7102,
+        "end": 1796167955584.4778
+      },
+      {
+        "name": "verifier",
+        "start": 1796167971412.301,
+        "end": 1796168000307.333
+      }
+    ],
+    "started_at": "2026-12-01T23:17:37.485106Z",
+    "reward": 1.0,
+    "input": 1576461,
+    "cache": 1472896,
+    "output": 36288
+  },
+  "f7dde6a713f3ce3213c5aa2db8e3215575cb5b1acb1e6a81268adb5836e2609b": {
+    "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 1140100.0,
+    "agent_ms": 573300.0,
+    "cost": 0.4345,
+    "provider_calls": 29,
+    "provider_ms": 543706.0,
+    "provider_timed": 29,
+    "tool_calls": 28,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 19100.0,
+    "tools": {
+      "exec": {
+        "calls": 28,
+        "errors": 0,
+        "ms": 19100.0,
+        "timed": 28
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796165124765.9458,
+        "end": 1796165132539.47
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796165132539.84,
+        "end": 1796165443130.0508
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796165443190.1602,
+        "end": 1796166016495.801
+      },
+      {
+        "name": "verifier",
+        "start": 1796166034907.0972,
+        "end": 1796166264745.95
+      }
+    ],
+    "started_at": "2026-12-01T22:45:24.674620Z",
+    "reward": 1.0,
+    "input": 1176223,
+    "cache": 1129856,
+    "output": 22875
+  },
+  "8ff96a9bbc260f9e49fbb38e201f6c2b0f3e1e50abf48d9e5563e52f16825eb9": {
+    "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 688000.0,
+    "agent_ms": 576000.0,
+    "cost": 0.6061,
+    "provider_calls": 39,
+    "provider_ms": 545157.0,
+    "provider_timed": 39,
+    "tool_calls": 38,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 27000.0,
+    "tools": {
+      "exec": {
+        "calls": 38,
+        "errors": 0,
+        "ms": 27000.0,
+        "timed": 38
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796168001998.91,
+        "end": 1796168005100.634
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796168005100.776,
+        "end": 1796168066313.583
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796168066314.1128,
+        "end": 1796168642339.658
+      },
+      {
+        "name": "verifier",
+        "start": 1796168658135.316,
+        "end": 1796168689947.136
+      }
+    ],
+    "started_at": "2026-12-01T23:33:21.912190Z",
+    "reward": 1.0,
+    "input": 2216359,
+    "cache": 2138240,
+    "output": 23601
+  },
+  "6236539e033b3fd176a00c945db8f5757ed5608dc2fb1995a1eb8e5f39b8cd5a": {
+    "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 615600.0,
+    "agent_ms": 372400.0,
+    "cost": 0.4619,
+    "provider_calls": 26,
+    "provider_ms": 348607.0,
+    "provider_timed": 26,
+    "tool_calls": 25,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 8700.0,
+    "tools": {
+      "exec": {
+        "calls": 24,
+        "errors": 0,
+        "ms": 6800.0,
+        "timed": 24
+      },
+      "wait": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 1900.0,
+        "timed": 1
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796173013201.986,
+        "end": 1796173027091.808
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796173046396.7048,
+        "end": 1796173204400.189
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796173204402.903,
+        "end": 1796173576793.886
+      },
+      {
+        "name": "verifier",
+        "start": 1796173604348.9011,
+        "end": 1796173628651.687
+      }
+    ],
+    "started_at": "2026-12-02T00:56:53.096042Z",
+    "reward": 1.0,
+    "input": 1598126,
+    "cache": 1508864,
+    "output": 13252
+  },
+  "133448415a94ae2d680b6b8ed7e09771c84142ba7b413a97d845ea9fd252c601": {
+    "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 360600.0,
+    "agent_ms": 262600.0,
+    "cost": 0.2163,
+    "provider_calls": 12,
+    "provider_ms": 257259.0,
+    "provider_timed": 12,
+    "tool_calls": 11,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 1800.0,
+    "tools": {
+      "exec": {
+        "calls": 11,
+        "errors": 0,
+        "ms": 1800.0,
+        "timed": 11
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796166695202.922,
+        "end": 1796166697796.833
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796166697796.97,
+        "end": 1796166753417.327
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796166753417.82,
+        "end": 1796167016005.846
+      },
+      {
+        "name": "verifier",
+        "start": 1796167031225.848,
+        "end": 1796167055761.404
+      }
+    ],
+    "started_at": "2026-12-01T23:11:35.118590Z",
+    "reward": 1.0,
+    "input": 321643,
+    "cache": 287360,
+    "output": 11898
+  },
+  "999313e01929a817db5beaf6c1dc5b5dc22ad165cfc154d412a463d7a7855e76": {
+    "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 406200.0,
+    "agent_ms": 123000.0,
+    "cost": 0.1088,
+    "provider_calls": 12,
+    "provider_ms": 116176.0,
+    "provider_timed": 12,
+    "tool_calls": 11,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 2400.0,
+    "tools": {
+      "exec": {
+        "calls": 11,
+        "errors": 0,
+        "ms": 2400.0,
+        "timed": 11
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796169436071.6829,
+        "end": 1796169439311.39
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796169439311.535,
+        "end": 1796169491184.73
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796169491185.19,
+        "end": 1796169614179.51
+      },
+      {
+        "name": "verifier",
+        "start": 1796169632490.631,
+        "end": 1796169842133.496
+      }
+    ],
+    "started_at": "2026-12-01T23:57:15.971227Z",
+    "reward": 1.0,
+    "input": 294844,
+    "cache": 278016,
+    "output": 4730
+  },
+  "830d2d1d58a2fdf12e71ec46693e87866e34ee11f1eee1ae40a33b81deb383ba": {
+    "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 742400.0,
+    "agent_ms": 533000.0,
+    "cost": 0.4318,
+    "provider_calls": 28,
+    "provider_ms": 500290.0,
+    "provider_timed": 28,
+    "tool_calls": 27,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 28700.0,
+    "tools": {
+      "exec": {
+        "calls": 27,
+        "errors": 0,
+        "ms": 28700.0,
+        "timed": 27
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796168691738.49,
+        "end": 1796168706600.448
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796168706600.595,
+        "end": 1796168754382.617
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796168754383.176,
+        "end": 1796169287356.333
+      },
+      {
+        "name": "verifier",
+        "start": 1796169316885.7961,
+        "end": 1796169434038.768
+      }
+    ],
+    "started_at": "2026-12-01T23:44:51.643836Z",
+    "reward": 1.0,
+    "input": 998632,
+    "cache": 924416,
+    "output": 19089
+  },
+  "023515a7995186a4e3989fccfeff38593a3b113e50961dee30f43245b16314d4": {
+    "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 425700.0,
+    "agent_ms": 298600.0,
+    "cost": 0.2053,
+    "provider_calls": 13,
+    "provider_ms": 285038.0,
+    "provider_timed": 13,
+    "tool_calls": 12,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 9400.0,
+    "tools": {
+      "exec": {
+        "calls": 12,
+        "errors": 0,
+        "ms": 9400.0,
+        "timed": 12
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796166267868.277,
+        "end": 1796166270902.892
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796166270903.044,
+        "end": 1796166337334.175
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796166337336.66,
+        "end": 1796166635895.556
+      },
+      {
+        "name": "verifier",
+        "start": 1796166650210.653,
+        "end": 1796166693475.987
+      }
+    ],
+    "started_at": "2026-12-01T23:04:27.765008Z",
+    "reward": 1.0,
+    "input": 426897,
+    "cache": 399488,
+    "output": 11058
+  },
+  "e1d652f5a758879bad2738afbc0ec971c58db5ecd2f9812507f162d328a16fe7": {
+    "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 562500.0,
+    "agent_ms": 480400.0,
+    "cost": 0.3662,
+    "provider_calls": 21,
+    "provider_ms": 465419.0,
+    "provider_timed": 21,
+    "tool_calls": 20,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 11100.0,
+    "tools": {
+      "exec": {
+        "calls": 20,
+        "errors": 0,
+        "ms": 11100.0,
+        "timed": 20
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796171646517.01,
+        "end": 1796171651626.631
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796171651626.857,
+        "end": 1796171677918.48
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796171677919.112,
+        "end": 1796172158356.165
+      },
+      {
+        "name": "verifier",
+        "start": 1796172174296.639,
+        "end": 1796172208720.5369
+      }
+    ],
+    "started_at": "2026-12-02T00:34:06.247739Z",
+    "reward": 1.0,
+    "input": 730647,
+    "cache": 689280,
+    "output": 21457
+  },
+  "e778f9908d5cd9521f3796fa8e5666bf8c998f7c0d6e8b7dade289185bc22d58": {
+    "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 292300.0,
+    "agent_ms": 108900.0,
+    "cost": 0.0994,
+    "provider_calls": 5,
+    "provider_ms": 104663.0,
+    "provider_timed": 5,
+    "tool_calls": 4,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 300.0,
+    "tools": {
+      "exec": {
+        "calls": 4,
+        "errors": 0,
+        "ms": 300.0,
+        "timed": 4
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796172717864.6172,
+        "end": 1796172720994.657
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796172720994.81,
+        "end": 1796172783797.3599
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796172783798.035,
+        "end": 1796172892676.842
+      },
+      {
+        "name": "verifier",
+        "start": 1796172921751.542,
+        "end": 1796173010018.4
+      }
+    ],
+    "started_at": "2026-12-02T00:51:57.755605Z",
+    "reward": 1.0,
+    "input": 107679,
+    "cache": 86656,
+    "output": 4868
+  },
+  "6315aa186298504cc653fe2e32bb2a8d36869dcf61e3f6003e7c6299097d4922": {
+    "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 1797600.0,
+    "agent_ms": 1599700.0,
+    "cost": 0.995,
+    "provider_calls": 59,
+    "provider_ms": 1214572.0,
+    "provider_timed": 59,
+    "tool_calls": 58,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 381500.0,
+    "tools": {
+      "exec": {
+        "calls": 49,
+        "errors": 0,
+        "ms": 66200.0,
+        "timed": 49
+      },
+      "wait": {
+        "calls": 9,
+        "errors": 0,
+        "ms": 315300.0,
+        "timed": 9
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796169843862.622,
+        "end": 1796169846884.1118
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796169846884.265,
+        "end": 1796169890510.9438
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796169890511.495,
+        "end": 1796171490192.7742
+      },
+      {
+        "name": "verifier",
+        "start": 1796171505482.925,
+        "end": 1796171641331.613
+      }
+    ],
+    "started_at": "2026-12-02T00:04:03.774802Z",
+    "reward": 1.0,
+    "input": 3428469,
+    "cache": 3344000,
+    "output": 49168
+  },
+  "1e9802ccba6c7bc55a36101aaae84e587c74ef27670b742f8ae3556a6b0ea4cc": {
+    "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 505200.0,
+    "agent_ms": 221800.0,
+    "cost": 0.1685,
+    "provider_calls": 9,
+    "provider_ms": 211078.0,
+    "provider_timed": 9,
+    "tool_calls": 8,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 6100.0,
+    "tools": {
+      "exec": {
+        "calls": 8,
+        "errors": 0,
+        "ms": 6100.0,
+        "timed": 8
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796172210776.722,
+        "end": 1796172213634.702
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796172213634.852,
+        "end": 1796172299901.6262
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796172299902.616,
+        "end": 1796172521710.656
+      },
+      {
+        "name": "verifier",
+        "start": 1796172536465.927,
+        "end": 1796172715845.314
+      }
+    ],
+    "started_at": "2026-12-02T00:43:30.631908Z",
+    "reward": 1.0,
+    "input": 255372,
+    "cache": 233088,
+    "output": 10062
+  },
+  "dbe7f5454f4faa67a0a7637c52b5e15ba5a158659af77e5016c48afab1a92a74": {
+    "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 1059200.0,
+    "agent_ms": 894900.0,
+    "cost": 0.588,
+    "provider_calls": 27,
+    "provider_ms": 884548.0,
+    "provider_timed": 27,
+    "tool_calls": 26,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 4100.0,
     "tools": {
       "exec": {
         "calls": 26,
-        "errors": 1,
-        "ms": 9200.0,
+        "errors": 0,
+        "ms": 4100.0,
         "timed": 26
       }
     },
     "phases": [
       {
         "name": "environment_setup",
-        "start": 1796139863162.6638,
-        "end": 1796139881058.5278
+        "start": 1796176077281.6921,
+        "end": 1796176082856.866
       },
       {
         "name": "agent_setup",
-        "start": 1796139881059.0552,
-        "end": 1796139976251.888
+        "start": 1796176082857.2832,
+        "end": 1796176187787.76
       },
       {
         "name": "agent_execution",
-        "start": 1796139976252.978,
-        "end": 1796140764262.835
+        "start": 1796176187823.628,
+        "end": 1796177082707.041
       },
       {
         "name": "verifier",
-        "start": 1796140829605.502,
-        "end": 1796141033148.97
+        "start": 1796177103434.681,
+        "end": 1796177136355.4922
       }
     ],
-    "started_at": "2026-12-01T15:44:20.411030Z",
-    "reward": 0.0,
-    "input": 1026642,
-    "cache": 953984,
-    "output": 31421
+    "started_at": "2026-12-02T01:47:57.159773Z",
+    "reward": 1.0,
+    "input": 1158048,
+    "cache": 1099648,
+    "output": 36127
   },
-  "46d2650bd9b98e2a367e0f3577e2a53d28acc04808d3cebbb7fa902433283ef2": {
+  "626cba928d40d996a5d14db1fc5e5f4ec9c7318d847cd443d5450cef49041e0a": {
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 1072000.0,
-    "agent_ms": 692200.0,
-    "cost": 0.3802,
-    "provider_calls": 15,
-    "provider_ms": 684051.0,
-    "provider_timed": 15,
-    "tool_calls": 14,
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 1256300.0,
+    "agent_ms": 868400.0,
+    "cost": 0.8092,
+    "provider_calls": 46,
+    "provider_ms": 845031.0,
+    "provider_timed": 46,
+    "tool_calls": 45,
     "tool_errors": 1,
     "provider_errors": 0,
-    "tool_ms": 1600.0,
+    "tool_ms": 19500.0,
     "tools": {
       "exec": {
-        "calls": 14,
+        "calls": 45,
         "errors": 1,
-        "ms": 1600.0,
-        "timed": 14
+        "ms": 19500.0,
+        "timed": 45
       }
     },
     "phases": [
       {
         "name": "environment_setup",
-        "start": 1796132236700.185,
-        "end": 1796132239531.6912
+        "start": 1796173700188.494,
+        "end": 1796173702912.939
       },
       {
         "name": "agent_setup",
-        "start": 1796132239531.8142,
-        "end": 1796132296422.343
+        "start": 1796173702913.0918,
+        "end": 1796173756942.42
       },
       {
         "name": "agent_execution",
-        "start": 1796132296423.1902,
-        "end": 1796132988583.631
+        "start": 1796173756943.014,
+        "end": 1796174625354.0
       },
       {
         "name": "verifier",
-        "start": 1796133025533.666,
-        "end": 1796133308593.7852
+        "start": 1796174642569.459,
+        "end": 1796174956377.524
       }
     ],
-    "started_at": "2026-12-01T13:37:16.611748Z",
+    "started_at": "2026-12-02T01:08:20.109576Z",
     "reward": 1.0,
-    "input": 532120,
-    "cache": 495232,
-    "output": 25688
+    "input": 2277476,
+    "cache": 2144256,
+    "output": 32834
   },
-  "b32a99d6b52c542b30f92c21d01b6ffb15c58dc7dabe6b92ac01a99012c19b03": {
+  "9b298b358633ff9c69ca003cb69cdef297a999159b8efe10c713d2c5bf038c38": {
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 1015600.0,
-    "agent_ms": 882700.0,
-    "cost": 0.7425,
-    "provider_calls": 41,
-    "provider_ms": 866594.0,
-    "provider_timed": 41,
-    "tool_calls": 40,
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 1280900.0,
+    "agent_ms": 1131700.0,
+    "cost": 1.1128,
+    "provider_calls": 62,
+    "provider_ms": 1086036.0,
+    "provider_timed": 62,
+    "tool_calls": 61,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 40600.0,
+    "tools": {
+      "exec": {
+        "calls": 61,
+        "errors": 0,
+        "ms": 40600.0,
+        "timed": 61
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796177138608.1099,
+        "end": 1796177142491.173
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796177142491.376,
+        "end": 1796177227041.054
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796177227061.006,
+        "end": 1796178358771.051
+      },
+      {
+        "name": "verifier",
+        "start": 1796178378460.348,
+        "end": 1796178419460.203
+      }
+    ],
+    "started_at": "2026-12-02T02:05:38.524832Z",
+    "reward": 1.0,
+    "input": 4759357,
+    "cache": 4646912,
+    "output": 42317
+  },
+  "4d44c5f4d6ee3b41d25455db08e2ed8102728217671acab441b35b394a10a2e1": {
+    "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 525000.0,
+    "agent_ms": 393100.0,
+    "cost": 0.4156,
+    "provider_calls": 26,
+    "provider_ms": 353525.0,
+    "provider_timed": 26,
+    "tool_calls": 25,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 25400.0,
+    "tools": {
+      "exec": {
+        "calls": 25,
+        "errors": 0,
+        "ms": 25400.0,
+        "timed": 25
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796183443062.0698,
+        "end": 1796183455317.167
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796183473065.1418,
+        "end": 1796183527428.367
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796183527428.8171,
+        "end": 1796183920530.722
+      },
+      {
+        "name": "verifier",
+        "start": 1796183944767.874,
+        "end": 1796183968012.186
+      }
+    ],
+    "started_at": "2026-12-02T03:50:43.009349Z",
+    "reward": 0.0,
+    "input": 1539498,
+    "cache": 1470464,
+    "output": 13049
+  },
+  "6d143ea5f09c2a964db4235118483d2b9e945a0bea7515c6f6e36e3bda56ff1e": {
+    "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 511600.0,
+    "agent_ms": 261300.0,
+    "cost": 0.266,
+    "provider_calls": 15,
+    "provider_ms": 244164.0,
+    "provider_timed": 15,
+    "tool_calls": 14,
     "tool_errors": 0,
     "provider_errors": 0,
     "tool_ms": 10500.0,
     "tools": {
       "exec": {
-        "calls": 40,
+        "calls": 14,
         "errors": 0,
         "ms": 10500.0,
-        "timed": 40
+        "timed": 14
       }
     },
     "phases": [
       {
         "name": "environment_setup",
-        "start": 1796143711742.703,
-        "end": 1796143715187.5762
+        "start": 1796175562543.314,
+        "end": 1796175567491.5928
       },
       {
         "name": "agent_setup",
-        "start": 1796143715187.768,
-        "end": 1796143780154.762
+        "start": 1796175567492.099,
+        "end": 1796175727912.42
       },
       {
         "name": "agent_execution",
-        "start": 1796143780155.54,
-        "end": 1796144662874.8381
+        "start": 1796175727950.47,
+        "end": 1796175989265.255
       },
       {
         "name": "verifier",
-        "start": 1796144678250.708,
-        "end": 1796144727244.178
+        "start": 1796176028954.9219,
+        "end": 1796176073472.292
       }
     ],
-    "started_at": "2026-12-01T16:48:31.668916Z",
+    "started_at": "2026-12-02T01:39:21.914516Z",
     "reward": 1.0,
-    "input": 2452168,
-    "cache": 2357632,
-    "output": 31767
+    "input": 418000,
+    "cache": 355840,
+    "output": 10609
   },
-  "7165269360f4c5c0e7334f7cdeffe8b0b067dd8f15942df10c31a3714baf9075": {
-    "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 558900.0,
-    "agent_ms": 383500.0,
-    "cost": 0.4397,
-    "provider_calls": 26,
-    "provider_ms": 353341.0,
-    "provider_timed": 26,
-    "tool_calls": 25,
+  "d63010b7d7c2170fb71bd908f104a8b07a344873b1287752d3119d2c0cccaa4a": {
+    "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 513200.00000000006,
+    "agent_ms": 116000.0,
+    "cost": 0.1105,
+    "provider_calls": 10,
+    "provider_ms": 107634.0,
+    "provider_timed": 10,
+    "tool_calls": 9,
     "tool_errors": 0,
     "provider_errors": 0,
-    "tool_ms": 15600.0,
+    "tool_ms": 3600.0,
     "tools": {
       "exec": {
-        "calls": 25,
+        "calls": 9,
         "errors": 0,
-        "ms": 15600.0,
-        "timed": 25
+        "ms": 3600.0,
+        "timed": 9
       }
     },
     "phases": [
       {
         "name": "environment_setup",
-        "start": 1796158130147.391,
-        "end": 1796158155017.792
+        "start": 1796179474233.83,
+        "end": 1796179477620.146
       },
       {
         "name": "agent_setup",
-        "start": 1796158174731.605,
-        "end": 1796158238744.332
+        "start": 1796179477620.341,
+        "end": 1796179536772.0698
       },
       {
         "name": "agent_execution",
-        "start": 1796158238744.6821,
-        "end": 1796158622264.793
+        "start": 1796179536772.944,
+        "end": 1796179652772.895
       },
       {
         "name": "verifier",
-        "start": 1796158649147.655,
-        "end": 1796158688914.389
+        "start": 1796179673565.1218,
+        "end": 1796179987321.441
       }
     ],
-    "started_at": "2026-12-01T20:48:50.046486Z",
+    "started_at": "2026-12-02T02:44:34.112292Z",
     "reward": 1.0,
-    "input": 1722931,
-    "cache": 1651456,
-    "output": 13164
+    "input": 240525,
+    "cache": 215296,
+    "output": 3848
   },
-  "0aa375f859dad6920651b880b27aed39c7fe01bd74992f173445e983617048fc": {
-    "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 470000.0,
-    "agent_ms": 349700.0,
-    "cost": 0.3205,
-    "provider_calls": 22,
-    "provider_ms": 340764.0,
-    "provider_timed": 22,
-    "tool_calls": 21,
+  "3dbc94f4f5c7c8d88f67923e72e89f2ee2a744e651a0c8a37b58f3ec465583e5": {
+    "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 1050400.0,
+    "agent_ms": 804800.0,
+    "cost": 0.6162,
+    "provider_calls": 42,
+    "provider_ms": 762621.0,
+    "provider_timed": 42,
+    "tool_calls": 41,
     "tool_errors": 0,
     "provider_errors": 0,
-    "tool_ms": 3700.0,
+    "tool_ms": 38200.0,
     "tools": {
       "exec": {
-        "calls": 21,
+        "calls": 41,
         "errors": 0,
-        "ms": 3700.0,
-        "timed": 21
+        "ms": 38200.0,
+        "timed": 41
       }
     },
     "phases": [
       {
         "name": "environment_setup",
-        "start": 1796138089120.145,
-        "end": 1796138092267.498
+        "start": 1796178421612.36,
+        "end": 1796178440379.92
       },
       {
         "name": "agent_setup",
-        "start": 1796138092267.762,
-        "end": 1796138167835.0151
+        "start": 1796178440380.0781,
+        "end": 1796178506466.1108
       },
       {
         "name": "agent_execution",
-        "start": 1796138167835.542,
-        "end": 1796138517577.558
+        "start": 1796178506466.67,
+        "end": 1796179311251.904
       },
       {
         "name": "verifier",
-        "start": 1796138533087.677,
-        "end": 1796138558980.767
+        "start": 1796179348258.137,
+        "end": 1796179471901.895
       }
     ],
-    "started_at": "2026-12-01T15:14:49.020215Z",
+    "started_at": "2026-12-02T02:27:01.524991Z",
     "reward": 1.0,
-    "input": 669665,
-    "cache": 601856,
+    "input": 2210030,
+    "cache": 2139648,
+    "output": 26145
+  },
+  "d4ba94ce62845976beac4366ae0fb22d8b2706ab2ff488c746367a5873e3790a": {
+    "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 588900.0,
+    "agent_ms": 370500.0,
+    "cost": 0.3015,
+    "provider_calls": 17,
+    "provider_ms": 346655.0,
+    "provider_timed": 17,
+    "tool_calls": 16,
+    "tool_errors": 1,
+    "provider_errors": 0,
+    "tool_ms": 16800.0,
+    "tools": {
+      "exec": {
+        "calls": 16,
+        "errors": 1,
+        "ms": 16800.0,
+        "timed": 16
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796174963575.7761,
+        "end": 1796174970271.906
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796174970272.229,
+        "end": 1796175070264.03
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796175070293.643,
+        "end": 1796175440756.436
+      },
+      {
+        "name": "verifier",
+        "start": 1796175461793.426,
+        "end": 1796175552264.7532
+      }
+    ],
+    "started_at": "2026-12-02T01:29:23.408541Z",
+    "reward": 1.0,
+    "input": 606782,
+    "cache": 545664,
     "output": 12472
   },
-  "f3488f5fa2e15a81ad77550e968499cbc98dbc4cf9977bc1d35c6793a071d2dc": {
-    "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 406100.0,
-    "agent_ms": 139100.0,
-    "cost": 0.1268,
-    "provider_calls": 11,
-    "provider_ms": 130768.0,
-    "provider_timed": 11,
-    "tool_calls": 10,
-    "tool_errors": 0,
-    "provider_errors": 0,
-    "tool_ms": 3000.0,
-    "tools": {
-      "exec": {
-        "calls": 10,
-        "errors": 0,
-        "ms": 3000.0,
-        "timed": 10
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796148851508.139,
-        "end": 1796148854634.383
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796148854634.512,
-        "end": 1796148900191.3901
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796148900192.094,
-        "end": 1796149039297.714
-      },
-      {
-        "name": "verifier",
-        "start": 1796149058159.8389,
-        "end": 1796149257535.563
-      }
-    ],
-    "started_at": "2026-12-01T18:14:11.421776Z",
-    "reward": 1.0,
-    "input": 324394,
-    "cache": 300928,
-    "output": 4978
-  },
-  "b36fb516c2f2b77572a9054b16a121cf72165c7db2ec72e5d56d1e6a93e63600": {
-    "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 851900.0,
-    "agent_ms": 610000.0,
-    "cost": 0.4365,
-    "provider_calls": 24,
-    "provider_ms": 591624.0,
-    "provider_timed": 24,
-    "tool_calls": 23,
-    "tool_errors": 0,
-    "provider_errors": 0,
-    "tool_ms": 13400.0,
-    "tools": {
-      "exec": {
-        "calls": 23,
-        "errors": 0,
-        "ms": 13400.0,
-        "timed": 23
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796146057036.253,
-        "end": 1796146072824.647
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796146072824.8,
-        "end": 1796146152191.926
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796146152192.448,
-        "end": 1796146762174.243
-      },
-      {
-        "name": "verifier",
-        "start": 1796146790960.8728,
-        "end": 1796146908830.487
-      }
-    ],
-    "started_at": "2026-12-01T17:27:36.964535Z",
-    "reward": 1.0,
-    "input": 974111,
-    "cache": 904192,
-    "output": 20629
-  },
-  "ceb2dc3e9a9276ed3bd007a6f25d8d2bc2f6540a8d9e33533fff76aa8e27fba6": {
-    "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 833400.0,
-    "agent_ms": 508100.0,
-    "cost": 0.3538,
+  "1753e64d595a49279a78c7e276f16cecdcbbb18e8fbaf0d1afe1567d793c015f": {
+    "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 708800.0,
+    "agent_ms": 507000.0,
+    "cost": 0.3985,
     "provider_calls": 21,
-    "provider_ms": 444722.0,
+    "provider_ms": 468464.0,
     "provider_timed": 21,
     "tool_calls": 20,
     "tool_errors": 0,
     "provider_errors": 0,
-    "tool_ms": 46300.0,
+    "tool_ms": 28300.0,
     "tools": {
       "exec": {
-        "calls": 18,
+        "calls": 20,
         "errors": 0,
-        "ms": 29400.0,
-        "timed": 18
-      },
-      "wait": {
-        "calls": 2,
-        "errors": 0,
-        "ms": 16900.0,
-        "timed": 2
+        "ms": 28300.0,
+        "timed": 20
       }
     },
     "phases": [
       {
         "name": "environment_setup",
-        "start": 1796135802325.857,
-        "end": 1796135805642.449
+        "start": 1796181356440.068,
+        "end": 1796181364890.545
       },
       {
         "name": "agent_setup",
-        "start": 1796135805642.587,
-        "end": 1796135905119.628
+        "start": 1796181364890.7659,
+        "end": 1796181460933.253
       },
       {
         "name": "agent_execution",
-        "start": 1796135905120.373,
-        "end": 1796136413215.824
+        "start": 1796181461008.153,
+        "end": 1796181968055.0261
       },
       {
         "name": "verifier",
-        "start": 1796136506304.533,
-        "end": 1796136635589.8298
+        "start": 1796181994227.614,
+        "end": 1796182063739.268
       }
     ],
-    "started_at": "2026-12-01T14:36:42.197247Z",
+    "started_at": "2026-12-02T03:15:54.943777Z",
     "reward": 1.0,
-    "input": 833417,
-    "cache": 767872,
-    "output": 14590
+    "input": 727376,
+    "cache": 660864,
+    "output": 19935
   },
-  "007265d92a9eec823e2e4d15c82d4d8b08c8d12e7917d3e1f989dc71983c6e4d": {
-    "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 594000.0,
-    "agent_ms": 514900.0,
-    "cost": 0.429,
-    "provider_calls": 22,
-    "provider_ms": 502499.0,
-    "provider_timed": 22,
-    "tool_calls": 21,
+  "7a029a91118c3ffcb472f505242cb2b6d09f4d85829697c8e7d4baa08ad70b9e": {
+    "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 282100.0,
+    "agent_ms": 134500.0,
+    "cost": 0.1025,
+    "provider_calls": 6,
+    "provider_ms": 129563.0,
+    "provider_timed": 6,
+    "tool_calls": 5,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 300.0,
+    "tools": {
+      "exec": {
+        "calls": 5,
+        "errors": 0,
+        "ms": 300.0,
+        "timed": 5
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796183160346.4119,
+        "end": 1796183171176.38
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796183171176.604,
+        "end": 1796183269719.2422
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796183269719.839,
+        "end": 1796183404177.5662
+      },
+      {
+        "name": "verifier",
+        "start": 1796183418195.882,
+        "end": 1796183441627.107
+      }
+    ],
+    "started_at": "2026-12-02T03:45:59.482494Z",
+    "reward": 1.0,
+    "input": 136006,
+    "cache": 117760,
+    "output": 5423
+  },
+  "9a9c3ecbf54c3295d99a51094dec7169d3a3b4e2393e9e57fe822738bd1cdb85": {
+    "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 1285900.0,
+    "agent_ms": 944300.0,
+    "cost": 0.6075,
+    "provider_calls": 35,
+    "provider_ms": 910652.0,
+    "provider_timed": 35,
+    "tool_calls": 34,
     "tool_errors": 1,
     "provider_errors": 0,
-    "tool_ms": 7900.0,
+    "tool_ms": 26100.0,
+    "tools": {
+      "exec": {
+        "calls": 34,
+        "errors": 1,
+        "ms": 26100.0,
+        "timed": 34
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796179989956.373,
+        "end": 1796179993917.451
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796179993917.659,
+        "end": 1796180082733.3281
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796180082734.718,
+        "end": 1796181027017.865
+      },
+      {
+        "name": "verifier",
+        "start": 1796181077601.429,
+        "end": 1796181275699.155
+      }
+    ],
+    "started_at": "2026-12-02T02:53:09.801581Z",
+    "reward": 1.0,
+    "input": 1334696,
+    "cache": 1282944,
+    "output": 37568
+  },
+  "3ef14ec5d102e322f1474b0201e6da48b671d28db84183a73bcb2e02b40783a8": {
+    "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 1076300.0,
+    "agent_ms": 289900.0,
+    "cost": 0.233,
+    "provider_calls": 10,
+    "provider_ms": 269418.0,
+    "provider_timed": 10,
+    "tool_calls": 9,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 2000.0,
+    "tools": {
+      "exec": {
+        "calls": 9,
+        "errors": 0,
+        "ms": 2000.0,
+        "timed": 9
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796182066938.009,
+        "end": 1796182070254.209
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796182070254.363,
+        "end": 1796182221689.1191
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796182221812.66,
+        "end": 1796182511699.696
+      },
+      {
+        "name": "verifier",
+        "start": 1796182582212.162,
+        "end": 1796183143045.052
+      }
+    ],
+    "started_at": "2026-12-02T03:27:46.749709Z",
+    "reward": 1.0,
+    "input": 287687,
+    "cache": 235008,
+    "output": 10412
+  },
+  "808dc420c983ac2a4f0b9a2d526f076a6ff23f7cdf4398ec106112e21fd0bc14": {
+    "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 915900.0,
+    "agent_ms": 816400.0,
+    "cost": 0.6501,
+    "provider_calls": 37,
+    "provider_ms": 804608.0,
+    "provider_timed": 37,
+    "tool_calls": 36,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 7400.0,
+    "tools": {
+      "exec": {
+        "calls": 36,
+        "errors": 0,
+        "ms": 7400.0,
+        "timed": 36
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796185745094.2869,
+        "end": 1796185748375.1099
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796185748375.254,
+        "end": 1796185802732.593
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796185802733.217,
+        "end": 1796186619181.123
+      },
+      {
+        "name": "verifier",
+        "start": 1796186634928.3062,
+        "end": 1796186660911.572
+      }
+    ],
+    "started_at": "2026-12-02T04:29:05.005541Z",
+    "reward": 0.0,
+    "input": 1636967,
+    "cache": 1565056,
+    "output": 34975
+  },
+  "f4ddabb6e9111f065e64102ee89f69d2c09a541f18aaed9b4feb3a65d37556fa": {
+    "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 909900.0,
+    "agent_ms": 693900.0,
+    "cost": 0.5325,
+    "provider_calls": 25,
+    "provider_ms": 682765.0,
+    "provider_timed": 25,
+    "tool_calls": 24,
+    "tool_errors": 1,
+    "provider_errors": 0,
+    "tool_ms": 6700.0,
     "tools": {
       "exec": {
         "calls": 21,
         "errors": 1,
-        "ms": 7900.0,
+        "ms": 6700.0,
+        "timed": 21
+      },
+      "wait": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 0.0,
+        "timed": 3
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796183998148.562,
+        "end": 1796184000745.351
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796184000745.483,
+        "end": 1796184047937.122
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796184047937.4248,
+        "end": 1796184741811.6118
+      },
+      {
+        "name": "verifier",
+        "start": 1796184755125.4329,
+        "end": 1796184907990.607
+      }
+    ],
+    "started_at": "2026-12-02T03:59:58.097917Z",
+    "reward": 1.0,
+    "input": 1041609,
+    "cache": 961920,
+    "output": 27696
+  },
+  "4fa6319e1298cc4a89ef0b22414c7dd0349ec30663baec0c487da38db02a742b": {
+    "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 1992600.0,
+    "agent_ms": 1656800.0,
+    "cost": 1.7008,
+    "provider_calls": 92,
+    "provider_ms": 1548350.0,
+    "provider_timed": 92,
+    "tool_calls": 91,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 105400.0,
+    "tools": {
+      "exec": {
+        "calls": 91,
+        "errors": 0,
+        "ms": 105400.0,
+        "timed": 91
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796186663487.285,
+        "end": 1796186667676.838
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796186667677.006,
+        "end": 1796186728027.11
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796186728027.832,
+        "end": 1796188384833.171
+      },
+      {
+        "name": "verifier",
+        "start": 1796188399252.968,
+        "end": 1796188655956.464
+      }
+    ],
+    "started_at": "2026-12-02T04:44:23.363061Z",
+    "reward": 1.0,
+    "input": 8664358,
+    "cache": 8523776,
+    "output": 56728
+  },
+  "ceaded37b8a3335a849bcd58cfad6bf4e5c2f70e82e50cca9e4f27342ad71b42": {
+    "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 531300.0,
+    "agent_ms": 372700.0,
+    "cost": 0.3528,
+    "provider_calls": 20,
+    "provider_ms": 345545.0,
+    "provider_timed": 20,
+    "tool_calls": 19,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 12700.0,
+    "tools": {
+      "exec": {
+        "calls": 19,
+        "errors": 0,
+        "ms": 12700.0,
+        "timed": 19
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796190842170.1091,
+        "end": 1796190870747.607
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796190890260.094,
+        "end": 1796190952126.878
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796190952127.934,
+        "end": 1796191324827.005
+      },
+      {
+        "name": "verifier",
+        "start": 1796191349377.813,
+        "end": 1796191373355.225
+      }
+    ],
+    "started_at": "2026-12-02T05:54:02.071842Z",
+    "reward": 0.0,
+    "input": 1061810,
+    "cache": 988928,
+    "output": 10810
+  },
+  "4699be22193b5c1950f1b4e4dc90b9dd6e677eb56065ea457c9e450935f08f55": {
+    "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 331100.0,
+    "agent_ms": 223800.0,
+    "cost": 0.1826,
+    "provider_calls": 11,
+    "provider_ms": 217884.0,
+    "provider_timed": 11,
+    "tool_calls": 10,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 1500.0,
+    "tools": {
+      "exec": {
+        "calls": 10,
+        "errors": 0,
+        "ms": 1500.0,
+        "timed": 10
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796185412243.741,
+        "end": 1796185414895.843
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796185414895.987,
+        "end": 1796185478231.564
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796185478232.156,
+        "end": 1796185702010.0469
+      },
+      {
+        "name": "verifier",
+        "start": 1796185718191.121,
+        "end": 1796185743269.5752
+      }
+    ],
+    "started_at": "2026-12-02T04:23:32.162190Z",
+    "reward": 1.0,
+    "input": 257252,
+    "cache": 225920,
+    "output": 9739
+  },
+  "ac8fce25a128f3b111e2f0503dd09cdaff27ae1cf16211d7264ffe35fca2a6b4": {
+    "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 532800.0,
+    "agent_ms": 153700.0,
+    "cost": 0.1167,
+    "provider_calls": 12,
+    "provider_ms": 142614.0,
+    "provider_timed": 12,
+    "tool_calls": 11,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 5300.0,
+    "tools": {
+      "exec": {
+        "calls": 11,
+        "errors": 0,
+        "ms": 5300.0,
+        "timed": 11
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796228122950.322,
+        "end": 1796228128787.845
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796228128787.993,
+        "end": 1796228196247.561
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796228196249.0151,
+        "end": 1796228349916.991
+      },
+      {
+        "name": "verifier",
+        "start": 1796228369757.666,
+        "end": 1796228655644.454
+      }
+    ],
+    "started_at": "2026-12-02T16:15:22.818468Z",
+    "reward": 1.0,
+    "input": 294097,
+    "cache": 275712,
+    "output": 5236
+  },
+  "e4384c6cbf0e970174f453e49bdbb8dc5ba78ab91fd4ce1ea6690b52f0d1784e": {
+    "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 763600.0,
+    "agent_ms": 554700.0,
+    "cost": 0.4292,
+    "provider_calls": 25,
+    "provider_ms": 523964.0,
+    "provider_timed": 25,
+    "tool_calls": 24,
+    "tool_errors": 1,
+    "provider_errors": 0,
+    "tool_ms": 25700.0,
+    "tools": {
+      "exec": {
+        "calls": 24,
+        "errors": 1,
+        "ms": 25700.0,
+        "timed": 24
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796188657743.773,
+        "end": 1796188672898.674
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796188672898.8162,
+        "end": 1796188718976.055
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796188718976.64,
+        "end": 1796189273683.344
+      },
+      {
+        "name": "verifier",
+        "start": 1796189304452.938,
+        "end": 1796189421265.541
+      }
+    ],
+    "started_at": "2026-12-02T05:17:37.655907Z",
+    "reward": 1.0,
+    "input": 1064813,
+    "cache": 992384,
+    "output": 18507
+  },
+  "c0eeb19bfbcfb468e429519ccf47c16e5a0a67e7edaaa4b4b867d8f7d5fd7726": {
+    "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 500800.0,
+    "agent_ms": 391900.0,
+    "cost": 0.276,
+    "provider_calls": 14,
+    "provider_ms": 379246.0,
+    "provider_timed": 14,
+    "tool_calls": 13,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 8500.0,
+    "tools": {
+      "exec": {
+        "calls": 13,
+        "errors": 0,
+        "ms": 8500.0,
+        "timed": 13
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796184909692.301,
+        "end": 1796184912544.917
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796184912545.062,
+        "end": 1796184961138.103
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796184961138.55,
+        "end": 1796185352996.718
+      },
+      {
+        "name": "verifier",
+        "start": 1796185367547.385,
+        "end": 1796185410420.686
+      }
+    ],
+    "started_at": "2026-12-02T04:15:09.619604Z",
+    "reward": 1.0,
+    "input": 502778,
+    "cache": 468224,
+    "output": 16009
+  },
+  "72d15658315f7ebbd73a5568cc50f360975b290b88a8dddfe3faff3cf41bae37": {
+    "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 605800.0,
+    "agent_ms": 527900.0,
+    "cost": 0.3772,
+    "provider_calls": 20,
+    "provider_ms": 514203.0,
+    "provider_timed": 20,
+    "tool_calls": 19,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 8900.0,
+    "tools": {
+      "exec": {
+        "calls": 19,
+        "errors": 0,
+        "ms": 8900.0,
+        "timed": 19
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796189438049.022,
+        "end": 1796189440977.757
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796189440977.885,
+        "end": 1796189465681.904
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796189465682.478,
+        "end": 1796189993573.081
+      },
+      {
+        "name": "verifier",
+        "start": 1796190009147.474,
+        "end": 1796190043746.6199
+      }
+    ],
+    "started_at": "2026-12-02T05:30:37.972779Z",
+    "reward": 1.0,
+    "input": 712905,
+    "cache": 668416,
+    "output": 22137
+  },
+  "99b21dcd7238089f68f23afb75ecfacf3812888cca42a490f4416fa4761b34b2": {
+    "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 284000.0,
+    "agent_ms": 186400.0,
+    "cost": 0.1246,
+    "provider_calls": 8,
+    "provider_ms": 180621.0,
+    "provider_timed": 8,
+    "tool_calls": 7,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 500.0,
+    "tools": {
+      "exec": {
+        "calls": 7,
+        "errors": 0,
+        "ms": 500.0,
+        "timed": 7
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796190556439.971,
+        "end": 1796190559260.9119
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796190559261.036,
+        "end": 1796190615330.739
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796190615331.219,
+        "end": 1796190801728.6738
+      },
+      {
+        "name": "verifier",
+        "start": 1796190816485.004,
+        "end": 1796190840389.7148
+      }
+    ],
+    "started_at": "2026-12-02T05:49:16.356891Z",
+    "reward": 1.0,
+    "input": 180991,
+    "cache": 162816,
+    "output": 7194
+  },
+  "0c22b27fa53af4fd6cdb3a3b274315fda09d7c4a1998b9b29a8166d9237faa4d": {
+    "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 1203600.0,
+    "agent_ms": 874000.0,
+    "cost": 0.6552,
+    "provider_calls": 35,
+    "provider_ms": 821092.0,
+    "provider_timed": 35,
+    "tool_calls": 34,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 47000.0,
+    "tools": {
+      "exec": {
+        "calls": 34,
+        "errors": 0,
+        "ms": 47000.0,
+        "timed": 34
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796228662008.7048,
+        "end": 1796228665475.2559
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796228665475.407,
+        "end": 1796228803557.895
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796228803558.922,
+        "end": 1796229677510.429
+      },
+      {
+        "name": "verifier",
+        "start": 1796229696502.5051,
+        "end": 1796229865207.19
+      }
+    ],
+    "started_at": "2026-12-02T16:24:21.636527Z",
+    "reward": 1.0,
+    "input": 1676523,
+    "cache": 1605760,
+    "output": 35307
+  },
+  "7a391766466faab167e7be62176fbd9024ccdd5e85504357f119942569a7c1b0": {
+    "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 508800.0,
+    "agent_ms": 259800.0,
+    "cost": 0.2081,
+    "provider_calls": 11,
+    "provider_ms": 253165.0,
+    "provider_timed": 11,
+    "tool_calls": 10,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 1200.0,
+    "tools": {
+      "exec": {
+        "calls": 9,
+        "errors": 0,
+        "ms": 1200.0,
+        "timed": 9
+      },
+      "wait": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 0.0,
+        "timed": 1
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796190046089.698,
+        "end": 1796190049004.447
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796190049004.572,
+        "end": 1796190120095.053
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796190120095.489,
+        "end": 1796190379913.247
+      },
+      {
+        "name": "verifier",
+        "start": 1796190394663.828,
+        "end": 1796190554745.121
+      }
+    ],
+    "started_at": "2026-12-02T05:40:45.971846Z",
+    "reward": 1.0,
+    "input": 308718,
+    "cache": 271744,
+    "output": 10694
+  },
+  "d63a06ae0c6bcaab40222c8f8b8e9581e163ef47272f8cf8ccce5defe8035314": {
+    "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 895100.0,
+    "agent_ms": 800800.0,
+    "cost": 0.6154,
+    "provider_calls": 35,
+    "provider_ms": 793375.0,
+    "provider_timed": 35,
+    "tool_calls": 34,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 2400.0,
+    "tools": {
+      "exec": {
+        "calls": 34,
+        "errors": 0,
+        "ms": 2400.0,
+        "timed": 34
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796193669716.094,
+        "end": 1796193672766.997
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796193672767.113,
+        "end": 1796193722412.071
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796193722412.6738,
+        "end": 1796194523186.1738
+      },
+      {
+        "name": "verifier",
+        "start": 1796194539443.665,
+        "end": 1796194564682.696
+      }
+    ],
+    "started_at": "2026-12-02T06:41:09.605590Z",
+    "reward": 0.0,
+    "input": 1460959,
+    "cache": 1383040,
+    "output": 32125
+  },
+  "08081fe9512730d141973c2c05a8d84a93a32bcbc18e5ce24664bf9c5ac745eb": {
+    "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 1087200.0,
+    "agent_ms": 774400.0,
+    "cost": 0.5161,
+    "provider_calls": 22,
+    "provider_ms": 762355.0,
+    "provider_timed": 22,
+    "tool_calls": 21,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 7300.0,
+    "tools": {
+      "exec": {
+        "calls": 21,
+        "errors": 0,
+        "ms": 7300.0,
         "timed": 21
       }
     },
     "phases": [
       {
         "name": "environment_setup",
-        "start": 1796154244873.2058,
-        "end": 1796154247923.305
+        "start": 1796191460024.531,
+        "end": 1796191462732.2131
       },
       {
         "name": "agent_setup",
-        "start": 1796154247923.44,
-        "end": 1796154274261.5408
+        "start": 1796191462732.3699,
+        "end": 1796191544515.849
       },
       {
         "name": "agent_execution",
-        "start": 1796154274262.1401,
-        "end": 1796154789152.889
+        "start": 1796191544516.426,
+        "end": 1796192318884.9558
       },
       {
         "name": "verifier",
-        "start": 1796154804334.976,
-        "end": 1796154838755.6409
+        "start": 1796192333137.0881,
+        "end": 1796192547179.966
       }
     ],
-    "started_at": "2026-12-01T19:44:04.788565Z",
+    "started_at": "2026-12-02T06:04:19.964357Z",
     "reward": 1.0,
-    "input": 794267,
-    "cache": 723200,
-    "output": 21455
+    "input": 819233,
+    "cache": 736512,
+    "output": 27696
   },
-  "474a0413a63d07140ff66c656bc578e410bb7fc5bd458a37adc2a649be0a8769": {
+  "78238de10b414b02a1e048b710d6e0b175bd3f8718a5cec074d6b9f9bb7a1320": {
+    "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 539700.0,
+    "agent_ms": 442200.0,
+    "cost": 0.4539,
+    "provider_calls": 33,
+    "provider_ms": 423230.0,
+    "provider_timed": 33,
+    "tool_calls": 32,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 14800.0,
+    "tools": {
+      "exec": {
+        "calls": 32,
+        "errors": 0,
+        "ms": 14800.0,
+        "timed": 32
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796194566412.939,
+        "end": 1796194569234.222
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796194569234.3691,
+        "end": 1796194620605.4631
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796194620606.06,
+        "end": 1796195062778.368
+      },
+      {
+        "name": "verifier",
+        "start": 1796195077984.3618,
+        "end": 1796195106032.919
+      }
+    ],
+    "started_at": "2026-12-02T06:56:06.334188Z",
+    "reward": 1.0,
+    "input": 1289020,
+    "cache": 1204096,
+    "output": 16363
+  },
+  "7088a179ddea507eea0bbfe687ea1a230ce31893c2208790233204b1b16c89b8": {
+    "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 655300.0,
+    "agent_ms": 512700.00000000006,
+    "cost": 0.5844,
+    "provider_calls": 37,
+    "provider_ms": 477536.0,
+    "provider_timed": 37,
+    "tool_calls": 36,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 20300.0,
+    "tools": {
+      "exec": {
+        "calls": 36,
+        "errors": 0,
+        "ms": 20300.0,
+        "timed": 36
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796199441123.618,
+        "end": 1796199453708.573
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796199473265.2769,
+        "end": 1796199527669.364
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796199527670.7239,
+        "end": 1796200040419.638
+      },
+      {
+        "name": "verifier",
+        "start": 1796200068182.117,
+        "end": 1796200096264.6912
+      }
+    ],
+    "started_at": "2026-12-02T08:17:21.005834Z",
+    "reward": 0.0,
+    "input": 2541958,
+    "cache": 2461056,
+    "output": 17650
+  },
+  "4be1b2f45431851dc0116ec0482712d37db4b7580914a9219b6182054138ed39": {
+    "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 291100.0,
+    "agent_ms": 194500.0,
+    "cost": 0.1559,
+    "provider_calls": 10,
+    "provider_ms": 188824.0,
+    "provider_timed": 10,
+    "tool_calls": 9,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 1300.0,
+    "tools": {
+      "exec": {
+        "calls": 9,
+        "errors": 0,
+        "ms": 1300.0,
+        "timed": 9
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796193376861.775,
+        "end": 1796193379445.236
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796193379445.365,
+        "end": 1796193435684.908
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796193435685.476,
+        "end": 1796193630201.3162
+      },
+      {
+        "name": "verifier",
+        "start": 1796193644219.4468,
+        "end": 1796193667879.983
+      }
+    ],
+    "started_at": "2026-12-02T06:36:16.777602Z",
+    "reward": 1.0,
+    "input": 230856,
+    "cache": 205568,
+    "output": 8480
+  },
+  "0766d51a54e045747304b619ab52cb222ac5330f2b23a44c98d705760711aa54": {
+    "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 443500.0,
+    "agent_ms": 151000.0,
+    "cost": 0.1711,
+    "provider_calls": 12,
+    "provider_ms": 141863.0,
+    "provider_timed": 12,
+    "tool_calls": 11,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 3600.0,
+    "tools": {
+      "exec": {
+        "calls": 11,
+        "errors": 0,
+        "ms": 3600.0,
+        "timed": 11
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796196003207.557,
+        "end": 1796196019441.404
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796196019441.5469,
+        "end": 1796196063310.121
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796196063311.032,
+        "end": 1796196214360.564
+      },
+      {
+        "name": "verifier",
+        "start": 1796196233376.709,
+        "end": 1796196446641.181
+      }
+    ],
+    "started_at": "2026-12-02T07:20:03.124263Z",
+    "reward": 1.0,
+    "input": 365521,
+    "cache": 321792,
+    "output": 5144
+  },
+  "ef4fd537590459476ffa85ee8de2b3bbb8579758827424eaf5966fd4075f5717": {
+    "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 893600.0,
+    "agent_ms": 675400.0,
+    "cost": 0.5429,
+    "provider_calls": 32,
+    "provider_ms": 643240.0,
+    "provider_timed": 32,
+    "tool_calls": 31,
+    "tool_errors": 1,
+    "provider_errors": 0,
+    "tool_ms": 27500.0,
+    "tools": {
+      "exec": {
+        "calls": 31,
+        "errors": 1,
+        "ms": 27500.0,
+        "timed": 31
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796195107768.983,
+        "end": 1796195122886.044
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796195122886.222,
+        "end": 1796195174317.241
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796195174318.0288,
+        "end": 1796195849734.7888
+      },
+      {
+        "name": "verifier",
+        "start": 1796195883010.691,
+        "end": 1796196001321.571
+      }
+    ],
+    "started_at": "2026-12-02T07:05:07.682421Z",
+    "reward": 1.0,
+    "input": 1372643,
+    "cache": 1297920,
+    "output": 26369
+  },
+  "c8eea73458c31ec8c1df70f006ff35aec5bba575c6cd93cdf720a03a8e6a2cb1": {
+    "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 826400.0,
+    "agent_ms": 707000.0,
+    "cost": 0.3076,
+    "provider_calls": 13,
+    "provider_ms": 691621.0,
+    "provider_timed": 13,
+    "tool_calls": 12,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 11700.0,
+    "tools": {
+      "exec": {
+        "calls": 12,
+        "errors": 0,
+        "ms": 11700.0,
+        "timed": 12
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796192549008.538,
+        "end": 1796192551970.976
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796192551971.111,
+        "end": 1796192604435.3608
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796192604435.933,
+        "end": 1796193311484.913
+      },
+      {
+        "name": "verifier",
+        "start": 1796193326053.697,
+        "end": 1796193375306.199
+      }
+    ],
+    "started_at": "2026-12-02T06:22:28.931738Z",
+    "reward": 1.0,
+    "input": 538706,
+    "cache": 497024,
+    "output": 17454
+  },
+  "97d7a478eb0aba9d141010d9c00888efc0c56040fc2adc0a07c1e47ec901daa0": {
+    "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 727800.0,
+    "agent_ms": 559800.0,
+    "cost": 0.3836,
+    "provider_calls": 20,
+    "provider_ms": 542301.0,
+    "provider_timed": 20,
+    "tool_calls": 19,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 11900.0,
+    "tools": {
+      "exec": {
+        "calls": 19,
+        "errors": 0,
+        "ms": 11900.0,
+        "timed": 19
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796197700661.773,
+        "end": 1796197703581.207
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796197703581.342,
+        "end": 1796197728593.387
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796197728593.925,
+        "end": 1796198288412.802
+      },
+      {
+        "name": "verifier",
+        "start": 1796198310521.5981,
+        "end": 1796198428406.314
+      }
+    ],
+    "started_at": "2026-12-02T07:48:20.578699Z",
+    "reward": 1.0,
+    "input": 756736,
+    "cache": 718336,
+    "output": 23494
+  },
+  "7cc5c45be7290ae38c994632887fc25b5176f15c49c52b521e7fd416913d8315": {
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 289000.0,
-    "agent_ms": 190700.0,
-    "cost": 0.1011,
-    "provider_calls": 7,
-    "provider_ms": 185243.0,
-    "provider_timed": 7,
-    "tool_calls": 6,
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 270300.0,
+    "agent_ms": 168200.0,
+    "cost": 0.1424,
+    "provider_calls": 8,
+    "provider_ms": 162894.0,
+    "provider_timed": 8,
+    "tool_calls": 7,
     "tool_errors": 0,
     "provider_errors": 0,
-    "tool_ms": 200.0,
+    "tool_ms": 400.0,
     "tools": {
       "exec": {
-        "calls": 6,
+        "calls": 7,
         "errors": 0,
-        "ms": 200.0,
-        "timed": 6
+        "ms": 400.0,
+        "timed": 7
       }
     },
     "phases": [
       {
         "name": "environment_setup",
-        "start": 1796157420244.648,
-        "end": 1796157423055.9348
+        "start": 1796199169191.188,
+        "end": 1796199172116.455
       },
       {
         "name": "agent_setup",
-        "start": 1796157423056.063,
-        "end": 1796157480797.163
+        "start": 1796199172116.575,
+        "end": 1796199233460.651
       },
       {
         "name": "agent_execution",
-        "start": 1796157480797.7458,
-        "end": 1796157671489.2048
+        "start": 1796199233461.236,
+        "end": 1796199401702.022
       },
       {
         "name": "verifier",
-        "start": 1796157685900.562,
-        "end": 1796157709149.231
+        "start": 1796199416115.58,
+        "end": 1796199439407.532
       }
     ],
-    "started_at": "2026-12-01T20:37:00.178257Z",
+    "started_at": "2026-12-02T08:12:49.101519Z",
     "reward": 1.0,
-    "input": 153509,
-    "cache": 139648,
-    "output": 5944
+    "input": 185873,
+    "cache": 158208,
+    "output": 7126
   },
-  "18ea7731e574157cfbeae9254bf68c4196ddce8de23c104fc0dad5bf54b58f7e": {
+  "b1e71eb5124228e95f5cd6a524069556cea5e2a77e9bc33a51382180d8baea39": {
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 989300.0,
-    "agent_ms": 824600.0,
-    "cost": 0.5708,
-    "provider_calls": 26,
-    "provider_ms": 781138.0,
-    "provider_timed": 26,
-    "tool_calls": 25,
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 1250300.0,
+    "agent_ms": 1030099.9999999999,
+    "cost": 0.957,
+    "provider_calls": 42,
+    "provider_ms": 964603.0,
+    "provider_timed": 42,
+    "tool_calls": 41,
     "tool_errors": 0,
     "provider_errors": 0,
-    "tool_ms": 39100.0,
+    "tool_ms": 61300.0,
     "tools": {
       "exec": {
-        "calls": 25,
+        "calls": 41,
         "errors": 0,
-        "ms": 39100.0,
-        "timed": 25
+        "ms": 61300.0,
+        "timed": 41
       }
     },
     "phases": [
       {
         "name": "environment_setup",
-        "start": 1796149999942.7732,
-        "end": 1796150002994.633
+        "start": 1796196448686.708,
+        "end": 1796196488949.537
       },
       {
         "name": "agent_setup",
-        "start": 1796150002994.7441,
-        "end": 1796150047842.323
+        "start": 1796196488949.809,
+        "end": 1796196537269.261
       },
       {
         "name": "agent_execution",
-        "start": 1796150047842.621,
-        "end": 1796150872451.825
+        "start": 1796196537270.656,
+        "end": 1796197567363.328
       },
       {
         "name": "verifier",
-        "start": 1796150887651.511,
-        "end": 1796150989189.342
+        "start": 1796197582873.262,
+        "end": 1796197698921.458
       }
     ],
-    "started_at": "2026-12-01T18:33:19.849555Z",
-    "reward": 1.0,
-    "input": 1092097,
-    "cache": 1029632,
-    "output": 34290
+    "started_at": "2026-12-02T07:27:28.596632Z",
+    "reward": 0.0,
+    "input": 2441211,
+    "cache": 2269440,
+    "output": 38650
   },
-  "79f6bbef583dfd032b2b480627909f21f778c64ddf914ef3977d0802a6405eed": {
+  "feeec1432167ef1c280c5e3b3fd14b0ccfe0a031b966f94ba3039dcfeb80f597": {
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 447400.0,
-    "agent_ms": 216000.0,
-    "cost": 0.1553,
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 735600.0,
+    "agent_ms": 278200.0,
+    "cost": 0.2263,
     "provider_calls": 9,
-    "provider_ms": 208977.0,
+    "provider_ms": 266951.0,
     "provider_timed": 9,
     "tool_calls": 8,
     "tool_errors": 0,
     "provider_errors": 0,
-    "tool_ms": 1600.0,
+    "tool_ms": 1700.0,
     "tools": {
       "exec": {
         "calls": 8,
         "errors": 0,
-        "ms": 1600.0,
+        "ms": 1700.0,
         "timed": 8
       }
     },
     "phases": [
       {
         "name": "environment_setup",
-        "start": 1796155999935.222,
-        "end": 1796156002949.7449
+        "start": 1796198431746.145,
+        "end": 1796198434712.352
       },
       {
         "name": "agent_setup",
-        "start": 1796156002949.8489,
-        "end": 1796156054076.513
+        "start": 1796198434712.5298,
+        "end": 1796198696079.473
       },
       {
         "name": "agent_execution",
-        "start": 1796156054077.058,
-        "end": 1796156270101.1938
+        "start": 1796198696081.707,
+        "end": 1796198974287.602
       },
       {
         "name": "verifier",
-        "start": 1796156284956.437,
-        "end": 1796156447294.493
+        "start": 1796198991962.2778,
+        "end": 1796199167226.522
       }
     ],
-    "started_at": "2026-12-01T20:13:19.866656Z",
+    "started_at": "2026-12-02T08:00:31.647338Z",
     "reward": 1.0,
-    "input": 251037,
-    "cache": 229760,
-    "output": 8977
+    "input": 260974,
+    "cache": 216960,
+    "output": 11662
   },
-  "00434f331af206164396485101bdf5ecc22b1463bc3a8bdf0df9398f48f8eecc": {
+  "75b47e89bf4a26fec6f8882d121860e283ff71082997630cdef5a54353e72c45": {
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 1161200.0,
-    "agent_ms": 1051300.0,
-    "cost": 0.731548,
-    "provider_calls": 51,
-    "provider_ms": 896938.0,
-    "provider_timed": 51,
-    "tool_calls": 67,
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 1023200.0,
+    "agent_ms": 770100.0,
+    "cost": 0.4467,
+    "provider_calls": 28,
+    "provider_ms": 660414.0,
+    "provider_timed": 28,
+    "tool_calls": 27,
     "tool_errors": 0,
     "provider_errors": 0,
-    "tool_ms": 149484.0,
+    "tool_ms": 84100.0,
     "tools": {
-      "shell": {
-        "calls": 39,
+      "exec": {
+        "calls": 26,
         "errors": 0,
-        "ms": 32053.0,
-        "timed": 39
+        "ms": 84100.0,
+        "timed": 26
       },
-      "patch": {
-        "calls": 18,
-        "errors": 0,
-        "ms": 116266.0,
-        "timed": 18
-      },
-      "read": {
-        "calls": 9,
-        "errors": 0,
-        "ms": 331.0,
-        "timed": 9
-      },
-      "glob": {
+      "wait": {
         "calls": 1,
         "errors": 0,
-        "ms": 834.0,
+        "ms": 0.0,
         "timed": 1
       }
     },
     "phases": [
       {
         "name": "environment_setup",
-        "start": 1796142549188.7861,
-        "end": 1796142552574.61
+        "start": 1796202282496.835,
+        "end": 1796202285907.322
       },
       {
         "name": "agent_setup",
-        "start": 1796142552574.7969,
-        "end": 1796142612627.509
+        "start": 1796202285907.45,
+        "end": 1796202391247.8599
       },
       {
         "name": "agent_execution",
-        "start": 1796142612627.877,
-        "end": 1796143663883.796
+        "start": 1796202391249.045,
+        "end": 1796203161375.832
       },
       {
         "name": "verifier",
-        "start": 1796143681484.81,
-        "end": 1796143710172.617
+        "start": 1796203188215.803,
+        "end": 1796203305567.384
       }
     ],
-    "started_at": "2026-12-01T16:29:09.015583Z",
-    "reward": 1.0,
-    "input": 1616732,
-    "cache": 1488640,
-    "output": 32650
+    "started_at": "2026-12-02T09:04:42.392051Z",
+    "reward": 0.0,
+    "input": 1050256,
+    "cache": 1004544,
+    "output": 25484
   },
-  "45268d1fdb9381f898c0166749af76e45072b7cb8390aa3e1673c72f51ae60c6": {
+  "a74aeadd94c1a385b1d55cf2aabb82f1681f8e82423abfeb5acc1bc005886c15": {
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 1544100.0,
-    "agent_ms": 1237000.0,
-    "cost": 0.45161799999999996,
-    "provider_calls": 13,
-    "provider_ms": 1054912.0,
-    "provider_timed": 13,
-    "tool_calls": 14,
-    "tool_errors": 0,
-    "provider_errors": 0,
-    "tool_ms": 176610.0,
-    "tools": {
-      "shell": {
-        "calls": 7,
-        "errors": 0,
-        "ms": 54712.0,
-        "timed": 7
-      },
-      "patch": {
-        "calls": 5,
-        "errors": 0,
-        "ms": 121217.0,
-        "timed": 5
-      },
-      "glob": {
-        "calls": 2,
-        "errors": 0,
-        "ms": 681.0,
-        "timed": 2
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796134258523.287,
-        "end": 1796134268001.397
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796134268002.2212,
-        "end": 1796134352889.362
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796134352890.6719,
-        "end": 1796135589924.181
-      },
-      {
-        "name": "verifier",
-        "start": 1796135602987.553,
-        "end": 1796135800534.914
-      }
-    ],
-    "started_at": "2026-12-01T14:10:56.465798Z",
-    "reward": 1.0,
-    "input": 308708,
-    "cache": 235520,
-    "output": 28169
-  },
-  "3829514893f7247e6f842abc636dd002c30de16edae575555dc64d6a8a5d8148": {
-    "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 576700.0,
-    "agent_ms": 426100.0,
-    "cost": 0.37619480000000005,
-    "provider_calls": 26,
-    "provider_ms": 325374.0,
-    "provider_timed": 26,
-    "tool_calls": 35,
-    "tool_errors": 0,
-    "provider_errors": 0,
-    "tool_ms": 98290.0,
-    "tools": {
-      "shell": {
-        "calls": 28,
-        "errors": 0,
-        "ms": 61163.0,
-        "timed": 28
-      },
-      "read": {
-        "calls": 5,
-        "errors": 0,
-        "ms": 94.0,
-        "timed": 5
-      },
-      "patch": {
-        "calls": 2,
-        "errors": 0,
-        "ms": 37033.0,
-        "timed": 2
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796145478586.0132,
-        "end": 1796145481519.2349
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796145481519.383,
-        "end": 1796145583191.555
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796145583191.916,
-        "end": 1796146009286.77
-      },
-      {
-        "name": "verifier",
-        "start": 1796146022430.5652,
-        "end": 1796146055237.456
-      }
-    ],
-    "started_at": "2026-12-01T17:17:58.494092Z",
-    "reward": 1.0,
-    "input": 1015538,
-    "cache": 949248,
-    "output": 14869
-  },
-  "663f3a44f0ee4fbfcdc7b7b0774b8a94e1191fb056d6ba311bbd6628f15b38dd": {
-    "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 466500.0,
-    "agent_ms": 327900.0,
-    "cost": 0.32933640000000003,
-    "provider_calls": 21,
-    "provider_ms": 195353.0,
-    "provider_timed": 21,
-    "tool_calls": 26,
-    "tool_errors": 0,
-    "provider_errors": 0,
-    "tool_ms": 116727.0,
-    "tools": {
-      "shell": {
-        "calls": 20,
-        "errors": 0,
-        "ms": 69504.0,
-        "timed": 20
-      },
-      "patch": {
-        "calls": 5,
-        "errors": 0,
-        "ms": 47209.0,
-        "timed": 5
-      },
-      "read": {
-        "calls": 1,
-        "errors": 0,
-        "ms": 14.0,
-        "timed": 1
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796159140637.76,
-        "end": 1796159152664.653
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796159172194.711,
-        "end": 1796159232340.328
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796159232340.7532,
-        "end": 1796159560211.439
-      },
-      {
-        "name": "verifier",
-        "start": 1796159583379.535,
-        "end": 1796159607069.105
-      }
-    ],
-    "started_at": "2026-12-01T21:05:40.554704Z",
-    "reward": 1.0,
-    "input": 990827,
-    "cache": 923904,
-    "output": 10310
-  },
-  "c47c5276a3f8cd3d55895c3c7c581cc1bde817ad1485eec8922dd340b30455b3": {
-    "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 730200.0,
-    "agent_ms": 457800.0,
-    "cost": 0.3306068,
-    "provider_calls": 31,
-    "provider_ms": 311669.0,
-    "provider_timed": 31,
-    "tool_calls": 32,
-    "tool_errors": 0,
-    "provider_errors": 0,
-    "tool_ms": 126785.0,
-    "tools": {
-      "shell": {
-        "calls": 20,
-        "errors": 0,
-        "ms": 50768.0,
-        "timed": 20
-      },
-      "patch": {
-        "calls": 7,
-        "errors": 0,
-        "ms": 72727.0,
-        "timed": 7
-      },
-      "read": {
-        "calls": 4,
-        "errors": 0,
-        "ms": 1529.0,
-        "timed": 4
-      },
-      "grep": {
-        "calls": 1,
-        "errors": 0,
-        "ms": 1761.0,
-        "timed": 1
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796139107203.544,
-        "end": 1796139111485.894
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796139111486.126,
-        "end": 1796139272977.662
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796139272982.125,
-        "end": 1796139730736.175
-      },
-      {
-        "name": "verifier",
-        "start": 1796139748419.856,
-        "end": 1796139837169.915
-      }
-    ],
-    "started_at": "2026-12-01T15:31:46.948374Z",
-    "reward": 1.0,
-    "input": 678539,
-    "cache": 613248,
-    "output": 13870
-  },
-  "bbf6c3d4c7963bf93388f70c19e2508a61763bef27969f744c27590aa4eb9950": {
-    "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 386700.0,
-    "agent_ms": 106100.0,
-    "cost": 0.102718,
-    "provider_calls": 8,
-    "provider_ms": 66855.0,
-    "provider_timed": 8,
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 1193800.0,
+    "agent_ms": 934100.0,
+    "cost": 0.5511,
+    "provider_calls": 28,
+    "provider_ms": 917933.0,
+    "provider_timed": 28,
     "tool_calls": 27,
     "tool_errors": 2,
     "provider_errors": 0,
-    "tool_ms": 40640.0,
+    "tool_ms": 9400.0,
     "tools": {
-      "read": {
-        "calls": 17,
-        "errors": 0,
-        "ms": 350.0,
-        "timed": 17
-      },
-      "shell": {
-        "calls": 6,
-        "errors": 0,
-        "ms": 13554.0,
-        "timed": 6
-      },
-      "glob": {
-        "calls": 2,
+      "exec": {
+        "calls": 27,
         "errors": 2,
-        "ms": 972.0,
-        "timed": 2
-      },
-      "patch": {
-        "calls": 2,
-        "errors": 0,
-        "ms": 25764.0,
-        "timed": 2
+        "ms": 9400.0,
+        "timed": 27
       }
     },
     "phases": [
       {
         "name": "environment_setup",
-        "start": 1796149611712.189,
-        "end": 1796149614581.254
+        "start": 1796200122813.312,
+        "end": 1796200126364.9968
       },
       {
         "name": "agent_setup",
-        "start": 1796149614581.379,
-        "end": 1796149670997.09
+        "start": 1796200126365.143,
+        "end": 1796200188059.76
       },
       {
         "name": "agent_execution",
-        "start": 1796149670998.157,
-        "end": 1796149777146.442
+        "start": 1796200188061.106,
+        "end": 1796201122118.4548
       },
       {
         "name": "verifier",
-        "start": 1796149793947.209,
-        "end": 1796149998292.4858
+        "start": 1796201141436.0771,
+        "end": 1796201316554.987
       }
     ],
-    "started_at": "2026-12-01T18:26:51.623646Z",
+    "started_at": "2026-12-02T08:28:42.726886Z",
     "reward": 1.0,
-    "input": 112104,
-    "cache": 83200,
-    "output": 3659
+    "input": 1189827,
+    "cache": 1135360,
+    "output": 32867
   },
-  "d6bb81e82ada5b7097fe1247c65c677372d8a8ad62cab547f49963ff804c7298": {
-    "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 984700.0,
-    "agent_ms": 777500.0,
-    "cost": 0.6132576000000001,
-    "provider_calls": 39,
-    "provider_ms": 606292.0,
-    "provider_timed": 39,
-    "tool_calls": 55,
+  "7a421fe74ed03d59f8048431e77fd6b49029ae1a66360f1f5f021979a79f0870": {
+    "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 862700.0,
+    "agent_ms": 702400.0,
+    "cost": 0.7077,
+    "provider_calls": 42,
+    "provider_ms": 653407.0,
+    "provider_timed": 42,
+    "tool_calls": 41,
     "tool_errors": 0,
     "provider_errors": 0,
-    "tool_ms": 169257.0,
+    "tool_ms": 45100.0,
     "tools": {
-      "shell": {
-        "calls": 29,
+      "exec": {
+        "calls": 41,
         "errors": 0,
-        "ms": 43170.0,
-        "timed": 29
-      },
-      "patch": {
-        "calls": 13,
-        "errors": 0,
-        "ms": 124961.0,
-        "timed": 13
-      },
-      "read": {
-        "calls": 12,
-        "errors": 0,
-        "ms": 378.0,
-        "timed": 12
-      },
-      "glob": {
-        "calls": 1,
-        "errors": 0,
-        "ms": 748.0,
-        "timed": 1
+        "ms": 45100.0,
+        "timed": 41
       }
     },
     "phases": [
       {
         "name": "environment_setup",
-        "start": 1796147865329.68,
-        "end": 1796147880875.0789
+        "start": 1796203308854.585,
+        "end": 1796203312376.861
       },
       {
         "name": "agent_setup",
-        "start": 1796147880875.191,
-        "end": 1796147929709.2131
+        "start": 1796203312376.988,
+        "end": 1796203382554.657
       },
       {
         "name": "agent_execution",
-        "start": 1796147929710.413,
-        "end": 1796148707179.593
+        "start": 1796203382554.888,
+        "end": 1796204084938.062
       },
       {
         "name": "verifier",
-        "start": 1796148732103.7012,
-        "end": 1796148849973.112
+        "start": 1796204107140.203,
+        "end": 1796204171446.075
       }
     ],
-    "started_at": "2026-12-01T17:57:45.241679Z",
+    "started_at": "2026-12-02T09:21:48.737046Z",
     "reward": 1.0,
-    "input": 1484814,
-    "cache": 1391616,
-    "output": 28770
+    "input": 2258278,
+    "cache": 2128384,
+    "output": 23508
   },
-  "a58dfe739ffdf8cd0491b632a3d2e92e92faeacc896247f2e7b78e685da849bc": {
-    "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 535300.0,
-    "agent_ms": 312200.0,
-    "cost": 0.2046712,
-    "provider_calls": 11,
-    "provider_ms": 240712.0,
-    "provider_timed": 11,
-    "tool_calls": 12,
+  "ba66582d29a3715f04f43f54bf6dfd169751d6a370db8434f2a5d2357b03be0a": {
+    "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 959800.0,
+    "agent_ms": 480000.0,
+    "cost": 0.4961,
+    "provider_calls": 27,
+    "provider_ms": 417691.0,
+    "provider_timed": 27,
+    "tool_calls": 26,
     "tool_errors": 0,
     "provider_errors": 0,
-    "tool_ms": 66909.0,
+    "tool_ms": 23100.0,
     "tools": {
-      "shell": {
-        "calls": 5,
-        "errors": 0,
-        "ms": 42463.0,
-        "timed": 5
-      },
-      "patch": {
-        "calls": 4,
-        "errors": 0,
-        "ms": 24387.0,
-        "timed": 4
-      },
-      "read": {
-        "calls": 3,
-        "errors": 0,
-        "ms": 59.0,
-        "timed": 3
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796137552311.093,
-        "end": 1796137555672.4229
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796137555672.6602,
-        "end": 1796137717274.325
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796137717274.914,
-        "end": 1796138029428.618
-      },
-      {
-        "name": "verifier",
-        "start": 1796138042317.046,
-        "end": 1796138087451.288
-      }
-    ],
-    "started_at": "2026-12-01T15:05:52.166904Z",
-    "reward": 1.0,
-    "input": 288122,
-    "cache": 250112,
-    "output": 10364
-  },
-  "698b7e081b7a8277565c099404950245d61441826db75664b251bb690b31f42e": {
-    "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 578000.0,
-    "agent_ms": 499400.0,
-    "cost": 0.3482604,
-    "provider_calls": 17,
-    "provider_ms": 299533.0,
-    "provider_timed": 17,
-    "tool_calls": 43,
-    "tool_errors": 0,
-    "provider_errors": 0,
-    "tool_ms": 206715.0,
-    "tools": {
-      "read": {
-        "calls": 20,
-        "errors": 0,
-        "ms": 430.0,
-        "timed": 20
-      },
-      "shell": {
-        "calls": 15,
-        "errors": 0,
-        "ms": 64839.0,
-        "timed": 15
-      },
-      "patch": {
-        "calls": 6,
-        "errors": 0,
-        "ms": 139826.0,
-        "timed": 6
-      },
-      "glob": {
-        "calls": 2,
-        "errors": 0,
-        "ms": 1620.0,
-        "timed": 2
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796155420515.22,
-        "end": 1796155423460.1208
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796155423460.241,
-        "end": 1796155452873.6301
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796155452873.955,
-        "end": 1796155952257.7478
-      },
-      {
-        "name": "verifier",
-        "start": 1796155965616.93,
-        "end": 1796155998455.103
-      }
-    ],
-    "started_at": "2026-12-01T20:03:40.414067Z",
-    "reward": 1.0,
-    "input": 436258,
-    "cache": 391424,
-    "output": 21945
-  },
-  "8f9400371ed580f75869210573327d711cdbcc3a076ff80936974321be242e0f": {
-    "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 235100.0,
-    "agent_ms": 133600.0,
-    "cost": 0.1157976,
-    "provider_calls": 10,
-    "provider_ms": 73513.0,
-    "provider_timed": 10,
-    "tool_calls": 16,
-    "tool_errors": 0,
-    "provider_errors": 0,
-    "tool_ms": 56375.0,
-    "tools": {
-      "read": {
-        "calls": 9,
-        "errors": 0,
-        "ms": 239.0,
-        "timed": 9
-      },
-      "shell": {
-        "calls": 4,
-        "errors": 0,
-        "ms": 29906.0,
-        "timed": 4
-      },
-      "patch": {
-        "calls": 2,
-        "errors": 0,
-        "ms": 24498.0,
-        "timed": 2
-      },
-      "grep": {
-        "calls": 1,
-        "errors": 0,
-        "ms": 1732.0,
-        "timed": 1
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796157892990.159,
-        "end": 1796157895733.03
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796157895733.15,
-        "end": 1796157955069.5
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796157955070.134,
-        "end": 1796158088659.998
-      },
-      {
-        "name": "verifier",
-        "start": 1796158101100.898,
-        "end": 1796158127995.687
-      }
-    ],
-    "started_at": "2026-12-01T20:44:52.935103Z",
-    "reward": 1.0,
-    "input": 133401,
-    "cache": 107776,
-    "output": 5377
-  },
-  "1a4b1f8a98d5114d44b06edf094dbd82f6181ec1053cbbcad58512152e94ed02": {
-    "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 1422000.0,
-    "agent_ms": 1249200.0,
-    "cost": 0.705864,
-    "provider_calls": 35,
-    "provider_ms": 599003.0,
-    "provider_timed": 35,
-    "tool_calls": 36,
-    "tool_errors": 0,
-    "provider_errors": 0,
-    "tool_ms": 523150.0,
-    "tools": {
-      "shell": {
+      "exec": {
         "calls": 26,
         "errors": 0,
-        "ms": 261961.0,
+        "ms": 23100.0,
         "timed": 26
-      },
-      "patch": {
-        "calls": 6,
-        "errors": 0,
-        "ms": 259828.0,
-        "timed": 6
-      },
-      "read": {
-        "calls": 4,
-        "errors": 0,
-        "ms": 1361.0,
-        "timed": 4
       }
     },
     "phases": [
       {
         "name": "environment_setup",
-        "start": 1796152821566.251,
-        "end": 1796152824460.9429
+        "start": 1796210027873.628,
+        "end": 1796210044975.012
       },
       {
         "name": "agent_setup",
-        "start": 1796152824461.053,
-        "end": 1796152873431.0688
+        "start": 1796210063322.976,
+        "end": 1796210365940.9448
       },
       {
         "name": "agent_execution",
-        "start": 1796152873431.426,
-        "end": 1796154122675.0432
+        "start": 1796210366010.008,
+        "end": 1796210845997.437
       },
       {
         "name": "verifier",
-        "start": 1796154135903.9568,
-        "end": 1796154243469.198
+        "start": 1796210895949.394,
+        "end": 1796210987522.2559
       }
     ],
-    "started_at": "2026-12-01T19:20:21.482315Z",
-    "reward": 0.0,
-    "input": 1356039,
-    "cache": 1276160,
-    "output": 41849
-  },
-  "4fac03a3fe80343c2044e717e746ce078dbca8a7fe989d8f6cf97b06eca76226": {
-    "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 531500.0,
-    "agent_ms": 290100.0,
-    "cost": 0.2219868,
-    "provider_calls": 12,
-    "provider_ms": 225627.0,
-    "provider_timed": 12,
-    "tool_calls": 31,
-    "tool_errors": 1,
-    "provider_errors": 0,
-    "tool_ms": 62163.0,
-    "tools": {
-      "read": {
-        "calls": 19,
-        "errors": 1,
-        "ms": 317.0,
-        "timed": 19
-      },
-      "shell": {
-        "calls": 6,
-        "errors": 0,
-        "ms": 13397.0,
-        "timed": 6
-      },
-      "patch": {
-        "calls": 5,
-        "errors": 0,
-        "ms": 47633.0,
-        "timed": 5
-      },
-      "glob": {
-        "calls": 1,
-        "errors": 0,
-        "ms": 816.0,
-        "timed": 1
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796156887425.8608,
-        "end": 1796156890288.934
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796156890289.052,
-        "end": 1796156946099.55
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796156946100.296,
-        "end": 1796157236159.507
-      },
-      {
-        "name": "verifier",
-        "start": 1796157248897.698,
-        "end": 1796157418898.591
-      }
-    ],
-    "started_at": "2026-12-01T20:28:07.370755Z",
+    "started_at": "2026-12-02T11:13:47.709883Z",
     "reward": 1.0,
-    "input": 265158,
-    "cache": 231168,
-    "output": 13089
+    "input": 1673906,
+    "cache": 1579904,
+    "output": 15006
   },
-  "22d7585e5d8787b6a6e4b5bb566924ed546f0046816f7a6dcf0754882012735a": {
-    "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 1481200.0,
-    "agent_ms": 1231500.0,
-    "cost": 0.7455,
-    "provider_calls": 51,
-    "provider_ms": 1223827,
-    "provider_timed": 51,
-    "tool_calls": 62,
-    "tool_errors": 12,
-    "provider_errors": 0,
-    "tool_ms": 2270.0,
-    "tools": {
-      "bash": {
-        "calls": 30,
-        "errors": 12,
-        "ms": 2080.0,
-        "timed": 30
-      },
-      "read": {
-        "calls": 18,
-        "errors": 0,
-        "ms": 100.0,
-        "timed": 18
-      },
-      "edit": {
-        "calls": 10,
-        "errors": 0,
-        "ms": 70.0,
-        "timed": 10
-      },
-      "write": {
-        "calls": 4,
-        "errors": 0,
-        "ms": 20.0,
-        "timed": 4
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796141070568.896,
-        "end": 1796141089994.761
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796141089995.1128,
-        "end": 1796141274148.088
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796141274149.386,
-        "end": 1796142505651.0771
-      },
-      {
-        "name": "verifier",
-        "start": 1796142519581.7249,
-        "end": 1796142547600.933
-      }
-    ],
-    "started_at": "2026-12-01T16:04:26.421729Z",
-    "reward": 0.0,
-    "input": 1454502,
-    "cache": 1366016,
-    "output": 43194
-  },
-  "9e15e5814be3d5db7c554e50cc28f116139112a638668e59be8bef29c9ff4d55": {
-    "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 915100.0,
-    "agent_ms": 537100.0,
-    "cost": 0.2513,
-    "provider_calls": 7,
-    "provider_ms": 527968,
-    "provider_timed": 7,
-    "tool_calls": 6,
-    "tool_errors": 0,
-    "provider_errors": 0,
-    "tool_ms": 629.0,
-    "tools": {
-      "bash": {
-        "calls": 4,
-        "errors": 0,
-        "ms": 612.0,
-        "timed": 4
-      },
-      "edit": {
-        "calls": 1,
-        "errors": 0,
-        "ms": 10.0,
-        "timed": 1
-      },
-      "write": {
-        "calls": 1,
-        "errors": 0,
-        "ms": 7.0,
-        "timed": 1
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796133320620.936,
-        "end": 1796133325467.864
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796133325468.02,
-        "end": 1796133382402.493
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796133382403.584,
-        "end": 1796133919519.694
-      },
-      {
-        "name": "verifier",
-        "start": 1796133948250.721,
-        "end": 1796134235108.464
-      }
-    ],
-    "started_at": "2026-12-01T13:55:19.990907Z",
-    "reward": 1.0,
-    "input": 82300,
-    "cache": 58112,
-    "output": 19715
-  },
-  "7c2328a09e9b1ef6e0f556d51743607651982c84533f5a3accf63c2ae1c1c578": {
-    "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 747800.0,
-    "agent_ms": 670500.0,
-    "cost": 0.6709,
-    "provider_calls": 41,
-    "provider_ms": 641340,
-    "provider_timed": 41,
-    "tool_calls": 43,
-    "tool_errors": 1,
-    "provider_errors": 0,
-    "tool_ms": 24459.0,
-    "tools": {
-      "bash": {
-        "calls": 30,
-        "errors": 1,
-        "ms": 24380.0,
-        "timed": 30
-      },
-      "write": {
-        "calls": 6,
-        "errors": 0,
-        "ms": 19.0,
-        "timed": 6
-      },
-      "read": {
-        "calls": 5,
-        "errors": 0,
-        "ms": 43.0,
-        "timed": 5
-      },
-      "edit": {
-        "calls": 2,
-        "errors": 0,
-        "ms": 17.0,
-        "timed": 2
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796144729269.8,
-        "end": 1796144732475.2542
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796144732475.3708,
-        "end": 1796144761222.878
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796144761224.111,
-        "end": 1796145431757.654
-      },
-      {
-        "name": "verifier",
-        "start": 1796145444560.959,
-        "end": 1796145476919.625
-      }
-    ],
-    "started_at": "2026-12-01T17:05:29.160296Z",
-    "reward": 1.0,
-    "input": 2341587,
-    "cache": 2243072,
-    "output": 24952
-  },
-  "5b946228fa504e86521d6941b510140ff6a55d1dc09e67a10f0076bd9f397efe": {
-    "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 448300.0,
-    "agent_ms": 326500.0,
-    "cost": 0.3442,
-    "provider_calls": 26,
-    "provider_ms": 263569,
-    "provider_timed": 26,
-    "tool_calls": 25,
-    "tool_errors": 0,
-    "provider_errors": 0,
-    "tool_ms": 47779.0,
-    "tools": {
-      "bash": {
-        "calls": 16,
-        "errors": 0,
-        "ms": 47762.0,
-        "timed": 16
-      },
-      "write": {
-        "calls": 5,
-        "errors": 0,
-        "ms": 5.0,
-        "timed": 5
-      },
-      "read": {
-        "calls": 3,
-        "errors": 0,
-        "ms": 8.0,
-        "timed": 3
-      },
-      "edit": {
-        "calls": 1,
-        "errors": 0,
-        "ms": 4.0,
-        "timed": 1
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796158691087.641,
-        "end": 1796158703730.212
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796158723193.298,
-        "end": 1796158766104.538
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796158766104.948,
-        "end": 1796159092556.777
-      },
-      {
-        "name": "verifier",
-        "start": 1796159115484.305,
-        "end": 1796159139295.466
-      }
-    ],
-    "started_at": "2026-12-01T20:58:11.006961Z",
-    "reward": 1.0,
-    "input": 1057140,
-    "cache": 985856,
-    "output": 10304
-  },
-  "d52566abfb9ff0ad7f11e351ecbe1af8ee3b315ebe0a07e64d3e048fbbafda35": {
+  "22086a3f8cd6dbdf5018db9ca918cf82cd944b60b661d6b4e8777850d3907270": {
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 539300.0,
-    "agent_ms": 312800.0,
-    "cost": 0.2259,
-    "provider_calls": 22,
-    "provider_ms": 297728,
-    "provider_timed": 22,
-    "tool_calls": 21,
-    "tool_errors": 3,
-    "provider_errors": 0,
-    "tool_ms": 6925.0,
-    "tools": {
-      "bash": {
-        "calls": 12,
-        "errors": 2,
-        "ms": 6776.0,
-        "timed": 12
-      },
-      "edit": {
-        "calls": 6,
-        "errors": 1,
-        "ms": 59.0,
-        "timed": 6
-      },
-      "write": {
-        "calls": 2,
-        "errors": 0,
-        "ms": 19.0,
-        "timed": 2
-      },
-      "read": {
-        "calls": 1,
-        "errors": 0,
-        "ms": 71.0,
-        "timed": 1
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796138561581.178,
-        "end": 1796138565125.52
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796138565126.043,
-        "end": 1796138599994.7258
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796138599996.375,
-        "end": 1796138912829.607
-      },
-      {
-        "name": "verifier",
-        "start": 1796138939317.112,
-        "end": 1796139100628.5542
-      }
-    ],
-    "started_at": "2026-12-01T15:22:41.360048Z",
-    "reward": 1.0,
-    "input": 252893,
-    "cache": 200576,
-    "output": 10122
-  },
-  "0dfbda37bc856af811127ff61c17be03f0a25fc4f21b603a382739b6bda20994": {
-    "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 351300.0,
-    "agent_ms": 106800.0,
-    "cost": 0.0845,
-    "provider_calls": 9,
-    "provider_ms": 93655,
-    "provider_timed": 9,
-    "tool_calls": 23,
-    "tool_errors": 2,
-    "provider_errors": 0,
-    "tool_ms": 12734.0,
-    "tools": {
-      "read": {
-        "calls": 14,
-        "errors": 0,
-        "ms": 90.0,
-        "timed": 14
-      },
-      "edit": {
-        "calls": 5,
-        "errors": 0,
-        "ms": 35.0,
-        "timed": 5
-      },
-      "bash": {
-        "calls": 4,
-        "errors": 2,
-        "ms": 12609.0,
-        "timed": 4
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796149259070.718,
-        "end": 1796149261923.64
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796149261923.758,
-        "end": 1796149293113.128
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796149293113.748,
-        "end": 1796149399933.691
-      },
-      {
-        "name": "verifier",
-        "start": 1796149415982.833,
-        "end": 1796149610264.0122
-      }
-    ],
-    "started_at": "2026-12-01T18:20:58.991627Z",
-    "reward": 1.0,
-    "input": 70082,
-    "cache": 47616,
-    "output": 3485
-  },
-  "1ebe91457724bab930f236eb61e3a3a35b877a1733078d52d34fb0549ef23d51": {
-    "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 953100.0,
-    "agent_ms": 773600.0,
-    "cost": 0.4394,
-    "provider_calls": 36,
-    "provider_ms": 568898,
-    "provider_timed": 36,
-    "tool_calls": 42,
-    "tool_errors": 2,
-    "provider_errors": 0,
-    "tool_ms": 199331.0,
-    "tools": {
-      "bash": {
-        "calls": 19,
-        "errors": 2,
-        "ms": 199201.0,
-        "timed": 19
-      },
-      "write": {
-        "calls": 9,
-        "errors": 0,
-        "ms": 24.0,
-        "timed": 9
-      },
-      "edit": {
-        "calls": 7,
-        "errors": 0,
-        "ms": 48.0,
-        "timed": 7
-      },
-      "read": {
-        "calls": 7,
-        "errors": 0,
-        "ms": 58.0,
-        "timed": 7
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796146910796.706,
-        "end": 1796146927949.9
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796146927950.0889,
-        "end": 1796146949599.181
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796146949599.915,
-        "end": 1796147723154.438
-      },
-      {
-        "name": "verifier",
-        "start": 1796147747312.51,
-        "end": 1796147863804.533
-      }
-    ],
-    "started_at": "2026-12-01T17:41:50.689673Z",
-    "reward": 1.0,
-    "input": 975018,
-    "cache": 907008,
-    "output": 21263
-  },
-  "6bd73ef5e5a6d7c273d126668b8740216e2c54c6937d1dd671bb3d72fcf6f5b4": {
-    "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 912100.0,
-    "agent_ms": 692000.0,
-    "cost": 0.2284,
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 478800.0,
+    "agent_ms": 249500.0,
+    "cost": 0.1683,
     "provider_calls": 12,
-    "provider_ms": 416386,
+    "provider_ms": 236467.0,
     "provider_timed": 12,
     "tool_calls": 11,
-    "tool_errors": 2,
-    "provider_errors": 0,
-    "tool_ms": 269567.0,
-    "tools": {
-      "bash": {
-        "calls": 6,
-        "errors": 2,
-        "ms": 269511.0,
-        "timed": 6
-      },
-      "read": {
-        "calls": 3,
-        "errors": 0,
-        "ms": 13.0,
-        "timed": 3
-      },
-      "edit": {
-        "calls": 1,
-        "errors": 0,
-        "ms": 13.0,
-        "timed": 1
-      },
-      "write": {
-        "calls": 1,
-        "errors": 0,
-        "ms": 30.0,
-        "timed": 1
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796136638553.6958,
-        "end": 1796136645196.25
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796136645196.387,
-        "end": 1796136717585.929
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796136717586.3162,
-        "end": 1796137409597.086
-      },
-      {
-        "name": "verifier",
-        "start": 1796137429376.6,
-        "end": 1796137550509.351
-      }
-    ],
-    "started_at": "2026-12-01T14:50:38.433413Z",
-    "reward": 1.0,
-    "input": 185379,
-    "cache": 134656,
-    "output": 11348
-  },
-  "9e54cd5f9990342c0b4d49678f27e882715acfc45c68e55ad12ef9ecf6a399cc": {
-    "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 578700.0,
-    "agent_ms": 496900.0,
-    "cost": 0.389,
-    "provider_calls": 27,
-    "provider_ms": 483476,
-    "provider_timed": 27,
-    "tool_calls": 45,
-    "tool_errors": 2,
-    "provider_errors": 0,
-    "tool_ms": 9954.0,
-    "tools": {
-      "read": {
-        "calls": 15,
-        "errors": 0,
-        "ms": 100.0,
-        "timed": 15
-      },
-      "write": {
-        "calls": 13,
-        "errors": 0,
-        "ms": 30.0,
-        "timed": 13
-      },
-      "bash": {
-        "calls": 9,
-        "errors": 2,
-        "ms": 9762.0,
-        "timed": 9
-      },
-      "edit": {
-        "calls": 8,
-        "errors": 0,
-        "ms": 62.0,
-        "timed": 8
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796154840405.9539,
-        "end": 1796154843480.326
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796154843480.447,
-        "end": 1796154873953.1392
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796154873953.804,
-        "end": 1796155370840.487
-      },
-      {
-        "name": "verifier",
-        "start": 1796155384987.931,
-        "end": 1796155419056.329
-      }
-    ],
-    "started_at": "2026-12-01T19:54:00.338978Z",
-    "reward": 1.0,
-    "input": 517140,
-    "cache": 447744,
-    "output": 20539
-  },
-  "92345d2c199dfc903e2d0bc40f55dfb2ffef538ba9e382f610d71656fd919f08": {
-    "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 181400.0,
-    "agent_ms": 112900.0,
-    "cost": 0.0757,
-    "provider_calls": 8,
-    "provider_ms": 108780,
-    "provider_timed": 8,
-    "tool_calls": 17,
     "tool_errors": 0,
     "provider_errors": 0,
-    "tool_ms": 187.0,
+    "tool_ms": 6100.0,
     "tools": {
-      "read": {
-        "calls": 8,
-        "errors": 0,
-        "ms": 48.0,
-        "timed": 8
-      },
-      "edit": {
-        "calls": 5,
-        "errors": 0,
-        "ms": 41.0,
-        "timed": 5
-      },
-      "bash": {
-        "calls": 4,
-        "errors": 0,
-        "ms": 98.0,
-        "timed": 4
-      }
-    },
-    "phases": [
-      {
-        "name": "environment_setup",
-        "start": 1796157710564.7358,
-        "end": 1796157713275.734
-      },
-      {
-        "name": "agent_setup",
-        "start": 1796157713275.8738,
-        "end": 1796157743517.534
-      },
-      {
-        "name": "agent_execution",
-        "start": 1796157743518.033,
-        "end": 1796157856424.802
-      },
-      {
-        "name": "verifier",
-        "start": 1796157868530.432,
-        "end": 1796157891913.6292
-      }
-    ],
-    "started_at": "2026-12-01T20:41:50.509536Z",
-    "reward": 1.0,
-    "input": 52105,
-    "cache": 39168,
-    "output": 4594
-  },
-  "1f78d0f026265d9eca5a69e448656490621fcb078c8221b48480ddba132c166c": {
-    "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 1829300.0,
-    "agent_ms": 1644300.0,
-    "cost": 0.7885,
-    "provider_calls": 63,
-    "provider_ms": 1219407,
-    "provider_timed": 63,
-    "tool_calls": 64,
-    "tool_errors": 0,
-    "provider_errors": 1,
-    "tool_ms": 416823.0,
-    "tools": {
-      "bash": {
-        "calls": 30,
-        "errors": 0,
-        "ms": 416728.0,
-        "timed": 30
-      },
-      "write": {
-        "calls": 13,
-        "errors": 0,
-        "ms": 28.0,
-        "timed": 13
-      },
-      "edit": {
+      "exec": {
         "calls": 11,
         "errors": 0,
-        "ms": 48.0,
+        "ms": 6100.0,
         "timed": 11
-      },
-      "read": {
-        "calls": 10,
-        "errors": 0,
-        "ms": 19.0,
-        "timed": 10
       }
     },
     "phases": [
       {
         "name": "environment_setup",
-        "start": 1796150990806.292,
-        "end": 1796150993790.2761
+        "start": 1796201802011.932,
+        "end": 1796201805016.6572
       },
       {
         "name": "agent_setup",
-        "start": 1796150993790.408,
-        "end": 1796151022958.579
+        "start": 1796201805016.8208,
+        "end": 1796201956397.9858
       },
       {
         "name": "agent_execution",
-        "start": 1796151022958.953,
-        "end": 1796152667246.849
+        "start": 1796201956399.359,
+        "end": 1796202205884.6372
       },
       {
         "name": "verifier",
-        "start": 1796152695492.894,
-        "end": 1796152820076.3801
+        "start": 1796202226098.063,
+        "end": 1796202280708.697
       }
     ],
-    "started_at": "2026-12-01T18:49:50.728742Z",
+    "started_at": "2026-12-02T08:56:41.901471Z",
     "reward": 1.0,
-    "input": 2306492,
-    "cache": 2217216,
-    "output": 38818
+    "input": 292358,
+    "cache": 268288,
+    "output": 9329
   },
-  "92c1f77810c34c340a8fde74a8cc0c513647b813df1230456fd49050435d839d": {
-    "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
-    "setup": "6eb4724b3693951993c56ddb919918edf572e7d9a8288a65ce6bfdaa651a193c",
-    "run_ms": 437600.0,
-    "agent_ms": 228100.0,
-    "cost": 0.1801,
-    "provider_calls": 13,
-    "provider_ms": 223239,
-    "provider_timed": 13,
-    "tool_calls": 29,
+  "21e14411d9bfd65240fe613ca3f8b5242f207694148f7d5279e81a8916adf6da": {
+    "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 833800.0,
+    "agent_ms": 133400.0,
+    "cost": 0.1119,
+    "provider_calls": 10,
+    "provider_ms": 116881.0,
+    "provider_timed": 10,
+    "tool_calls": 9,
     "tool_errors": 0,
     "provider_errors": 0,
-    "tool_ms": 580.0,
+    "tool_ms": 5600.0,
     "tools": {
-      "read": {
-        "calls": 15,
+      "exec": {
+        "calls": 9,
         "errors": 0,
-        "ms": 79.0,
-        "timed": 15
+        "ms": 5600.0,
+        "timed": 9
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796205664704.105,
+        "end": 1796205672864.1301
       },
-      "edit": {
-        "calls": 10,
+      {
+        "name": "agent_setup",
+        "start": 1796205672864.4832,
+        "end": 1796205906378.894
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796205906396.2979,
+        "end": 1796206039763.21
+      },
+      {
+        "name": "verifier",
+        "start": 1796206077109.971,
+        "end": 1796206497696.872
+      }
+    ],
+    "started_at": "2026-12-02T10:01:03.922577Z",
+    "reward": 1.0,
+    "input": 286050,
+    "cache": 264192,
+    "output": 4173
+  },
+  "95a80d6afa45785542f6c5325a5665e918dc9de53f57e038c8731b685360f522": {
+    "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 1469000.0,
+    "agent_ms": 752700.0,
+    "cost": 0.5219,
+    "provider_calls": 40,
+    "provider_ms": 693301.0,
+    "provider_timed": 40,
+    "tool_calls": 39,
+    "tool_errors": 1,
+    "provider_errors": 0,
+    "tool_ms": 39900.0,
+    "tools": {
+      "exec": {
+        "calls": 39,
+        "errors": 1,
+        "ms": 39900.0,
+        "timed": 39
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796204174235.958,
+        "end": 1796204195259.533
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796204195259.947,
+        "end": 1796204432965.119
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796204432966.448,
+        "end": 1796205185697.297
+      },
+      {
+        "name": "verifier",
+        "start": 1796205319844.589,
+        "end": 1796205643155.183
+      }
+    ],
+    "started_at": "2026-12-02T09:36:14.128116Z",
+    "reward": 1.0,
+    "input": 1623631,
+    "cache": 1561856,
+    "output": 24216
+  },
+  "52289171dbe1d849e7cb279006ae9e366ef8c059a0a81c37d11a0c845e3ee31f": {
+    "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 481300.0,
+    "agent_ms": 345700.0,
+    "cost": 0.3144,
+    "provider_calls": 14,
+    "provider_ms": 326528.0,
+    "provider_timed": 14,
+    "tool_calls": 13,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 14600.0,
+    "tools": {
+      "exec": {
+        "calls": 13,
         "errors": 0,
-        "ms": 64.0,
-        "timed": 10
+        "ms": 14600.0,
+        "timed": 13
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796201318533.166,
+        "end": 1796201321629.812
       },
-      "bash": {
-        "calls": 3,
+      {
+        "name": "agent_setup",
+        "start": 1796201321629.958,
+        "end": 1796201375696.2449
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796201375697.0068,
+        "end": 1796201721429.293
+      },
+      {
+        "name": "verifier",
+        "start": 1796201737678.7578,
+        "end": 1796201799778.909
+      }
+    ],
+    "started_at": "2026-12-02T08:48:38.438956Z",
+    "reward": 1.0,
+    "input": 510535,
+    "cache": 431616,
+    "output": 11340
+  },
+  "8df69d1fa3c5123425469c5c0283a759fd90c1f7b4e146ee64b4d3854221d041": {
+    "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 653500.0,
+    "agent_ms": 463600.0,
+    "cost": 0.3841,
+    "provider_calls": 21,
+    "provider_ms": 441956.0,
+    "provider_timed": 21,
+    "tool_calls": 20,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 14800.0,
+    "tools": {
+      "exec": {
+        "calls": 20,
         "errors": 0,
-        "ms": 433.0,
-        "timed": 3
+        "ms": 14800.0,
+        "timed": 20
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796208519845.8618,
+        "end": 1796208526217.843
       },
-      "write": {
+      {
+        "name": "agent_setup",
+        "start": 1796208526217.966,
+        "end": 1796208608839.674
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796208608840.7158,
+        "end": 1796209072397.825
+      },
+      {
+        "name": "verifier",
+        "start": 1796209119103.373,
+        "end": 1796209172655.373
+      }
+    ],
+    "started_at": "2026-12-02T10:48:39.147695Z",
+    "reward": 1.0,
+    "input": 733787,
+    "cache": 673920,
+    "output": 19699
+  },
+  "b7df66d29f25458e6ea7af9db38ae89f8cfc8ecbb2f7be68b744ef4ac7b7c6b0": {
+    "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 255300.0,
+    "agent_ms": 118000.0,
+    "cost": 0.11,
+    "provider_calls": 9,
+    "provider_ms": 111984.0,
+    "provider_timed": 9,
+    "tool_calls": 8,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 800.0,
+    "tools": {
+      "exec": {
+        "calls": 8,
+        "errors": 0,
+        "ms": 800.0,
+        "timed": 8
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796209768407.251,
+        "end": 1796209771800.3372
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796209771800.658,
+        "end": 1796209853040.4539
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796209853042.037,
+        "end": 1796209970995.599
+      },
+      {
+        "name": "verifier",
+        "start": 1796209989846.199,
+        "end": 1796210023591.9211
+      }
+    ],
+    "started_at": "2026-12-02T11:09:28.272210Z",
+    "reward": 1.0,
+    "input": 200724,
+    "cache": 178560,
+    "output": 4785
+  },
+  "98c4336d7089fb5cd82f17e7f8c7bd93bf608aeecb57cb5cc0427f3c14f034de": {
+    "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 1978400.0,
+    "agent_ms": 1514700.0,
+    "cost": 1.0286,
+    "provider_calls": 62,
+    "provider_ms": 1255500.0,
+    "provider_timed": 62,
+    "tool_calls": 61,
+    "tool_errors": 1,
+    "provider_errors": 0,
+    "tool_ms": 252600.0,
+    "tools": {
+      "exec": {
+        "calls": 60,
+        "errors": 1,
+        "ms": 241400.0,
+        "timed": 60
+      },
+      "wait": {
         "calls": 1,
         "errors": 0,
-        "ms": 4.0,
+        "ms": 11200.0,
         "timed": 1
       }
     },
     "phases": [
       {
         "name": "environment_setup",
-        "start": 1796156448807.403,
-        "end": 1796156451535.311
+        "start": 1796206525282.441,
+        "end": 1796206533504.494
       },
       {
         "name": "agent_setup",
-        "start": 1796156451535.4258,
-        "end": 1796156481136.528
+        "start": 1796206533505.269,
+        "end": 1796206690439.424
       },
       {
         "name": "agent_execution",
-        "start": 1796156481137.154,
-        "end": 1796156709202.5508
+        "start": 1796206690445.04,
+        "end": 1796208205176.0818
       },
       {
         "name": "verifier",
-        "start": 1796156721707.549,
-        "end": 1796156886350.621
+        "start": 1796208258498.922,
+        "end": 1796208503130.626
       }
     ],
-    "started_at": "2026-12-01T20:20:48.747776Z",
+    "started_at": "2026-12-02T10:15:24.731545Z",
     "reward": 1.0,
-    "input": 156528,
-    "cache": 120576,
-    "output": 9611
+    "input": 3390187,
+    "cache": 3303680,
+    "output": 52519
+  },
+  "04356d9bb0bdb0bc7638c2d4d5a13f3a698c023f0097e7b8d12c59adb843dd24": {
+    "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
+    "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
+    "run_ms": 589600.0,
+    "agent_ms": 281300.0,
+    "cost": 0.1974,
+    "provider_calls": 11,
+    "provider_ms": 269039.0,
+    "provider_timed": 11,
+    "tool_calls": 10,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 6400.0,
+    "tools": {
+      "exec": {
+        "calls": 10,
+        "errors": 0,
+        "ms": 6400.0,
+        "timed": 10
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796209175899.3152,
+        "end": 1796209179534.1848
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796209179534.3372,
+        "end": 1796209281349.841
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796209281351.229,
+        "end": 1796209562605.8828
+      },
+      {
+        "name": "verifier",
+        "start": 1796209580729.547,
+        "end": 1796209765268.508
+      }
+    ],
+    "started_at": "2026-12-02T10:59:35.701373Z",
+    "reward": 1.0,
+    "input": 329937,
+    "cache": 302720,
+    "output": 11265
   }
 }

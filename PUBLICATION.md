@@ -55,11 +55,11 @@ the values per round, and the passes per task. Then it shows one tab for each ro
 the selected tab (`view=round-2`) and the General or Normalized tab (`tab=normalized`).
 
 All published trials use `openai/gpt-6.2-sol` with medium reasoning (`public_report.MODEL`).
-The publication refuses a trial of another model. The comparison selects 12 tasks for Codex,
-OpenCode and Pi, from the run `gpt-7613e59` (`gpt-7613e59/r1` to `r5`), natively on arm64.
-Add a round to `public_report.ROUNDS` only after it is sealed. The other agents join when they have
-sealed rounds of the same model. The results of the earlier model (gpt-6.1-sol) are removed from
-`results/` and from the page. Git history keeps them.
+The publication refuses a trial of another model. The comparison selects 12 tasks for each agent
+from its own run `<agent>-46f9b5b` (`codex-46f9b5b/r1` to `r5`), natively on arm64. The agents run
+one after the other: Codex, OpenCode, Pi, Samizdat, then Kmet eval-only. Add an agent or a round to
+`public_report.ROUNDS` only after it is sealed. The results of the earlier model (gpt-6.1-sol) are
+removed from `results/` and from the page. Git history keeps them.
 
 A source lists each harness commit of its agent. Each trial gets the setup of the last run record of
 its agent that started before the trial. Each published trial must have each compared value: cost,
@@ -70,7 +70,7 @@ checksum, agent version and setup. Other trials are not substituted.
 
 A seal proves that recorded hashes did not change, not fairness or correctness. The rounds run in
 a Podman VM on an Apple Silicon Mac: a MacBook Pro with Apple M4 Max (14 cores, 36 GB) and a VM
-with 12 CPUs and 24 GiB. A run record without an engine counts as emulated. The page marks an
+with 12 CPUs and 12 GiB. A run record without an engine counts as emulated. The page marks an
 agent with an emulated round with `*`. New rounds on a host of another CPU need `--allow-emulation`.
 
 `results/*-transcripts-seal.json` contains local evidence paths and hashes, not file contents.
