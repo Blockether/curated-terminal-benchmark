@@ -176,7 +176,7 @@ def round_trials(root, agent, name):
         other = sealed(root, repeat)
         [new] = [r for r in other["rows"] if r["agent"] == agent and r["task"] == row["task"]]
         # Only an interrupted trial is repeated, on the same task, agent and setup.
-        require(row["error"] is not None)
+        # collect_metrics checks the local evidence of the interruption (interrupted).
         require(new["task_checksum"] == row["task_checksum"])
         require(new["agent_version"] == row["agent_version"])
         require(setup_id(trial_run(other, agent, new)) == setup_id(trial_run(seal, agent, row)))
@@ -511,11 +511,33 @@ def validate_metrics(metrics, data):
     return metrics
 
 
+def interrupted(root, row):
+    """Whether infrastructure interrupted a sealed trial: an error, or a lost provider response.
+
+    A lost response leaves the usage of its call unrecorded, so the tokens and cost are unknown.
+    """
+    if row["error"] is not None:
+        return True
+    from ctb.report.trials import load
+
+    path = root / row["result"]
+    require(hashlib.sha256(path.read_bytes()).hexdigest() == row["result_sha256"])
+    return layout.usage(load(path.parent, root / "jobs"))[0] is None
+
+
 def collect_metrics(root):
     """Read local evidence once; publish only checked numeric fields and known tool names."""
     from ctb.report.trials import load
 
     data = from_seals(root)
+    for agent, name, task in REPLACED:
+        if name in SELECTION.get(agent, ()):
+            [row] = [
+                r
+                for r in sealed(root, name)["rows"]
+                if r["agent"] == agent and r["task"].removeprefix("terminal-bench/") == task
+            ]
+            require(interrupted(root, row))
     metrics = {}
     for agent, _, name in selected():
         for seal, row in round_trials(root, agent, name)[1]:

@@ -88,6 +88,26 @@ class PublicReportTests(unittest.TestCase):
             [{"task": task, "round": "repeat", "seal_sha256": repeat["digest"]}],
         )
 
+    def test_only_an_error_or_unrecorded_usage_counts_as_interrupted(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            result = root / "jobs" / "r" / "t" / "result.json"
+            result.parent.mkdir(parents=True)
+            result.write_bytes(b"{}")
+            row = {
+                "error": None,
+                "result": "jobs/r/t/result.json",
+                "result_sha256": p.hashlib.sha256(b"{}").hexdigest(),
+            }
+            self.assertTrue(p.interrupted(root, {**row, "error": "RuntimeError"}))
+            with mock.patch("ctb.report.trials.load", return_value={}):
+                with mock.patch.object(p.layout, "usage", return_value=(10, 0, 5)):
+                    self.assertFalse(p.interrupted(root, row))
+                with mock.patch.object(p.layout, "usage", return_value=(None, None, None)):
+                    self.assertTrue(p.interrupted(root, row))
+            with self.assertRaises(ValueError):
+                p.interrupted(root, {**row, "result_sha256": "0" * 64})
+
     def test_render_has_real_results_and_no_external_requests(self):
         text = p.render(self.data, self.metrics).decode()
         self.assertIn(f"{p.trial_count()} trials", text)

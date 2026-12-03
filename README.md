@@ -154,7 +154,7 @@ The mean view also shows reliability: `Passed every round` counts the tasks that
 To add an agent to a run later, run it with the same round names.
 `seal` and `metrics` write `results/<round>.json` and `results/<round>-metrics.json`.
 Run a trial that infrastructure interrupted again alone, at the same harness commit, under a new round name.
-`REPLACED` in `src/ctb/public_report.py` names the repeat. The report uses it only for a trial with an error and only
+`REPLACED` in `src/ctb/public_report.py` names the repeat. The report uses it only for a trial with an error, or for a trial where a lost provider response left the usage of a call unrecorded, and only
 when the task checksum, the agent version and the setup are the same. The page shows the round of the repeat.
 
 ## Run the full Vis suite

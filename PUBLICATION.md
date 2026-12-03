@@ -65,8 +65,10 @@ A source lists each harness commit of its agent. Each trial gets the setup of th
 its agent that started before the trial. Each published trial must have each compared value: cost,
 tokens, calls, tool calls, tool errors and times. The publication refuses a trial without one of
 them and names it. `public_report.REPLACED` names a trial that infrastructure interrupted and its
-repeat round. The report accepts a repeat only for a trial with an error and with the same task
-checksum, agent version and setup. Other trials are not substituted.
+repeat round. The report accepts a repeat only for a trial with an error, or for a trial where a
+lost provider response left the usage of a call unrecorded (`public_report.interrupted`). The
+repeat must have the same task checksum, agent version and setup. Other trials are not
+substituted.
 
 A seal proves that recorded hashes did not change, not fairness or correctness. The rounds run in
 a Podman VM on an Apple Silicon Mac: a MacBook Pro with Apple M4 Max (14 cores, 36 GB) and a VM
