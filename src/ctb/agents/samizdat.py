@@ -12,6 +12,7 @@ from harbor.models.agent.context import AgentContext
 from ctb import arch
 from ctb.agents.base import EFFORT, VERBOSITY, CuratedAgent, proxy_env
 from ctb.paths import ARTIFACTS
+from ctb.resources import files_footprint
 
 # The newest main commit on 30 November 2026; release v0.3.3 is older.
 COMMIT = "b9a0ca0e9850e30b542614d89bab551423e4f7c3"
@@ -25,11 +26,15 @@ SAMIZDAT = f"/installed-agent/samizdat-{VERSION}-{arch.GNU}-linux/samizdat"
 # on PATH and the git deps of that child: the archive carries both. Without them every eval answered
 # "image-down" (jolt: not found) in round samizdat-46f9b5b/r1.
 JOLT = f"/installed-agent/samizdat-{VERSION}-{arch.GNU}-linux/jolt"
+#: The Samizdat server and the jolt process of its eval tool run from here.
+HOME = str(Path(SAMIZDAT).parent)
 RUN_LOG = "samizdat-run.json"
 
 
 class Samizdat(CuratedAgent):
     ARCHIVE = ARTIFACTS / ARCHIVE_NAME
+    # samizdat_drive.py is harness code that only sends the task to the server: it is not counted.
+    FOOTPRINT = files_footprint(package=(HOME,))
     SYSTEM_PACKAGES: ClassVar[dict[str, PackageSpec]] = {
         **CuratedAgent.SYSTEM_PACKAGES,
         "samizdat_libraries": PackageSpec(

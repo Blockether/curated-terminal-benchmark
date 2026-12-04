@@ -12,6 +12,7 @@ from ctb.cli import host_env, image_deps
 from ctb.proxy import codex_body
 from ctb.report import transcripts
 from ctb.report.trials import summarize
+from ctb.resources import summary
 
 
 @pytest.fixture
@@ -211,3 +212,41 @@ def test_samizdat_tool_times_come_from_the_harness_events(tmp_path):
     [tool] = [e for e in events if e["kind"] == "tool"]
     assert (tool["ms"], tool["ms_source"]) == (43, "derived")
     assert summarize(events)["tool_ms"] == 43
+
+
+def test_samizdat_memory_counts_its_server_and_the_jolt_of_eval(tmp_path):
+    home = samizdat_module.HOME
+    assert f"package\\t%s\\n' {home};" in Samizdat.FOOTPRINT
+    rows = [
+        {"kind": "start", "epoch": 0, "interval": 1.0, "tick": 100},
+        {"kind": "proc", "pid": 2, "ppid": 0, "start": 1, "exe": "/usr/bin/bash", "argv": ["bash"]},
+        {
+            "kind": "proc",
+            "pid": 3,
+            "ppid": 2,
+            "start": 2,
+            "exe": samizdat_module.SAMIZDAT,
+            "argv": [],
+        },
+        {
+            "kind": "proc",
+            "pid": 4,
+            "ppid": 3,
+            "start": 3,
+            "exe": f"{samizdat_module.JOLT}/bin/jolt",
+            "argv": [],
+        },
+        *(
+            {
+                "kind": "sample",
+                "t": t,
+                "cpu_usec": 0,
+                "mem": 0,
+                "procs": [[2, 1 << 20, 0], [3, 2 << 30, 0], [4, 1 << 28, 0]],
+            }
+            for t in (0.0, 1.0)
+        ),
+    ]
+    (tmp_path / "resources.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
+    (tmp_path / "footprint.json").write_text(json.dumps({"package": {"paths": [home], "bytes": 1}}))
+    assert summary(tmp_path)["agent_rss_max"] == (2 << 30) + (1 << 28)
