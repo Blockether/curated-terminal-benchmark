@@ -479,6 +479,486 @@
       "result_sha256": "04356d9bb0bdb0bc7638c2d4d5a13f3a698c023f0097e7b8d12c59adb843dd24",
       "run": 5,
       "task": "wal-recovery-ordering"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "0d77a39ee4e2d888993827876354e11b3189b1cf3d0c491ac41b564df9712b5b",
+      "run": 1,
+      "task": "bun-sourcemap-leak"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "6689197fc360dcb734c6239569ff03bd63dedee37a9c38fc9dfdbf13c38eb1a4",
+      "run": 1,
+      "task": "html-js-filter"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "e9db3597cf94889ece3a4ce6495b89e943e9a758a6a96f4518dbe1945808d029",
+      "run": 1,
+      "task": "interleaved-vigenere"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "40718ca85752b206484800f9c213a925488098f149416a1a0ae56e4fcc50ea64",
+      "run": 1,
+      "task": "kv-live-surgery"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "5cea5286fee0cb93afac942d6ea8b1dec03dc8850b429e9baf7cbbf0e208361a",
+      "run": 1,
+      "task": "music-harmony"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "568bd1e3f56cb1f1e038e0e86261bcb582175c15d9da29ea601351f8c1d195ee",
+      "run": 1,
+      "task": "mvcc-lsm-compaction"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "13cc92582dac53abdbb3b4e1f183af0b4e6921c936db753077dc52332feae4f7",
+      "run": 1,
+      "task": "payments-pipeline-fix"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "8d93530b045be08f9e77be72062391936dc443579f469911f7d0fcb629f19d80",
+      "run": 1,
+      "task": "photonic-waveguide-routing"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "fc126f7da1a983084a1701d59911fb77672a1c00df842367f11bc0cf32e81ffa",
+      "run": 1,
+      "task": "react-lead-form"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "39bd299c3a5ca1a183611dc79f8cd2b016637b2d16394f3f1543f3c0111bf6b3",
+      "run": 1,
+      "task": "session-window-debug"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "57ea4950cd6221b8954e3ea60643ac7805c6ce1bb2fea06f090b2fdebe5896d3",
+      "run": 1,
+      "task": "vf2-speedup-networkx"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "51b42d33a16aa8810162c6f263eee35d3650ac9e610302b54a025dd47c07580f",
+      "run": 1,
+      "task": "wal-recovery-ordering"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": false,
+      "result_sha256": "56f04f5413e9d42a4e62eed5c03064ebe752c5e75077f91a6d9ec9181b8b547e",
+      "run": 2,
+      "task": "bun-sourcemap-leak"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "9a1b9bc04ea283f00683f182e3e5c7ddf84aa0b9de3798a3e1ab47217e8cce89",
+      "run": 2,
+      "task": "html-js-filter"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "d30b9dd1df6796323469002aef931f69e895065624f1206013b6ecd12645839d",
+      "run": 2,
+      "task": "interleaved-vigenere"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "e44c7d6969b6bb5faab6b09ebd72f55fd0c190bac8b39a0b720d834edf765941",
+      "run": 2,
+      "task": "kv-live-surgery"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "35996866cee41d1330eecce684536538837d5963ea06d2c5144c6b4d472cee17",
+      "run": 2,
+      "task": "music-harmony"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "fab9ea6dcee1a2ab3904caa57a38ed28017b5a3b64a961c963eef24ba507da08",
+      "run": 2,
+      "task": "mvcc-lsm-compaction"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "59900cce7d2c9033fa0ab16007fc03bc41d8ebdfc2d4bc81c19dbfb63077a14f",
+      "run": 2,
+      "task": "payments-pipeline-fix"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "88420ffb7e9769197f65372f5a6d501ff52240779f04cf6ef279d9e3eafece2f",
+      "run": 2,
+      "task": "photonic-waveguide-routing"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "645335ada73feba2990b2aec9a70f8b525894e155f193ecf22e8b9411444e5de",
+      "run": 2,
+      "task": "react-lead-form"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "93c82dc92c097629daad1239022536f3792152ad0465c022303af76e9c99043d",
+      "run": 2,
+      "task": "session-window-debug"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "4864ba8ba1b452bd235968a0db46aaac0becc2511a1a279e78a37d317a4159be",
+      "run": 2,
+      "task": "vf2-speedup-networkx"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "10e4ed25a01cc3e5e864a18806da1944274b0189c776ccf2cace32f1fe7a5d4c",
+      "run": 2,
+      "task": "wal-recovery-ordering"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "8e2122068a039c89898419cc941d63f3a1083110a601ee59fc2f8524d9da8de4",
+      "run": 3,
+      "task": "bun-sourcemap-leak"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "ccbfc33ed0c139d959be5fade5327afa277bbb8a40e9f1f5f2d0b469077e3c8c",
+      "run": 3,
+      "task": "html-js-filter"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "0e4c1f84d6751e5c840ee5519909891deb8e199ec9b85bc80804f659bab95879",
+      "run": 3,
+      "task": "interleaved-vigenere"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "b20b32248908e01b6c362acfc656e275526774d7b67aa7cad53441b37ae164da",
+      "run": 3,
+      "task": "kv-live-surgery"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "d80f2afcae6cb6ce0a5dc22f1330a0bbbd24e25ef53e0d9460fc64a0bb8df4f7",
+      "run": 3,
+      "task": "music-harmony"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "f81b153442dc38b94c7873af8318bfd385b38b69a6c28096477d567c834e4b6e",
+      "run": 3,
+      "task": "mvcc-lsm-compaction"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "c26f331380ffd9b3a8bf0e51a18d060d3ae8f5d602e80bab84543d855e77ccb3",
+      "run": 3,
+      "task": "payments-pipeline-fix"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "8bcf4500ba48054386d19e8c513e2f114417e7d4c215323599ec7e69b111b413",
+      "run": 3,
+      "task": "photonic-waveguide-routing"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "5272b7496901d8a73f2540fd2d0f9787bfc88895c34bc979d1190be602686a19",
+      "run": 3,
+      "task": "react-lead-form"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "fce534bfeac4379762d210914914007b388d7bb5a78f684cfe32d7c94c54b72b",
+      "run": 3,
+      "task": "session-window-debug"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "0330a7275c40335d13a8d06abfad420f80cfdb7b858468f977ff436b335bbbd2",
+      "run": 3,
+      "task": "vf2-speedup-networkx"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "bf31523ca0d6bc4ea9fcf72a58a6af60594f1b4065adfd2a06a9cb67caab0182",
+      "run": 3,
+      "task": "wal-recovery-ordering"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "750505e9c2f17df3ff7b6c2e44b9cb392e0b5037f055248b1d122a8cde7143e1",
+      "run": 4,
+      "task": "bun-sourcemap-leak"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "98583ab5a4434e20c3a4ad92478fab552ca28b146d5d04157c62928be9fbceea",
+      "run": 4,
+      "task": "html-js-filter"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "46fbabedea1b88e4c8ed6ba618d776314d6506102d4c52c70659e50c576a760a",
+      "run": 4,
+      "task": "interleaved-vigenere"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "ea66f067133a74659dec78945e27912e661fea1fa926d7ed972b1ce776b5405e",
+      "run": 4,
+      "task": "kv-live-surgery"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "c64f1d91130cbcf934cb2ffd9e3d0093f71098b394458d1d3ffc0eaeb46c134d",
+      "run": 4,
+      "task": "music-harmony"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "19a0bb179e8ee8cfe7c9a9a10447a3ee207db0cf5d0f9e217c34ca810bb83a72",
+      "run": 4,
+      "task": "mvcc-lsm-compaction"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "3c0c5581254501bca5836c9f99babde5386a8ca362b6c443e0fe3edd691f5cd0",
+      "run": 4,
+      "task": "payments-pipeline-fix"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "88434668b3b0cfeecd8f4ab97094be168fe13965118ec70ca60336449bd48d40",
+      "run": 4,
+      "task": "photonic-waveguide-routing"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "445c6226448a0aa188b6788f015250fcf27e4031f92cb4c0e7aa66fb2be0d455",
+      "run": 4,
+      "task": "react-lead-form"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "7e6f0627e3181017d9c5e098e9acb3272359779cd3a298f9d46bede2f2230dad",
+      "run": 4,
+      "task": "session-window-debug"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "e136994baabae379a84d69c0893860d63929bdb5429c3f0e2dc28960b47bc1d4",
+      "run": 4,
+      "task": "vf2-speedup-networkx"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "d3d870d797c18935ab862a56149714080b9b7831c4d669c80900418c119aa0b7",
+      "run": 4,
+      "task": "wal-recovery-ordering"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "008d58a11c7c1e3c2637a842a7c0a8aecf56864a08f75c96f8a9c76444ebe9fc",
+      "run": 5,
+      "task": "bun-sourcemap-leak"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "5016bcb66b34c9d5b73aa7e40dd57380f3765f3e087b0d3a646e3009b840199d",
+      "run": 5,
+      "task": "html-js-filter"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": false,
+      "result_sha256": "ef40b36ec3c0c436362f716d0c5d5c6fcff217dc9e1ae170c387d958cc7c7aa5",
+      "run": 5,
+      "task": "interleaved-vigenere"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "54988e4823c2fc8ff97211438d00cf8b56457564c8243fcc2a15f4432f50c124",
+      "run": 5,
+      "task": "kv-live-surgery"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "df97db064d21b3fcb55cba233f0316b6ba12ff09a6089b74bdebb62f01ded9fb",
+      "run": 5,
+      "task": "music-harmony"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "1f9e4fc4dc0f114f2ffa0d6b3a0a5084d8d50685e09b272fe83b593becd9ad9d",
+      "run": 5,
+      "task": "mvcc-lsm-compaction"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "901b00d3472e685348de81009ba96231ded5acfe69086226b17b8a92ffeba517",
+      "run": 5,
+      "task": "payments-pipeline-fix"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "032f8afc5668e59979ed9c2bc8011c8f17e3c44cc539a42f706eff0c075beed8",
+      "run": 5,
+      "task": "photonic-waveguide-routing"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "e66a2b344b90342220243410133e4f83f0cfdc5e9eeefda531efa0bcb699ef45",
+      "run": 5,
+      "task": "react-lead-form"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "23aef5d56a5aa62457fefea663c6c5fbb6221d4ea4c3e4f8a227ede8b076c086",
+      "run": 5,
+      "task": "session-window-debug"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "aac4a52e8f16aee7c360b5fd2bba9ee55b7baa79550cb3da23c157dc6651e519",
+      "run": 5,
+      "task": "vf2-speedup-networkx"
+    },
+    {
+      "agent": "opencode",
+      "error": null,
+      "passed": true,
+      "result_sha256": "9c7cafa8f76916cd8c39e58f26198c81b0d29443d8f8ef28f34202308bbed478",
+      "run": 5,
+      "task": "wal-recovery-ordering"
     }
   ],
   "schema": 2,
@@ -544,6 +1024,64 @@
         "replaced": [],
         "round": "codex-46f9b5b/r5",
         "seal_sha256": "4393fc314c4643543c174c538b01fd9cd7022c3cc9387214f05f402537d594d8"
+      }
+    ],
+    "opencode": [
+      {
+        "agent_version": "2.4.3",
+        "emulated": false,
+        "harness_commits": [
+          "46f9b5b2695930ca8ccd7078d687d469a5c64957"
+        ],
+        "replaced": [],
+        "round": "opencode-46f9b5b/r1",
+        "seal_sha256": "bc079923503791bd416e29f3d650970e29f34c033cad4e6f69fc5387de16e7fd"
+      },
+      {
+        "agent_version": "2.4.3",
+        "emulated": false,
+        "harness_commits": [
+          "46f9b5b2695930ca8ccd7078d687d469a5c64957"
+        ],
+        "replaced": [],
+        "round": "opencode-46f9b5b/r2",
+        "seal_sha256": "59fcc95b7a2e5cab12de1bbf570e37a2340892fad85019ec55a62b8cc8518f3d"
+      },
+      {
+        "agent_version": "2.4.3",
+        "emulated": false,
+        "harness_commits": [
+          "46f9b5b2695930ca8ccd7078d687d469a5c64957"
+        ],
+        "replaced": [],
+        "round": "opencode-46f9b5b/r3",
+        "seal_sha256": "7151400d3b97d97ad37541a0ab892bdbc1b0c2088250badabe078a7aa8f91c47"
+      },
+      {
+        "agent_version": "2.4.3",
+        "emulated": false,
+        "harness_commits": [
+          "46f9b5b2695930ca8ccd7078d687d469a5c64957"
+        ],
+        "replaced": [],
+        "round": "opencode-46f9b5b/r4",
+        "seal_sha256": "e7dd39f7ddcc673608159c841d4a40105584fa2d1f7b4bed3b6b1e4e4740bfd9"
+      },
+      {
+        "agent_version": "2.4.3",
+        "emulated": false,
+        "harness_commits": [
+          "46f9b5b2695930ca8ccd7078d687d469a5c64957"
+        ],
+        "replaced": [
+          {
+            "round": "opencode-retry-46f9b5b/r1",
+            "seal_sha256": "1889f30259c592404eb8c48ffc875a302438062729833839a8b3318fd76d728b",
+            "task": "interleaved-vigenere"
+          }
+        ],
+        "round": "opencode-46f9b5b/r5",
+        "seal_sha256": "e9712aecbcff923b046916edb08b3ce1c96408d7816e0ecae1fe0ef72453c666"
       }
     ]
   }
