@@ -17,13 +17,14 @@ MODEL = "openai/gpt-6.2-sol"
 #: The sealed rounds of each agent, in order: round 1 first. Each round has every task once.
 #: Add a round here only after it is sealed.
 #: Each agent has its own run `<agent>-<RUN>`. An agent joins when its rounds are sealed.
-RUN, ROUNDS = "46f9b5b", {"codex": 5}
+RUN, ROUNDS = "46f9b5b", {"codex": 5, "opencode": 5}
 SELECTION = {a: tuple(f"{a}-{RUN}/r{n}" for n in range(1, k + 1)) for a, k in ROUNDS.items()}
 #: Trials that infrastructure interrupted, repeated alone with the same harness commit:
 #: (agent, round, task) -> the round of the repeat. The repeat must have the same setup.
 REPLACED = {
     ("codex", "codex-46f9b5b/r3", "mvcc-lsm-compaction"): "codex-retry-46f9b5b/r1",
     ("codex", "codex-46f9b5b/r3", "vf2-speedup-networkx"): "codex-retry-46f9b5b/r1",
+    ("opencode", "opencode-46f9b5b/r5", "interleaved-vigenere"): "opencode-retry-46f9b5b/r1",
 }
 TASKS = (
     "bun-sourcemap-leak",

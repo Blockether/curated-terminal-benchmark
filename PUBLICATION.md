@@ -56,10 +56,10 @@ the selected tab (`view=round-2`) and the General or Normalized tab (`tab=normal
 
 All published trials use `openai/gpt-6.2-sol` with medium reasoning (`public_report.MODEL`).
 The publication refuses a trial of another model. The comparison selects 12 tasks for each agent
-from its own run `<agent>-46f9b5b` (`codex-46f9b5b/r1` to `r5`), natively on arm64. The agents run
-one after the other: Codex, OpenCode, Pi, Samizdat, then Kmet eval-only. Add an agent or a round to
-`public_report.ROUNDS` only after it is sealed. The results of the earlier model (gpt-6.1-sol) are
-removed from `results/` and from the page. Git history keeps them.
+from its own run `<agent>-46f9b5b` (for example `codex-46f9b5b/r1` to `r5`), natively on arm64.
+The agents run one after the other: Codex, OpenCode, Pi, Samizdat, then Kmet eval-only. Add an
+agent or a round to `public_report.ROUNDS` only after it is sealed. The results of the earlier model
+(gpt-6.1-sol) are removed from `results/` and from the page. Git history keeps them.
 
 A source lists each harness commit of its agent. Each trial gets the setup of the last run record of
 its agent that started before the trial. Each published trial must have each compared value: cost,
