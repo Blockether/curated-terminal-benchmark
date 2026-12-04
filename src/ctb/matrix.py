@@ -25,6 +25,8 @@ class AgentSpec:
     experiment: bool = False
     #: A paused arm also runs only when --agents names it.
     paused: bool = False
+    #: The least memory (MB) of the trial's containers: a task that asks for less gets this much.
+    memory_mb: int | None = None
 
 
 AGENTS = {
@@ -46,7 +48,11 @@ AGENTS = {
         # Xi does not use prompt caching yet.
         AgentSpec("xi", "ctb.agents.xi:Xi", ("openai",), paused=True),
         # Samizdat reaches GPT through the host proxy (ctb.proxy).
-        AgentSpec("samizdat", "ctb.agents.samizdat:Samizdat", ("openai",), proxy=True),
+        # Its server takes 2 GiB; in a 4 GiB task the agent's own program and the server ran
+        # out of memory together (samizdat-46f9b5b/r2 interleaved-vigenere).
+        AgentSpec(
+            "samizdat", "ctb.agents.samizdat:Samizdat", ("openai",), proxy=True, memory_mb=6144
+        ),
         # Wisp cannot refresh a ChatGPT token, so it also uses the host proxy.
         AgentSpec("wisp", "ctb.agents.wisp:Wisp", ("openai",), proxy=True),
         # GPT uses each harness's native subscription login.

@@ -432,6 +432,19 @@ def test_kmet_eval_only_uses_the_kmet_install_without_harbor_kwargs():
     assert "--ak" not in command
 
 
+def test_samizdat_gets_at_least_6_gib(tmp_path, monkeypatch):
+    for task, memory in (("small", 4096), ("large", 12288)):
+        (tmp_path / task).mkdir()
+        (tmp_path / task / "task.toml").write_text(f"[environment]\nmemory_mb = {memory}\n")
+    monkeypatch.setattr(cli, "DATASET", tmp_path)
+    small = harbor_command(Trial(AGENTS["samizdat"], "openai", "small"), Path("/j"), 0.25)
+    large = harbor_command(Trial(AGENTS["samizdat"], "openai", "large"), Path("/j"), 0.25)
+    other = harbor_command(Trial(AGENTS["kmet-eval-only"], "openai", "small"), Path("/j"), 0.25)
+    assert small[small.index("--override-memory-mb") + 1] == "6144"
+    assert "--override-memory-mb" not in large
+    assert "--override-memory-mb" not in other
+
+
 def test_builtin_agents_get_effort_and_a_pinned_version_as_harbor_kwargs():
     command = harbor_command(Trial(AGENTS["codex"], "openai", "t"), Path("/j"), 0.25)
     assert command[command.index("-a") + 1] == "ctb.agents.codex:Codex"

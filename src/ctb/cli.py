@@ -285,6 +285,12 @@ def host_env(trial: Trial, secret_dir: Path, proxy: Proxy | None = None) -> dict
     return env
 
 
+def task_memory_mb(task: str) -> int:
+    """The memory (MB) that the task asks for its container; 0 when it gives none."""
+    info = tomllib.loads((DATASET / task / "task.toml").read_text())
+    return info.get("environment", {}).get("memory_mb") or 0
+
+
 def harbor_command(trial: Trial, jobs: Path, multiplier: float) -> list[str]:
     command = [
         str(Path(sys.executable).parent / "harbor"),
@@ -317,6 +323,9 @@ def harbor_command(trial: Trial, jobs: Path, multiplier: float) -> list[str]:
         "--verifier",
         VERIFIER,
     ]
+    # Harbor gives the override to the agent's and to the verifier's container.
+    if trial.agent.memory_mb and task_memory_mb(trial.task) < trial.agent.memory_mb:
+        command += ["--override-memory-mb", str(trial.agent.memory_mb)]
     if trial.agent.effort_kwarg:
         command += ["--ak", f"reasoning_effort={EFFORT}"]
     for kwarg in trial.agent.agent_kwargs:
