@@ -1,7 +1,9 @@
 import copy
 import json
 import re
+import sys
 import tempfile
+import types
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -100,7 +102,9 @@ class PublicReportTests(unittest.TestCase):
                 "result_sha256": p.hashlib.sha256(b"{}").hexdigest(),
             }
             self.assertTrue(p.interrupted(root, {**row, "error": "RuntimeError"}))
-            with mock.patch("ctb.report.trials.load", return_value={}):
+            # CI has no packages for ctb.report.trials; a stub gives the loader.
+            stub = types.SimpleNamespace(load=lambda *_: {})
+            with mock.patch.dict(sys.modules, {"ctb.report.trials": stub}):
                 with mock.patch.object(p.layout, "usage", return_value=(10, 0, 5)):
                     self.assertFalse(p.interrupted(root, row))
                 with mock.patch.object(p.layout, "usage", return_value=(None, None, None)):

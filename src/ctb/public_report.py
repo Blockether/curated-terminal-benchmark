@@ -519,10 +519,10 @@ def interrupted(root, row):
     """
     if row["error"] is not None:
         return True
-    from ctb.report.trials import load
-
     path = root / row["result"]
     require(hashlib.sha256(path.read_bytes()).hexdigest() == row["result_sha256"])
+    from ctb.report.trials import load
+
     return layout.usage(load(path.parent, root / "jobs"))[0] is None
 
 
