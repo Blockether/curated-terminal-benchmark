@@ -6,8 +6,9 @@ import pytest
 from harbor.models.agent.context import AgentContext
 
 from ctb import arch, credentials, matrix
+from ctb.agents import samizdat as samizdat_module
 from ctb.agents.samizdat import Samizdat
-from ctb.cli import host_env
+from ctb.cli import host_env, image_deps
 from ctb.proxy import codex_body
 from ctb.report import transcripts
 from ctb.report.trials import summarize
@@ -41,6 +42,40 @@ def test_samizdat_command_runs_one_run_in_the_task_directory(proxy_vars):
     assert "export JOLT_MAX_HEAP=2g " in command
     assert "printf %s 'say '\"'\"'hi'\"'\"'' > $HOME/problem.txt" in command
     assert command.endswith('rm -rf "$root/.samizdat"; exit $code')
+    # The eval tool starts `jolt nrepl-server`: jolt and its deps come from the archive.
+    jolt = f"/installed-agent/samizdat-{samizdat_module.VERSION}-{arch.GNU}-linux/jolt"
+    assert f'export PATH="$PATH:{jolt}/bin" JOLT_GITLIBS_DIR={jolt}/gitlibs; ' in command
+    assert command.index("JOLT_GITLIBS_DIR") < command.index("--headless")
+
+
+IMAGE = """(def nrepl-sha
+  "The jolt-lang/nrepl the image runs: \\"quoted\\" text."
+  "eb33e8b56fb6145d23c6e63f70151b0df7ada41f")
+
+(def nrepl-sdeps
+  "The -Sdeps map."
+  (pr-str {:deps {'jolt-lang/nrepl {:git/url "https://github.com/jolt-lang/nrepl"
+                                    :git/sha nrepl-sha}
+                  'yogthos/sci {:git/url "https://github.com/yogthos/sci.git"
+                                :git/sha "0784dfcbe81a9469413f6aea7e6c1b9eb12a3cec"}}
+           :nrepl/middleware ['nrepl.middleware/default-middleware]}))
+
+(defn spawn-argv [] nil)
+"""
+
+
+def test_image_deps_are_the_git_deps_of_the_project_image(tmp_path):
+    source = tmp_path / "image.clj"
+    source.write_text(IMAGE)
+    assert image_deps(source) == (
+        '{:deps {jolt-lang/nrepl {:git/url "https://github.com/jolt-lang/nrepl" '
+        ':git/sha "eb33e8b56fb6145d23c6e63f70151b0df7ada41f"} '
+        'yogthos/sci {:git/url "https://github.com/yogthos/sci.git" '
+        ':git/sha "0784dfcbe81a9469413f6aea7e6c1b9eb12a3cec"}}}'
+    )
+    source.write_text(IMAGE.replace("jolt-lang/nrepl {", "other/nrepl {"))
+    with pytest.raises(RuntimeError, match="samizdat.repl.image changed"):
+        image_deps(source)
 
 
 def test_samizdat_needs_the_proxy(monkeypatch):

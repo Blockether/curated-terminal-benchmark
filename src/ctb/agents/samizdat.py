@@ -21,6 +21,10 @@ VERSION = COMMIT[:8]
 JOLT_VERSION = "v0.8.32"
 ARCHIVE_NAME = f"samizdat-{VERSION}-{arch.GNU}-linux.tar.gz"
 SAMIZDAT = f"/installed-agent/samizdat-{VERSION}-{arch.GNU}-linux/samizdat"
+# The eval tool evaluates in a `jolt nrepl-server` child (samizdat.repl.image), so the task needs jolt
+# on PATH and the git deps of that child: the archive carries both. Without them every eval answered
+# "image-down" (jolt: not found) in round samizdat-46f9b5b/r1.
+JOLT = f"/installed-agent/samizdat-{VERSION}-{arch.GNU}-linux/jolt"
 RUN_LOG = "samizdat-run.json"
 
 
@@ -31,10 +35,11 @@ class Samizdat(CuratedAgent):
         "samizdat_libraries": PackageSpec(
             commands=(),
             packages={
-                "apt-get": ("libsqlite3-0", "libssl3"),
-                "dnf": ("sqlite-libs", "openssl-libs"),
-                "yum": ("sqlite-libs", "openssl-libs"),
-                "apk": ("sqlite-libs", "libssl3"),
+                # jolt loads ncurses and libuuid.
+                "apt-get": ("libsqlite3-0", "libssl3", "libncurses6", "libuuid1"),
+                "dnf": ("sqlite-libs", "openssl-libs", "ncurses-libs", "libuuid"),
+                "yum": ("sqlite-libs", "openssl-libs", "ncurses-libs", "libuuid"),
+                "apk": ("sqlite-libs", "libssl3", "ncurses-libs", "libuuid"),
             },
             always_install=True,
         ),
@@ -81,6 +86,7 @@ class Samizdat(CuratedAgent):
             f"printf %s {shlex.quote(instruction)} > $HOME/problem.txt; "
             # jolt caps its heap at 25% of the container: 1 GiB in a 4 GB task ran out of memory
             # in round samizdat-5f7010e/r1; 2 GiB, the cap of the 8 GB tasks, did not.
+            f'export PATH="$PATH:{JOLT}/bin" JOLT_GITLIBS_DIR={JOLT}/gitlibs; '
             "export JOLT_MAX_HEAP=2g SAMIZDAT_CONFIG_FILE=$HOME/samizdat.edn HARNESS_ROOT=$root "
             "HARNESS_DB=/logs/agent/samizdat.sqlite3 CTB_PROBLEM_FILE=$HOME/problem.txt; "
             f"{SAMIZDAT} --headless > /logs/agent/samizdat-server.log 2>&1 & server=$!; "

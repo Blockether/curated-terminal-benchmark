@@ -69,6 +69,11 @@ JOLT_RELEASE = (
     'export PATH="$(dirname "$(find /opt/jolt -name jolt -type f -perm -u+x | head -1)"):$PATH" && '
 )
 JOLT_REPO = "https://github.com/jolt-lang/jolt.git"
+# The jolt of the build and the git deps of samizdat's project image, for the archive (samizdat.JOLT).
+JOLT_COPY = (
+    'rm -rf /src/ctb-jolt && mkdir -p /src/ctb-jolt/bin && cp "$(command -v jolt)" /src/ctb-jolt/bin/ && '
+    'cd "$(mktemp -d)" && JOLT_GITLIBS_DIR=/src/ctb-jolt/gitlibs jolt -Sdeps "$SDEPS" -P'
+)
 JOLT_BUILD = (
     "apt-get update -qq && apt-get install -y -qq git make curl ca-certificates xz-utils "
     "build-essential xxd uuid-dev libncurses-dev zlib1g-dev liblz4-dev >/dev/null && make build"
@@ -118,6 +123,23 @@ def download(url: str, path: Path, sha256: str | None = None) -> Path:
     return path
 
 
+def image_deps(source: Path) -> str:
+    """The git deps of samizdat's project image, as `-Sdeps` (samizdat.repl.image/nrepl-sdeps)."""
+    text = source.read_text()
+    sha = re.search(r'\(def nrepl-sha\s+"(?:[^"\\]|\\.)*"\s+"([0-9a-f]{40})"\)', text)
+    block = text.partition("(def nrepl-sdeps")[2].partition("\n(def")[0]
+    deps = re.findall(
+        r"'([\w./-]+) \{:git/url \"([^\"]+)\"\s+:git/sha (nrepl-sha|\"[0-9a-f]{40}\")\}", block
+    )
+    if sha is None or "jolt-lang/nrepl" not in {lib for lib, _, _ in deps}:
+        raise RuntimeError(f"no image deps in {source}: samizdat.repl.image changed")
+    pins = " ".join(
+        f'{lib} {{:git/url "{url}" :git/sha "{sha.group(1) if pin == "nrepl-sha" else pin.strip(chr(34))}"}}'
+        for lib, url, pin in deps
+    )
+    return f"{{:deps {{{pins}}}}}"
+
+
 def fetch_samizdat() -> Path:
     """Build samizdat at samizdat.COMMIT in an Ubuntu 22.04 container for arch.ARCH, as its CI does."""
     archive = samizdat.Samizdat.ARCHIVE
@@ -137,15 +159,17 @@ def fetch_samizdat() -> Path:
             )
             mounts += ["-v", f"{jolt}:/jolt:ro"]
             script = "export PATH=/jolt/target/release:$PATH && " + SAMIZDAT_BUILD
+        sdeps = image_deps(path / "src/samizdat/repl/image.clj")
         sh(
             ["podman", "run", "--rm", "--platform", arch.PLATFORM, *mounts, "-w", "/src"]
-            + ["-e", f"JOLT_VERSION={samizdat.JOLT_VERSION}"]
-            + ["docker.io/library/ubuntu:22.04", "bash", "-c", script]
+            + ["-e", f"JOLT_VERSION={samizdat.JOLT_VERSION}", "-e", f"SDEPS={sdeps}"]
+            + ["docker.io/library/ubuntu:22.04", "bash", "-c", script + " && " + JOLT_COPY]
         )
         name = f"samizdat-{samizdat.VERSION}-{arch.GNU}-linux"
         partial = archive.with_name(archive.name + ".partial")
         with tarfile.open(partial, "w:gz") as out:
             out.add(path / "samizdat", arcname=f"{name}/samizdat")
+            out.add(path / "ctb-jolt", arcname=f"{name}/jolt")
         partial.replace(archive)
     return archive
 
