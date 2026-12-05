@@ -11950,5 +11950,1163 @@
     "input": 1561671,
     "cache": 1489024,
     "output": 9926
+  },
+  "08859ea0676748f1202f4940dcb12184ffaf5f6c252a23c188b938d74aefa863": {
+    "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "run_ms": 620700.0,
+    "agent_ms": 402800.0,
+    "cost": 0.2785,
+    "provider_calls": 28,
+    "provider_ms": 352996,
+    "provider_timed": 28,
+    "tool_calls": 28,
+    "tool_errors": 3,
+    "provider_errors": 0,
+    "tool_ms": 4304.0,
+    "tools": {
+      "shell": {
+        "calls": 9,
+        "errors": 3,
+        "ms": 2138.0,
+        "timed": 9
+      },
+      "edit_file": {
+        "calls": 8,
+        "errors": 0,
+        "ms": 231.0,
+        "timed": 8
+      },
+      "write_file": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 145.0,
+        "timed": 3
+      },
+      "plan": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 1611.0,
+        "timed": 2
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 62.0,
+        "timed": 2
+      },
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 58.0,
+        "timed": 1
+      },
+      "edit_clojure": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 12.0,
+        "timed": 1
+      },
+      "run_check": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 31.0,
+        "timed": 1
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 16.0,
+        "timed": 1
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796498159477.374,
+        "end": 1796498165921.801
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796498165922.076,
+        "end": 1796498254991.596
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796498254993.0579,
+        "end": 1796498657780.175
+      },
+      {
+        "name": "verifier",
+        "start": 1796498678600.403,
+        "end": 1796498779878.572
+      }
+    ],
+    "started_at": "2026-12-05T19:15:59.137944Z",
+    "reward": 1.0,
+    "input": 778504,
+    "cache": 745728,
+    "output": 13833
+  },
+  "e24be18ad8a02370e797aafb8ebe79e807b4aba58f6ffd7e014ba02b06062b25": {
+    "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "run_ms": 824100.0,
+    "agent_ms": 388800.0,
+    "cost": 0.2936,
+    "provider_calls": 23,
+    "provider_ms": 336314,
+    "provider_timed": 23,
+    "tool_calls": 23,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 4532.0,
+    "tools": {
+      "edit_file": {
+        "calls": 11,
+        "errors": 0,
+        "ms": 361.0,
+        "timed": 11
+      },
+      "shell": {
+        "calls": 5,
+        "errors": 0,
+        "ms": 3796.0,
+        "timed": 5
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 64.0,
+        "timed": 2
+      },
+      "write_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 93.0,
+        "timed": 2
+      },
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 174.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 39.0,
+        "timed": 1
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 5.0,
+        "timed": 1
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796495855095.668,
+        "end": 1796495859686.39
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796495859686.542,
+        "end": 1796495928445.4949
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796495928446.29,
+        "end": 1796496317248.4182
+      },
+      {
+        "name": "verifier",
+        "start": 1796496335403.291,
+        "end": 1796496678971.699
+      }
+    ],
+    "started_at": "2026-12-05T18:37:34.915096Z",
+    "reward": 1.0,
+    "input": 535661,
+    "cache": 481152,
+    "output": 13649
+  },
+  "1fc6672eff535fd037705c485fd746f75228d0cba805a62251f86c7be54c5333": {
+    "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "run_ms": 1348100.0,
+    "agent_ms": 1168400.0,
+    "cost": 0.09,
+    "provider_calls": 13,
+    "provider_ms": 84173,
+    "provider_timed": 13,
+    "tool_calls": 13,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 10934.0,
+    "tools": {
+      "eval": {
+        "calls": 6,
+        "errors": 0,
+        "ms": 10665.0,
+        "timed": 6
+      },
+      "fetch_turn": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 12.0,
+        "timed": 1
+      },
+      "intervene": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 41.0,
+        "timed": 1
+      },
+      "introspect": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 41.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 18.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 131.0,
+        "timed": 1
+      },
+      "task": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 20.0,
+        "timed": 1
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 6.0,
+        "timed": 1
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796498878751.995,
+        "end": 1796498907775.1118
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796498907775.312,
+        "end": 1796498973584.82
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796498973587.747,
+        "end": 1796500142015.031
+      },
+      {
+        "name": "verifier",
+        "start": 1796500157291.875,
+        "end": 1796500226759.465
+      }
+    ],
+    "started_at": "2026-12-05T19:27:58.611895Z",
+    "reward": 0.0,
+    "input": 234415,
+    "cache": 214272,
+    "output": 2826
+  },
+  "75e4d8a7b5c1fccb1a8a8710f4223ebb8caba7da2f9a882055c41ef0d929593f": {
+    "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "run_ms": 431100.0,
+    "agent_ms": 232000.0,
+    "cost": 0.2072,
+    "provider_calls": 34,
+    "provider_ms": 187749,
+    "provider_timed": 32,
+    "tool_calls": 34,
+    "tool_errors": 2,
+    "provider_errors": 0,
+    "tool_ms": 1181.0,
+    "tools": {
+      "shell": {
+        "calls": 18,
+        "errors": 2,
+        "ms": 858.0,
+        "timed": 18
+      },
+      "fetch_turn": {
+        "calls": 5,
+        "errors": 0,
+        "ms": 53.0,
+        "timed": 5
+      },
+      "__provider_error__": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 0.0,
+        "timed": 0
+      },
+      "done": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 96.0,
+        "timed": 2
+      },
+      "ask_human": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 6.0,
+        "timed": 1
+      },
+      "intervene": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 66.0,
+        "timed": 1
+      },
+      "introspect": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 8.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 11.0,
+        "timed": 1
+      },
+      "remember": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 45.0,
+        "timed": 1
+      },
+      "task": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 30.0,
+        "timed": 1
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 8.0,
+        "timed": 1
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796506696480.7898,
+        "end": 1796506748595.283
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796506767133.713,
+        "end": 1796506833515.44
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796506833516.702,
+        "end": 1796507065516.409
+      },
+      {
+        "name": "verifier",
+        "start": 1796507089486.441,
+        "end": 1796507127506.237
+      }
+    ],
+    "started_at": "2026-12-05T21:38:16.372042Z",
+    "reward": 0.0,
+    "input": 816511,
+    "cache": 774016,
+    "output": 4477
+  },
+  "21e5080f60aa3eebd7be0f0f776eed8d8d46d46437d5dc5bfc8d5f7ef43e8bf6": {
+    "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "run_ms": 674200.0,
+    "agent_ms": 390900.0,
+    "cost": 0.3126,
+    "provider_calls": 30,
+    "provider_ms": 333620,
+    "provider_timed": 30,
+    "tool_calls": 30,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 20181.0,
+    "tools": {
+      "eval": {
+        "calls": 7,
+        "errors": 0,
+        "ms": 9375.0,
+        "timed": 7
+      },
+      "shell": {
+        "calls": 7,
+        "errors": 0,
+        "ms": 9945.0,
+        "timed": 7
+      },
+      "edit_file": {
+        "calls": 6,
+        "errors": 0,
+        "ms": 588.0,
+        "timed": 6
+      },
+      "plan": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 21.0,
+        "timed": 2
+      },
+      "skill": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 23.0,
+        "timed": 2
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 31.0,
+        "timed": 2
+      },
+      "write_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 160.0,
+        "timed": 2
+      },
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 32.0,
+        "timed": 1
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 6.0,
+        "timed": 1
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796497356243.104,
+        "end": 1796497374724.295
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796497374724.49,
+        "end": 1796497542533.644
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796497542534.562,
+        "end": 1796497933481.104
+      },
+      {
+        "name": "verifier",
+        "start": 1796497945533.9739,
+        "end": 1796498027968.988
+      }
+    ],
+    "started_at": "2026-12-05T19:02:33.719599Z",
+    "reward": 1.0,
+    "input": 979305,
+    "cache": 934016,
+    "output": 12866
+  },
+  "c39dd0e02547a8c4ebda9149f40e06a8d3a53523c0b167071200a8963709f717": {
+    "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "run_ms": 825900.0,
+    "agent_ms": 242500.0,
+    "cost": 0.1444,
+    "provider_calls": 29,
+    "provider_ms": 176640,
+    "provider_timed": 29,
+    "tool_calls": 29,
+    "tool_errors": 3,
+    "provider_errors": 0,
+    "tool_ms": 22361.0,
+    "tools": {
+      "edit_file": {
+        "calls": 8,
+        "errors": 0,
+        "ms": 187.0,
+        "timed": 8
+      },
+      "read_file": {
+        "calls": 8,
+        "errors": 0,
+        "ms": 82.0,
+        "timed": 8
+      },
+      "shell": {
+        "calls": 8,
+        "errors": 3,
+        "ms": 21984.0,
+        "timed": 8
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 43.0,
+        "timed": 2
+      },
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 46.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 11.0,
+        "timed": 1
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 8.0,
+        "timed": 1
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796501373620.822,
+        "end": 1796501406898.9219
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796501406899.077,
+        "end": 1796501484125.863
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796501484126.969,
+        "end": 1796501726670.491
+      },
+      {
+        "name": "verifier",
+        "start": 1796501747211.657,
+        "end": 1796502199003.395
+      }
+    ],
+    "started_at": "2026-12-05T20:09:33.102271Z",
+    "reward": 1.0,
+    "input": 726616,
+    "cache": 713600,
+    "output": 4700
+  },
+  "a319344baa0141f631960aa258e1b14fd01feaefe94a4dc96a582e554d78ecd5": {
+    "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "run_ms": 1070100.0,
+    "agent_ms": 674200.0,
+    "cost": 0.4831,
+    "provider_calls": 59,
+    "provider_ms": 513356,
+    "provider_timed": 59,
+    "tool_calls": 59,
+    "tool_errors": 2,
+    "provider_errors": 0,
+    "tool_ms": 52426.0,
+    "tools": {
+      "shell": {
+        "calls": 18,
+        "errors": 2,
+        "ms": 14995.0,
+        "timed": 17
+      },
+      "edit_file": {
+        "calls": 15,
+        "errors": 0,
+        "ms": 625.0,
+        "timed": 15
+      },
+      "jobs": {
+        "calls": 13,
+        "errors": 0,
+        "ms": 36146.0,
+        "timed": 13
+      },
+      "write_file": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 277.0,
+        "timed": 3
+      },
+      "plan": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 72.0,
+        "timed": 2
+      },
+      "read_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 38.0,
+        "timed": 2
+      },
+      "resource": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 61.0,
+        "timed": 2
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 53.0,
+        "timed": 2
+      },
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 32.0,
+        "timed": 1
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 127.0,
+        "timed": 1
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796500283126.942,
+        "end": 1796500343250.256
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796500343250.617,
+        "end": 1796500454785.398
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796500454790.555,
+        "end": 1796501129007.084
+      },
+      {
+        "name": "verifier",
+        "start": 1796501160605.581,
+        "end": 1796501353106.636
+      }
+    ],
+    "started_at": "2026-12-05T19:51:22.984422Z",
+    "reward": 1.0,
+    "input": 2024584,
+    "cache": 1960320,
+    "output": 15852
+  },
+  "a0cf21d37c649b12a70ea9292a3bef492d365576dc60ae8d93bfafceb9fc67c4": {
+    "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "run_ms": 542900.0,
+    "agent_ms": 390000.0,
+    "cost": 0.1594,
+    "provider_calls": 13,
+    "provider_ms": 245917,
+    "provider_timed": 13,
+    "tool_calls": 13,
+    "tool_errors": 0,
+    "provider_errors": 0,
+    "tool_ms": 109907.0,
+    "tools": {
+      "shell": {
+        "calls": 5,
+        "errors": 0,
+        "ms": 109779.0,
+        "timed": 5
+      },
+      "edit_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 36.0,
+        "timed": 2
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 24.0,
+        "timed": 2
+      },
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 31.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 7.0,
+        "timed": 1
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 7.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 23.0,
+        "timed": 1
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796496699352.767,
+        "end": 1796496704831.92
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796496704832.062,
+        "end": 1796496750460.352
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796496750461.4001,
+        "end": 1796497140445.458
+      },
+      {
+        "name": "verifier",
+        "start": 1796497153267.653,
+        "end": 1796497242032.9438
+      }
+    ],
+    "started_at": "2026-12-05T18:51:39.179988Z",
+    "reward": 1.0,
+    "input": 289396,
+    "cache": 277888,
+    "output": 10860
+  },
+  "3665d21c0bcac4c0fc428f876369b1a7a76b21969de5201b101096ebd62640ef": {
+    "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "run_ms": 1153500.0,
+    "agent_ms": 760800.0,
+    "cost": 0.692,
+    "provider_calls": 104,
+    "provider_ms": 596289,
+    "provider_timed": 104,
+    "tool_calls": 104,
+    "tool_errors": 9,
+    "provider_errors": 0,
+    "tool_ms": 63892.0,
+    "tools": {
+      "read_file": {
+        "calls": 34,
+        "errors": 0,
+        "ms": 424.0,
+        "timed": 34
+      },
+      "shell": {
+        "calls": 19,
+        "errors": 9,
+        "ms": 34250.0,
+        "timed": 19
+      },
+      "edit_file": {
+        "calls": 17,
+        "errors": 0,
+        "ms": 449.0,
+        "timed": 17
+      },
+      "task": {
+        "calls": 15,
+        "errors": 0,
+        "ms": 4930.0,
+        "timed": 15
+      },
+      "write_file": {
+        "calls": 8,
+        "errors": 0,
+        "ms": 365.0,
+        "timed": 8
+      },
+      "plan": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 52.0,
+        "timed": 3
+      },
+      "fetch_turn": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 19.0,
+        "timed": 2
+      },
+      "glob": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 244.0,
+        "timed": 2
+      },
+      "read_digest": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 23111.0,
+        "timed": 2
+      },
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 36.0,
+        "timed": 1
+      },
+      "introspect": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 12.0,
+        "timed": 1
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796504310427.184,
+        "end": 1796504377226.2969
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796504377226.893,
+        "end": 1796504636382.987
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796504636385.24,
+        "end": 1796505397170.698
+      },
+      {
+        "name": "verifier",
+        "start": 1796505411366.8152,
+        "end": 1796505461586.5122
+      }
+    ],
+    "started_at": "2026-12-05T20:58:28.107199Z",
+    "reward": 1.0,
+    "input": 2811169,
+    "cache": 2689536,
+    "output": 17982
+  },
+  "7e8927f0502f19d152ae32aeca9d06a83849b0589e09db7829a2c33ccdc9ba0f": {
+    "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "run_ms": 404100.0,
+    "agent_ms": 270300.0,
+    "cost": 0.2722,
+    "provider_calls": 53,
+    "provider_ms": 223351,
+    "provider_timed": 53,
+    "tool_calls": 53,
+    "tool_errors": 2,
+    "provider_errors": 0,
+    "tool_ms": 2869.0,
+    "tools": {
+      "read_file": {
+        "calls": 15,
+        "errors": 0,
+        "ms": 117.0,
+        "timed": 15
+      },
+      "shell": {
+        "calls": 12,
+        "errors": 2,
+        "ms": 2132.0,
+        "timed": 11
+      },
+      "task": {
+        "calls": 12,
+        "errors": 0,
+        "ms": 225.0,
+        "timed": 12
+      },
+      "edit_file": {
+        "calls": 6,
+        "errors": 0,
+        "ms": 216.0,
+        "timed": 6
+      },
+      "plan": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 55.0,
+        "timed": 3
+      },
+      "write_file": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 83.0,
+        "timed": 3
+      },
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 32.0,
+        "timed": 1
+      },
+      "glob": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 9.0,
+        "timed": 1
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796506214896.283,
+        "end": 1796506240078.578
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796506240078.771,
+        "end": 1796506300627.968
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796506300628.769,
+        "end": 1796506570947.234
+      },
+      {
+        "name": "verifier",
+        "start": 1796506583607.7002,
+        "end": 1796506618899.823
+      }
+    ],
+    "started_at": "2026-12-05T21:30:14.756753Z",
+    "reward": 1.0,
+    "input": 1221360,
+    "cache": 1173376,
+    "output": 5892
+  },
+  "716d08972564e076791d59e92fa4c545b890db8497f7b3412bb17efbfc3dd08d": {
+    "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "run_ms": 1974100.0,
+    "agent_ms": 1246000.0,
+    "cost": 0.6129,
+    "provider_calls": 72,
+    "provider_ms": 745714,
+    "provider_timed": 72,
+    "tool_calls": 72,
+    "tool_errors": 1,
+    "provider_errors": 0,
+    "tool_ms": 301794.0,
+    "tools": {
+      "edit_file": {
+        "calls": 24,
+        "errors": 0,
+        "ms": 998.0,
+        "timed": 24
+      },
+      "jobs": {
+        "calls": 21,
+        "errors": 0,
+        "ms": 279151.0,
+        "timed": 21
+      },
+      "shell": {
+        "calls": 17,
+        "errors": 1,
+        "ms": 21036.0,
+        "timed": 17
+      },
+      "write_file": {
+        "calls": 5,
+        "errors": 0,
+        "ms": 210.0,
+        "timed": 5
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 58.0,
+        "timed": 2
+      },
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 319.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 17.0,
+        "timed": 1
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 5.0,
+        "timed": 1
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796502237160.623,
+        "end": 1796502416216.464
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796502416218.079,
+        "end": 1796502494252.2869
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796502494255.1,
+        "end": 1796503740206.49
+      },
+      {
+        "name": "verifier",
+        "start": 1796503769864.095,
+        "end": 1796504209722.338
+      }
+    ],
+    "started_at": "2026-12-05T20:23:55.609488Z",
+    "reward": 1.0,
+    "input": 2401904,
+    "cache": 2338816,
+    "output": 25284
+  },
+  "3986d16fc97b2fcb29c1b7bf165c853fe25e9e926f72c78eb4cbc5c5d714b6f2": {
+    "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "run_ms": 654100.0,
+    "agent_ms": 430600.0,
+    "cost": 0.3926,
+    "provider_calls": 65,
+    "provider_ms": 351974,
+    "provider_timed": 65,
+    "tool_calls": 65,
+    "tool_errors": 1,
+    "provider_errors": 0,
+    "tool_ms": 29365.0,
+    "tools": {
+      "edit_file": {
+        "calls": 16,
+        "errors": 0,
+        "ms": 305.0,
+        "timed": 16
+      },
+      "task": {
+        "calls": 14,
+        "errors": 0,
+        "ms": 111.0,
+        "timed": 14
+      },
+      "shell": {
+        "calls": 11,
+        "errors": 1,
+        "ms": 8844.0,
+        "timed": 11
+      },
+      "read_file": {
+        "calls": 10,
+        "errors": 0,
+        "ms": 44.0,
+        "timed": 10
+      },
+      "fetch_turn": {
+        "calls": 5,
+        "errors": 0,
+        "ms": 27.0,
+        "timed": 5
+      },
+      "done": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 65.0,
+        "timed": 2
+      },
+      "write_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 40.0,
+        "timed": 2
+      },
+      "eval": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 7913.0,
+        "timed": 1
+      },
+      "introspect": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 20.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 6.0,
+        "timed": 1
+      },
+      "read_digest": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 11980.0,
+        "timed": 1
+      },
+      "split": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 10.0,
+        "timed": 1
+      }
+    },
+    "phases": [
+      {
+        "name": "environment_setup",
+        "start": 1796505492989.584,
+        "end": 1796505497367.451
+      },
+      {
+        "name": "agent_setup",
+        "start": 1796505497367.589,
+        "end": 1796505524761.5818
+      },
+      {
+        "name": "agent_execution",
+        "start": 1796505524762.241,
+        "end": 1796505955338.969
+      },
+      {
+        "name": "verifier",
+        "start": 1796505968328.647,
+        "end": 1796506146927.4421
+      }
+    ],
+    "started_at": "2026-12-05T21:18:12.846875Z",
+    "reward": 1.0,
+    "input": 1797445,
+    "cache": 1740416,
+    "output": 10450
   }
 }

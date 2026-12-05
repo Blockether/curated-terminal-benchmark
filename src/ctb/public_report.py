@@ -18,7 +18,7 @@ MODEL = "openai/gpt-6.2-sol"
 #: Add a round here only after it is sealed.
 #: Each agent has its own run `<agent>-<harness commit>`. An agent joins when its rounds are sealed.
 RUNS = {"codex": "46f9b5b", "opencode": "46f9b5b", "pi": "46f9b5b", "samizdat": "856fa47"}
-ROUNDS = {"codex": 5, "opencode": 5, "pi": 5, "samizdat": 1}
+ROUNDS = {"codex": 5, "opencode": 5, "pi": 5, "samizdat": 2}
 SELECTION = {
     a: tuple(f"{a}-{RUNS[a]}/r{n}" for n in range(1, k + 1)) for a, k in ROUNDS.items()
 }
