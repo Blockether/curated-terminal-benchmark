@@ -56,8 +56,11 @@ the selected tab (`view=round-2`) and the General or Normalized tab (`tab=normal
 
 All published trials use `openai/gpt-6.2-sol` with medium reasoning (`public_report.MODEL`).
 The publication refuses a trial of another model. The comparison selects 12 tasks for each agent
-from its own run `<agent>-46f9b5b` (for example `codex-46f9b5b/r1` to `r5`), natively on arm64.
-The agents run one after the other: Codex, OpenCode, Pi, Samizdat, then Kmet eval-only. Add an
+from its own run `<agent>-<harness commit>` (`public_report.RUNS`), natively on arm64. Codex,
+OpenCode and Pi ran on `46f9b5b` (for example `codex-46f9b5b/r1` to `r5`). Samizdat runs on
+`856fa47`, after the fixes for its eval tool, its memory and its resource measurement. A Samizdat
+trial gets at least 6 GiB of memory; the other agents get the memory of the task.
+The agents run one after the other: Codex, OpenCode, Pi, Samizdat, Kmet eval-only, then Wisp. Add an
 agent or a round to `public_report.ROUNDS` only after it is sealed. The results of the earlier model
 (gpt-6.1-sol) are removed from `results/` and from the page. Git history keeps them.
 

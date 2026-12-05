@@ -173,6 +173,18 @@
         "emulated": false,
         "replaced": []
       }
+    ],
+    "samizdat": [
+      {
+        "round": "samizdat-856fa47/r1",
+        "seal_sha256": "c18a44fce70e3dfbf0788ccde9ea4e25da9ff53f9658cfc9f420cff63694e6bb",
+        "harness_commits": [
+          "856fa4733fbaa9056e5f05070657b037c7f7e56f"
+        ],
+        "agent_version": "b9a0ca0e",
+        "emulated": false,
+        "replaced": []
+      }
     ]
   },
   "rows": [
@@ -1615,6 +1627,102 @@
       "passed": true,
       "error": null,
       "result_sha256": "439d8ccc5e62982c262aa5f39808fb0f5c5cab58d06f7fbd337c0ddfa9ac3f6b"
+    },
+    {
+      "agent": "samizdat",
+      "run": 1,
+      "task": "bun-sourcemap-leak",
+      "passed": true,
+      "error": null,
+      "result_sha256": "f77b85aceb12d1d2bf50ca0c5fc9b40ffad7cacfbc123b207cfe86eeb3b10b30"
+    },
+    {
+      "agent": "samizdat",
+      "run": 1,
+      "task": "html-js-filter",
+      "passed": true,
+      "error": null,
+      "result_sha256": "c60f6265fcc4a21f556f9d4a06ae4d7867fe5967e4f8cbbe21549841f837bf98"
+    },
+    {
+      "agent": "samizdat",
+      "run": 1,
+      "task": "interleaved-vigenere",
+      "passed": true,
+      "error": null,
+      "result_sha256": "92116368346a281128cd9153a51815580c4fdb51ae1c3aa8097afe3ea24def07"
+    },
+    {
+      "agent": "samizdat",
+      "run": 1,
+      "task": "kv-live-surgery",
+      "passed": true,
+      "error": null,
+      "result_sha256": "114f08bfb26673e4550e7d34d4560b9d6455e47d830f486a1a14d26e7f346831"
+    },
+    {
+      "agent": "samizdat",
+      "run": 1,
+      "task": "music-harmony",
+      "passed": true,
+      "error": null,
+      "result_sha256": "d7be11962d1c8710b091cb6d04426ccfacd588b6904d85f337f342c1cc2ffac6"
+    },
+    {
+      "agent": "samizdat",
+      "run": 1,
+      "task": "mvcc-lsm-compaction",
+      "passed": true,
+      "error": null,
+      "result_sha256": "1e175b8e0771704874403577cb264527dbcfdfd420635db200da3b831fc4e1b0"
+    },
+    {
+      "agent": "samizdat",
+      "run": 1,
+      "task": "payments-pipeline-fix",
+      "passed": true,
+      "error": null,
+      "result_sha256": "1824bd42e308a608849898db46ab07c7219e692503b8f1370233cd88d5dc57b6"
+    },
+    {
+      "agent": "samizdat",
+      "run": 1,
+      "task": "photonic-waveguide-routing",
+      "passed": true,
+      "error": null,
+      "result_sha256": "b3b28391f0fbffc30705f7a207a710c5f02a691033d0384578b52a2844053543"
+    },
+    {
+      "agent": "samizdat",
+      "run": 1,
+      "task": "react-lead-form",
+      "passed": true,
+      "error": null,
+      "result_sha256": "ab0f992a93493527685271f941d15e81baf1794badb5ce8cddc5b4529a8ad173"
+    },
+    {
+      "agent": "samizdat",
+      "run": 1,
+      "task": "session-window-debug",
+      "passed": true,
+      "error": null,
+      "result_sha256": "34040c6c367340835e104f9cbc9aed61261d61b66a4a1125396c2f6d4fa31b5a"
+    },
+    {
+      "agent": "samizdat",
+      "run": 1,
+      "task": "vf2-speedup-networkx",
+      "passed": false,
+      "error": null,
+      "result_sha256": "a292867123d6af00916d8b97036c0e4cdf487dec3c4752f35814e197f546240b"
+    },
+    {
+      "agent": "samizdat",
+      "run": 1,
+      "task": "wal-recovery-ordering",
+      "passed": true,
+      "error": null,
+      "result_sha256": "aef0b82f5d3831a9884c7a1879efc7937252be58b1af3c9c8537f1ef1bd69ffa"
     }
   ]
 }
