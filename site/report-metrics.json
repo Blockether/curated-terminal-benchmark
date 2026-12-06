@@ -1,6 +1,8 @@
 {
   "008d58a11c7c1e3c2637a842a7c0a8aecf56864a08f75c96f8a9c76444ebe9fc": {
+    "agent_cpu_s": 20.83,
     "agent_ms": 778200.0,
+    "agent_rss_max": 624594944,
     "cache": 1210368,
     "cost": 0.5811568,
     "input": 1289258,
@@ -33,6 +35,7 @@
     "provider_timed": 41,
     "reward": 1.0,
     "run_ms": 869700.0,
+    "seconds_sampled": 776.4,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T05:34:43.266637Z",
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
@@ -67,7 +70,9 @@
     }
   },
   "023515a7995186a4e3989fccfeff38593a3b113e50961dee30f43245b16314d4": {
+    "agent_cpu_s": 1.81,
     "agent_ms": 298600.0,
+    "agent_rss_max": 228585472,
     "cache": 399488,
     "cost": 0.2053,
     "input": 426897,
@@ -100,6 +105,7 @@
     "provider_timed": 13,
     "reward": 1.0,
     "run_ms": 425700.0,
+    "seconds_sampled": 298.3,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-01T23:04:27.765008Z",
     "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
@@ -116,7 +122,9 @@
     }
   },
   "032f8afc5668e59979ed9c2bc8011c8f17e3c44cc539a42f706eff0c075beed8": {
+    "agent_cpu_s": 9.08,
     "agent_ms": 398700.0,
+    "agent_rss_max": 660262912,
     "cache": 247808,
     "cost": 0.22951880000000002,
     "input": 278262,
@@ -149,6 +157,7 @@
     "provider_timed": 11,
     "reward": 1.0,
     "run_ms": 512000.0,
+    "seconds_sampled": 396.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T05:16:39.412851Z",
     "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
@@ -177,7 +186,9 @@
     }
   },
   "0330a7275c40335d13a8d06abfad420f80cfdb7b858468f977ff436b335bbbd2": {
+    "agent_cpu_s": 16.58,
     "agent_ms": 1029300.0,
+    "agent_rss_max": 622690304,
     "cache": 1439744,
     "cost": 0.7802764,
     "input": 1546835,
@@ -210,6 +221,7 @@
     "provider_timed": 41,
     "reward": 1.0,
     "run_ms": 1191700.0,
+    "seconds_sampled": 1027.4,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T23:58:49.032295Z",
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
@@ -244,7 +256,9 @@
     }
   },
   "040acc9d9d1dd6c6fc2dea43cfd5fbce0bd486918527c9c90bed2ce2a03057bd": {
+    "agent_cpu_s": 8.25,
     "agent_ms": 892800.0,
+    "agent_rss_max": 160919552,
     "cache": 962816,
     "cost": 0.5816,
     "input": 1039953,
@@ -277,6 +291,7 @@
     "provider_timed": 43,
     "reward": 1.0,
     "run_ms": 1018600.0,
+    "seconds_sampled": 886.4,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T15:20:41.700352Z",
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
@@ -311,7 +326,9 @@
     }
   },
   "04356d9bb0bdb0bc7638c2d4d5a13f3a698c023f0097e7b8d12c59adb843dd24": {
+    "agent_cpu_s": 2.58,
     "agent_ms": 281300.0,
+    "agent_rss_max": 247775232,
     "cache": 302720,
     "cost": 0.1974,
     "input": 329937,
@@ -344,6 +361,7 @@
     "provider_timed": 11,
     "reward": 1.0,
     "run_ms": 589600.0,
+    "seconds_sampled": 281.0,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T10:59:35.701373Z",
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
@@ -360,7 +378,9 @@
     }
   },
   "0766d51a54e045747304b619ab52cb222ac5330f2b23a44c98d705760711aa54": {
+    "agent_cpu_s": 1.98,
     "agent_ms": 151000.0,
+    "agent_rss_max": 230064128,
     "cache": 321792,
     "cost": 0.1711,
     "input": 365521,
@@ -393,6 +413,7 @@
     "provider_timed": 12,
     "reward": 1.0,
     "run_ms": 443500.0,
+    "seconds_sampled": 150.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T07:20:03.124263Z",
     "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
@@ -409,7 +430,9 @@
     }
   },
   "08081fe9512730d141973c2c05a8d84a93a32bcbc18e5ce24664bf9c5ac745eb": {
+    "agent_cpu_s": 3.72,
     "agent_ms": 774400.0,
+    "agent_rss_max": 232382464,
     "cache": 736512,
     "cost": 0.5161,
     "input": 819233,
@@ -442,6 +465,7 @@
     "provider_timed": 22,
     "reward": 1.0,
     "run_ms": 1087200.0,
+    "seconds_sampled": 774.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T06:04:19.964357Z",
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
@@ -458,7 +482,9 @@
     }
   },
   "08859ea0676748f1202f4940dcb12184ffaf5f6c252a23c188b938d74aefa863": {
+    "agent_cpu_s": 47.46,
     "agent_ms": 402800.0,
+    "agent_rss_max": 2104528896,
     "cache": 745728,
     "cost": 0.2785,
     "input": 778504,
@@ -491,6 +517,7 @@
     "provider_timed": 28,
     "reward": 1.0,
     "run_ms": 620700.0,
+    "seconds_sampled": 400.8,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T19:15:59.137944Z",
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
@@ -555,7 +582,9 @@
     }
   },
   "0c0fb11f6d26996dc43db245087982990bd389cbbcda329843f8289544c87637": {
+    "agent_cpu_s": 8.77,
     "agent_ms": 439500.0,
+    "agent_rss_max": 217419776,
     "cache": 559104,
     "cost": 0.2758,
     "input": 584244,
@@ -588,6 +617,7 @@
     "provider_timed": 32,
     "reward": 1.0,
     "run_ms": 517299.99999999994,
+    "seconds_sampled": 438.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T11:49:08.934177Z",
     "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
@@ -622,7 +652,9 @@
     }
   },
   "0c22b27fa53af4fd6cdb3a3b274315fda09d7c4a1998b9b29a8166d9237faa4d": {
+    "agent_cpu_s": 6.12,
     "agent_ms": 874000.0,
+    "agent_rss_max": 232697856,
     "cache": 1605760,
     "cost": 0.6552,
     "input": 1676523,
@@ -655,6 +687,7 @@
     "provider_timed": 35,
     "reward": 1.0,
     "run_ms": 1203600.0,
+    "seconds_sampled": 873.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T16:24:21.636527Z",
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
@@ -671,7 +704,9 @@
     }
   },
   "0d77a39ee4e2d888993827876354e11b3189b1cf3d0c491ac41b564df9712b5b": {
+    "agent_cpu_s": 19.43,
     "agent_ms": 648300.0,
+    "agent_rss_max": 689917952,
     "cache": 700672,
     "cost": 0.4454092,
     "input": 750793,
@@ -704,6 +739,7 @@
     "provider_timed": 29,
     "reward": 1.0,
     "run_ms": 887400.0,
+    "seconds_sampled": 644.3,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T17:21:38.417570Z",
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
@@ -738,7 +774,9 @@
     }
   },
   "0e4c1f84d6751e5c840ee5519909891deb8e199ec9b85bc80804f659bab95879": {
+    "agent_cpu_s": 14.38,
     "agent_ms": 501400.0,
+    "agent_rss_max": 615424000,
     "cache": 1184768,
     "cost": 0.42041280000000003,
     "input": 1244416,
@@ -771,6 +809,7 @@
     "provider_timed": 35,
     "reward": 1.0,
     "run_ms": 593500.0,
+    "seconds_sampled": 499.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T22:11:57.448163Z",
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
@@ -799,7 +838,9 @@
     }
   },
   "0fb7f5694f1a5a90e0a52c5cb06206401d92367e64ec9b691de0191409e1b0ec": {
+    "agent_cpu_s": 4.11,
     "agent_ms": 224800.0,
+    "agent_rss_max": 138964992,
     "cache": 105984,
     "cost": 0.1619,
     "input": 136995,
@@ -832,6 +873,7 @@
     "provider_timed": 12,
     "reward": 1.0,
     "run_ms": 431600.0,
+    "seconds_sampled": 223.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T09:40:24.896568Z",
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
@@ -860,7 +902,9 @@
     }
   },
   "10e4ed25a01cc3e5e864a18806da1944274b0189c776ccf2cace32f1fe7a5d4c": {
+    "agent_cpu_s": 7.63,
     "agent_ms": 256000.0,
+    "agent_rss_max": 612503552,
     "cache": 184064,
     "cost": 0.1914864,
     "input": 214309,
@@ -893,6 +937,7 @@
     "provider_timed": 11,
     "reward": 1.0,
     "run_ms": 498500.0,
+    "seconds_sampled": 253.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T21:11:28.015114Z",
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
@@ -927,7 +972,9 @@
     }
   },
   "114f08bfb26673e4550e7d34d4560b9d6455e47d830f486a1a14d26e7f346831": {
+    "agent_cpu_s": 256.04,
     "agent_ms": 1016300.0,
+    "agent_rss_max": 3657547776,
     "cache": 4837376,
     "cost": 0.9181,
     "input": 4956475,
@@ -960,6 +1007,7 @@
     "provider_timed": 104,
     "reward": 1.0,
     "run_ms": 1259100.0,
+    "seconds_sampled": 1004.0,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T15:23:45.617137Z",
     "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
@@ -1036,7 +1084,9 @@
     }
   },
   "133448415a94ae2d680b6b8ed7e09771c84142ba7b413a97d845ea9fd252c601": {
+    "agent_cpu_s": 2.22,
     "agent_ms": 262600.0,
+    "agent_rss_max": 237838336,
     "cache": 287360,
     "cost": 0.2163,
     "input": 321643,
@@ -1069,6 +1119,7 @@
     "provider_timed": 12,
     "reward": 1.0,
     "run_ms": 360600.0,
+    "seconds_sampled": 262.4,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-01T23:11:35.118590Z",
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
@@ -1085,7 +1136,9 @@
     }
   },
   "13cc92582dac53abdbb3b4e1f183af0b4e6921c936db753077dc52332feae4f7": {
+    "agent_cpu_s": 26.4,
     "agent_ms": 829400.0,
+    "agent_rss_max": 630022144,
     "cache": 1247488,
     "cost": 0.4873588,
     "input": 1327603,
@@ -1118,6 +1171,7 @@
     "provider_timed": 35,
     "reward": 1.0,
     "run_ms": 1271000.0,
+    "seconds_sampled": 819.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T17:52:14.014763Z",
     "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
@@ -1152,7 +1206,9 @@
     }
   },
   "1578c3c4f78a4399c6f227c2312b26907059070e25069766d0a4c06cadfdf95b": {
+    "agent_cpu_s": 1.7,
     "agent_ms": 137300.0,
+    "agent_rss_max": 135426048,
     "cache": 28416,
     "cost": 0.0712,
     "input": 36793,
@@ -1185,6 +1241,7 @@
     "provider_timed": 6,
     "reward": 1.0,
     "run_ms": 208100.0,
+    "seconds_sampled": 136.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T09:48:26.918173Z",
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
@@ -1213,7 +1270,9 @@
     }
   },
   "164bd00ba9f1330750b2c9635f2af1efabbcd56dee10099d23f423bf90d738cb": {
+    "agent_cpu_s": 8.69,
     "agent_ms": 521200.00000000006,
+    "agent_rss_max": 241905664,
     "cache": 532480,
     "cost": 0.3638,
     "input": 587983,
@@ -1246,6 +1305,7 @@
     "provider_timed": 31,
     "reward": 1.0,
     "run_ms": 599300.0,
+    "seconds_sampled": 520.0,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T09:30:23.289013Z",
     "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
@@ -1280,7 +1340,9 @@
     }
   },
   "16a8fad6439c71d71156e6aab1eddcaca0e88ebf9e2b8cf92b137cdac0b3f330": {
+    "agent_cpu_s": 6.8,
     "agent_ms": 620200.0,
+    "agent_rss_max": 144457728,
     "cache": 180992,
     "cost": 0.2683,
     "input": 195518,
@@ -1313,6 +1375,7 @@
     "provider_timed": 14,
     "reward": 1.0,
     "run_ms": 859500.0,
+    "seconds_sampled": 619.0,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T07:50:07.016762Z",
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
@@ -1341,7 +1404,9 @@
     }
   },
   "1753e64d595a49279a78c7e276f16cecdcbbb18e8fbaf0d1afe1567d793c015f": {
+    "agent_cpu_s": 23.65,
     "agent_ms": 507000.0,
+    "agent_rss_max": 525705216,
     "cache": 660864,
     "cost": 0.3985,
     "input": 727376,
@@ -1374,6 +1439,7 @@
     "provider_timed": 21,
     "reward": 1.0,
     "run_ms": 708800.0,
+    "seconds_sampled": 506.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T03:15:54.943777Z",
     "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
@@ -1390,7 +1456,9 @@
     }
   },
   "1824bd42e308a608849898db46ab07c7219e692503b8f1370233cd88d5dc57b6": {
+    "agent_cpu_s": 59.74,
     "agent_ms": 540700.0,
+    "agent_rss_max": 2168188928,
     "cache": 884224,
     "cost": 0.2932,
     "input": 928704,
@@ -1423,6 +1491,7 @@
     "provider_timed": 32,
     "reward": 1.0,
     "run_ms": 833500.0,
+    "seconds_sampled": 539.1,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T13:42:51.615855Z",
     "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
@@ -1481,7 +1550,9 @@
     }
   },
   "19a0bb179e8ee8cfe7c9a9a10447a3ee207db0cf5d0f9e217c34ca810bb83a72": {
+    "agent_cpu_s": 5.58,
     "agent_ms": 101600.0,
+    "agent_rss_max": 676417536,
     "cache": 112896,
     "cost": 0.11830159999999999,
     "input": 149202,
@@ -1514,6 +1585,7 @@
     "provider_timed": 10,
     "reward": 1.0,
     "run_ms": 340800.0,
+    "seconds_sampled": 99.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T03:24:21.840912Z",
     "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
@@ -1548,7 +1620,9 @@
     }
   },
   "1e175b8e0771704874403577cb264527dbcfdfd420635db200da3b831fc4e1b0": {
+    "agent_cpu_s": 41.58,
     "agent_ms": 287200.0,
+    "agent_rss_max": 2203529216,
     "cache": 738304,
     "cost": 0.2136,
     "input": 783748,
@@ -1581,6 +1655,7 @@
     "provider_timed": 31,
     "reward": 1.0,
     "run_ms": 835200.0,
+    "seconds_sampled": 284.4,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T13:57:03.258577Z",
     "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
@@ -1633,7 +1708,9 @@
     }
   },
   "1e9802ccba6c7bc55a36101aaae84e587c74ef27670b742f8ae3556a6b0ea4cc": {
+    "agent_cpu_s": 2.31,
     "agent_ms": 221800.0,
+    "agent_rss_max": 229642240,
     "cache": 233088,
     "cost": 0.1685,
     "input": 255372,
@@ -1666,6 +1743,7 @@
     "provider_timed": 9,
     "reward": 1.0,
     "run_ms": 505200.0,
+    "seconds_sampled": 221.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T00:43:30.631908Z",
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
@@ -1682,7 +1760,9 @@
     }
   },
   "1f9e4fc4dc0f114f2ffa0d6b3a0a5084d8d50685e09b272fe83b593becd9ad9d": {
+    "agent_cpu_s": 5.38,
     "agent_ms": 105600.0,
+    "agent_rss_max": 626958336,
     "cache": 83456,
     "cost": 0.10237160000000001,
     "input": 111809,
@@ -1715,6 +1795,7 @@
     "provider_timed": 8,
     "reward": 1.0,
     "run_ms": 342300.0,
+    "seconds_sampled": 103.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T06:48:55.756880Z",
     "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
@@ -1749,7 +1830,9 @@
     }
   },
   "1fc6672eff535fd037705c485fd746f75228d0cba805a62251f86c7be54c5333": {
+    "agent_cpu_s": 1160.23,
     "agent_ms": 1168400.0,
+    "agent_rss_max": 2692513792,
     "cache": 214272,
     "cost": 0.09,
     "input": 234415,
@@ -1782,6 +1865,7 @@
     "provider_timed": 13,
     "reward": 0.0,
     "run_ms": 1348100.0,
+    "seconds_sampled": 1167.0,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T19:27:58.611895Z",
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
@@ -1840,7 +1924,9 @@
     }
   },
   "21e14411d9bfd65240fe613ca3f8b5242f207694148f7d5279e81a8916adf6da": {
+    "agent_cpu_s": 3.85,
     "agent_ms": 133400.0,
+    "agent_rss_max": 231399424,
     "cache": 264192,
     "cost": 0.1119,
     "input": 286050,
@@ -1873,6 +1959,7 @@
     "provider_timed": 10,
     "reward": 1.0,
     "run_ms": 833800.0,
+    "seconds_sampled": 133.0,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T10:01:03.922577Z",
     "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
@@ -1889,7 +1976,9 @@
     }
   },
   "21e5080f60aa3eebd7be0f0f776eed8d8d46d46437d5dc5bfc8d5f7ef43e8bf6": {
+    "agent_cpu_s": 38.35,
     "agent_ms": 390900.0,
+    "agent_rss_max": 2128740352,
     "cache": 934016,
     "cost": 0.3126,
     "input": 979305,
@@ -1922,6 +2011,7 @@
     "provider_timed": 30,
     "reward": 1.0,
     "run_ms": 674200.0,
+    "seconds_sampled": 389.8,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T19:02:33.719599Z",
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
@@ -1986,7 +2076,9 @@
     }
   },
   "22086a3f8cd6dbdf5018db9ca918cf82cd944b60b661d6b4e8777850d3907270": {
+    "agent_cpu_s": 3.01,
     "agent_ms": 249500.0,
+    "agent_rss_max": 236204032,
     "cache": 268288,
     "cost": 0.1683,
     "input": 292358,
@@ -2019,6 +2111,7 @@
     "provider_timed": 12,
     "reward": 1.0,
     "run_ms": 478800.0,
+    "seconds_sampled": 249.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T08:56:41.901471Z",
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
@@ -2035,7 +2128,9 @@
     }
   },
   "22cc188798bb9b6c247e840db1b567980d056e48f89a71c6a8889e3890045a61": {
+    "agent_cpu_s": 4.37,
     "agent_ms": 250100.0,
+    "agent_rss_max": 154525696,
     "cache": 248064,
     "cost": 0.1484,
     "input": 267411,
@@ -2068,6 +2163,7 @@
     "provider_timed": 23,
     "reward": 1.0,
     "run_ms": 317800.0,
+    "seconds_sampled": 248.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T12:43:20.025809Z",
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
@@ -2102,7 +2198,9 @@
     }
   },
   "23aef5d56a5aa62457fefea663c6c5fbb6221d4ea4c3e4f8a227ede8b076c086": {
+    "agent_cpu_s": 5.21,
     "agent_ms": 105800.0,
+    "agent_rss_max": 651751424,
     "cache": 41216,
     "cost": 0.1092236,
     "input": 71067,
@@ -2135,6 +2233,7 @@
     "provider_timed": 6,
     "reward": 1.0,
     "run_ms": 204800.0,
+    "seconds_sampled": 103.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T07:35:03.488220Z",
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
@@ -2175,7 +2274,9 @@
     }
   },
   "246964ccfa2983ff06f8c88d13256d1bb0aa2804a723b90d747475f4508c56a1": {
+    "agent_cpu_s": 2.86,
     "agent_ms": 140400.0,
+    "agent_rss_max": 136544256,
     "cache": 88832,
     "cost": 0.0966,
     "input": 112688,
@@ -2208,6 +2309,7 @@
     "provider_timed": 14,
     "reward": 1.0,
     "run_ms": 353600.0,
+    "seconds_sampled": 139.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T09:00:18.609668Z",
     "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
@@ -2236,7 +2338,9 @@
     }
   },
   "2526b9b23f2dafad91793eafca549fe5a4e2e8df48beb62c153f626c94ba2773": {
+    "agent_cpu_s": 14.87,
     "agent_ms": 986200.0,
+    "agent_rss_max": 162181120,
     "cache": 1034752,
     "cost": 0.6093,
     "input": 1107811,
@@ -2269,6 +2373,7 @@
     "provider_timed": 43,
     "reward": 1.0,
     "run_ms": 1112500.0,
+    "seconds_sampled": 983.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T10:36:49.049121Z",
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
@@ -2303,7 +2408,9 @@
     }
   },
   "2a910259a5e41b11c262106351c21d6dbb2da9e2bdba27dcc7cd8cc236c86701": {
+    "agent_cpu_s": 6.84,
     "agent_ms": 607200.0,
+    "agent_rss_max": 152477696,
     "cache": 962816,
     "cost": 0.4163,
     "input": 1035695,
@@ -2336,6 +2443,7 @@
     "provider_timed": 35,
     "reward": 1.0,
     "run_ms": 787300.0,
+    "seconds_sampled": 606.0,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T11:11:02.035656Z",
     "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
@@ -2370,7 +2478,9 @@
     }
   },
   "311f9a4a9bfbebc4d186729ace4674fa2d3f3587e67442743f51158629eefc16": {
+    "agent_cpu_s": 1.89,
     "agent_ms": 283300.0,
+    "agent_rss_max": 134647808,
     "cache": 90368,
     "cost": 0.1384,
     "input": 112591,
@@ -2403,6 +2513,7 @@
     "provider_timed": 9,
     "reward": 1.0,
     "run_ms": 370100.0,
+    "seconds_sampled": 282.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T08:06:08.717772Z",
     "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
@@ -2437,7 +2548,9 @@
     }
   },
   "34040c6c367340835e104f9cbc9aed61261d61b66a4a1125396c2f6d4fa31b5a": {
+    "agent_cpu_s": 51.06,
     "agent_ms": 296600.0,
+    "agent_rss_max": 2314956800,
     "cache": 1107072,
     "cost": 0.2896,
     "input": 1168808,
@@ -2470,6 +2583,7 @@
     "provider_timed": 51,
     "reward": 1.0,
     "run_ms": 452200.0,
+    "seconds_sampled": 294.8,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T15:15:36.422148Z",
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
@@ -2528,7 +2642,9 @@
     }
   },
   "35996866cee41d1330eecce684536538837d5963ea06d2c5144c6b4d472cee17": {
+    "agent_cpu_s": 10.67,
     "agent_ms": 198100.0,
+    "agent_rss_max": 611102720,
     "cache": 186880,
     "cost": 0.14125,
     "input": 207466,
@@ -2561,6 +2677,7 @@
     "provider_timed": 13,
     "reward": 1.0,
     "run_ms": 310600.0,
+    "seconds_sampled": 196.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T19:42:49.680206Z",
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
@@ -2595,7 +2712,9 @@
     }
   },
   "3665d21c0bcac4c0fc428f876369b1a7a76b21969de5201b101096ebd62640ef": {
+    "agent_cpu_s": 128.96,
     "agent_ms": 760800.0,
+    "agent_rss_max": 3043864576,
     "cache": 2689536,
     "cost": 0.692,
     "input": 2811169,
@@ -2628,6 +2747,7 @@
     "provider_timed": 104,
     "reward": 1.0,
     "run_ms": 1153500.0,
+    "seconds_sampled": 758.8,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T20:58:28.107199Z",
     "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
@@ -2704,7 +2824,9 @@
     }
   },
   "3986d16fc97b2fcb29c1b7bf165c853fe25e9e926f72c78eb4cbc5c5d714b6f2": {
+    "agent_cpu_s": 64.34,
     "agent_ms": 430600.0,
+    "agent_rss_max": 2819158016,
     "cache": 1740416,
     "cost": 0.3926,
     "input": 1797445,
@@ -2737,6 +2859,7 @@
     "provider_timed": 65,
     "reward": 1.0,
     "run_ms": 654100.0,
+    "seconds_sampled": 429.5,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T21:18:12.846875Z",
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
@@ -2819,7 +2942,9 @@
     }
   },
   "39bd299c3a5ca1a183611dc79f8cd2b016637b2d16394f3f1543f3c0111bf6b3": {
+    "agent_cpu_s": 7.28,
     "agent_ms": 138000.0,
+    "agent_rss_max": 709328896,
     "cache": 101888,
     "cost": 0.0991688,
     "input": 121048,
@@ -2852,6 +2977,7 @@
     "provider_timed": 9,
     "reward": 1.0,
     "run_ms": 298000.0,
+    "seconds_sampled": 134.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T18:58:48.938996Z",
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
@@ -2886,7 +3012,9 @@
     }
   },
   "3bb477df94efdd1046f9a43e453fec3c945afb91718707d267478c3ec74dafda": {
+    "agent_cpu_s": 2.27,
     "agent_ms": 130000.0,
+    "agent_rss_max": 137043968,
     "cache": 35072,
     "cost": 0.0765,
     "input": 45002,
@@ -2919,6 +3047,7 @@
     "provider_timed": 7,
     "reward": 1.0,
     "run_ms": 210900.0,
+    "seconds_sampled": 128.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T16:57:04.563397Z",
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
@@ -2947,7 +3076,9 @@
     }
   },
   "3c0c5581254501bca5836c9f99babde5386a8ca362b6c443e0fe3edd691f5cd0": {
+    "agent_cpu_s": 15.77,
     "agent_ms": 608300.0,
+    "agent_rss_max": 622891008,
     "cache": 1311488,
     "cost": 0.4960468,
     "input": 1387947,
@@ -2980,6 +3111,7 @@
     "provider_timed": 35,
     "reward": 1.0,
     "run_ms": 802200.0,
+    "seconds_sampled": 606.4,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T03:10:19.488526Z",
     "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
@@ -3014,7 +3146,9 @@
     }
   },
   "3d09091bcf9e1e31e2fdeae3a22c7d61d648826e272552d1f32942a8501c9807": {
+    "agent_cpu_s": 11.48,
     "agent_ms": 859100.0,
+    "agent_rss_max": 156946432,
     "cache": 1101056,
     "cost": 0.4127,
     "input": 1144396,
@@ -3047,6 +3181,7 @@
     "provider_timed": 36,
     "reward": 1.0,
     "run_ms": 1054000.0,
+    "seconds_sampled": 853.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T13:01:24.548075Z",
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
@@ -3081,7 +3216,9 @@
     }
   },
   "3dbc94f4f5c7c8d88f67923e72e89f2ee2a744e651a0c8a37b58f3ec465583e5": {
+    "agent_cpu_s": 5.16,
     "agent_ms": 804800.0,
+    "agent_rss_max": 242061312,
     "cache": 2139648,
     "cost": 0.6162,
     "input": 2210030,
@@ -3114,6 +3251,7 @@
     "provider_timed": 42,
     "reward": 1.0,
     "run_ms": 1050400.0,
+    "seconds_sampled": 804.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T02:27:01.524991Z",
     "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
@@ -3130,7 +3268,9 @@
     }
   },
   "3ef14ec5d102e322f1474b0201e6da48b671d28db84183a73bcb2e02b40783a8": {
+    "agent_cpu_s": 2.61,
     "agent_ms": 289900.0,
+    "agent_rss_max": 228368384,
     "cache": 235008,
     "cost": 0.233,
     "input": 287687,
@@ -3163,6 +3303,7 @@
     "provider_timed": 10,
     "reward": 1.0,
     "run_ms": 1076300.0,
+    "seconds_sampled": 287.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T03:27:46.749709Z",
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
@@ -3179,7 +3320,9 @@
     }
   },
   "4032e3b7d293ae856f862cf85814b6bfb7d54e1984bdc2e55e54702ab9f79d0d": {
+    "agent_cpu_s": 5.28,
     "agent_ms": 662600.0,
+    "agent_rss_max": 138248192,
     "cache": 261120,
     "cost": 0.1819,
     "input": 282016,
@@ -3212,6 +3355,7 @@
     "provider_timed": 16,
     "reward": 1.0,
     "run_ms": 838300.0,
+    "seconds_sampled": 660.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T10:16:33.699851Z",
     "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
@@ -3246,7 +3390,9 @@
     }
   },
   "40718ca85752b206484800f9c213a925488098f149416a1a0ae56e4fcc50ea64": {
+    "agent_cpu_s": 7.11,
     "agent_ms": 316800.0,
+    "agent_rss_max": 518238208,
     "cache": 886528,
     "cost": 0.3284348,
     "input": 956454,
@@ -3279,6 +3425,7 @@
     "provider_timed": 18,
     "reward": 1.0,
     "run_ms": 520700.00000000006,
+    "seconds_sampled": 302.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T19:03:48.628762Z",
     "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
@@ -3313,7 +3460,9 @@
     }
   },
   "42831383a47c91ecc25315fefb44942c13497b88f706449daad878bc9fd4c6db": {
+    "agent_cpu_s": 1.55,
     "agent_ms": 135000.0,
+    "agent_rss_max": 114053120,
     "cache": 32000,
     "cost": 0.095,
     "input": 52430,
@@ -3346,6 +3495,7 @@
     "provider_timed": 8,
     "reward": 1.0,
     "run_ms": 398500.0,
+    "seconds_sampled": 132.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T14:26:32.859983Z",
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
@@ -3374,7 +3524,9 @@
     }
   },
   "439d8ccc5e62982c262aa5f39808fb0f5c5cab58d06f7fbd337c0ddfa9ac3f6b": {
+    "agent_cpu_s": 3.82,
     "agent_ms": 230700.0,
+    "agent_rss_max": 138600448,
     "cache": 167168,
     "cost": 0.1415,
     "input": 185463,
@@ -3407,6 +3559,7 @@
     "provider_timed": 15,
     "reward": 1.0,
     "run_ms": 486600.0,
+    "seconds_sampled": 229.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T19:36:44.072035Z",
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
@@ -3435,7 +3588,9 @@
     }
   },
   "445c6226448a0aa188b6788f015250fcf27e4031f92cb4c0e7aa66fb2be0d455": {
+    "agent_cpu_s": 16.29,
     "agent_ms": 505700.0,
+    "agent_rss_max": 588963840,
     "cache": 438528,
     "cost": 0.3984308,
     "input": 510302,
@@ -3468,6 +3623,7 @@
     "provider_timed": 19,
     "reward": 1.0,
     "run_ms": 582300.0,
+    "seconds_sampled": 503.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T03:54:26.723665Z",
     "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
@@ -3508,7 +3664,9 @@
     }
   },
   "460c0e946c683a1d3fa7ec5f13b5edd255644d3860259e31b8f76333141c66fd": {
+    "agent_cpu_s": 10.25,
     "agent_ms": 547800.0,
+    "agent_rss_max": 150990848,
     "cache": 509184,
     "cost": 0.4272,
     "input": 585640,
@@ -3541,6 +3699,7 @@
     "provider_timed": 35,
     "reward": 1.0,
     "run_ms": 631400.0,
+    "seconds_sampled": 546.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T17:39:13.949639Z",
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
@@ -3575,7 +3734,9 @@
     }
   },
   "4699be22193b5c1950f1b4e4dc90b9dd6e677eb56065ea457c9e450935f08f55": {
+    "agent_cpu_s": 2.06,
     "agent_ms": 223800.0,
+    "agent_rss_max": 238317568,
     "cache": 225920,
     "cost": 0.1826,
     "input": 257252,
@@ -3608,6 +3769,7 @@
     "provider_timed": 11,
     "reward": 1.0,
     "run_ms": 331100.0,
+    "seconds_sampled": 223.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T04:23:32.162190Z",
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
@@ -3624,7 +3786,9 @@
     }
   },
   "46fbabedea1b88e4c8ed6ba618d776314d6506102d4c52c70659e50c576a760a": {
+    "agent_cpu_s": 30.74,
     "agent_ms": 1472200.0,
+    "agent_rss_max": 651358208,
     "cache": 4259584,
     "cost": 1.1891444,
     "input": 4394012,
@@ -3657,6 +3821,7 @@
     "provider_timed": 66,
     "reward": 1.0,
     "run_ms": 1562200.0,
+    "seconds_sampled": 1470.4,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T02:12:10.227391Z",
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
@@ -3679,7 +3844,9 @@
     }
   },
   "4864ba8ba1b452bd235968a0db46aaac0becc2511a1a279e78a37d317a4159be": {
+    "agent_cpu_s": 14.55,
     "agent_ms": 978700.0,
+    "agent_rss_max": 607694848,
     "cache": 1228288,
     "cost": 0.5991368,
     "input": 1289817,
@@ -3712,6 +3879,7 @@
     "provider_timed": 38,
     "reward": 1.0,
     "run_ms": 1141300.0,
+    "seconds_sampled": 976.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T20:40:33.672973Z",
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
@@ -3746,7 +3914,9 @@
     }
   },
   "4aaa4c17bee824a017233167439928f85a75bc8355cd3104fd5fe62e537e9853": {
+    "agent_cpu_s": 16.16,
     "agent_ms": 1744800.0,
+    "agent_rss_max": 185638912,
     "cache": 5649152,
     "cost": 1.2991,
     "input": 5757548,
@@ -3779,6 +3949,7 @@
     "provider_timed": 88,
     "reward": 1.0,
     "run_ms": 1826300.0,
+    "seconds_sampled": 1743.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T17:51:16.870618Z",
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
@@ -3813,7 +3984,9 @@
     }
   },
   "4be1b2f45431851dc0116ec0482712d37db4b7580914a9219b6182054138ed39": {
+    "agent_cpu_s": 1.88,
     "agent_ms": 194500.0,
+    "agent_rss_max": 235589632,
     "cache": 205568,
     "cost": 0.1559,
     "input": 230856,
@@ -3846,6 +4019,7 @@
     "provider_timed": 10,
     "reward": 1.0,
     "run_ms": 291100.0,
+    "seconds_sampled": 194.3,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T06:36:16.777602Z",
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
@@ -3862,7 +4036,9 @@
     }
   },
   "4d44c5f4d6ee3b41d25455db08e2ed8102728217671acab441b35b394a10a2e1": {
+    "agent_cpu_s": 2.12,
     "agent_ms": 393100.0,
+    "agent_rss_max": 233308160,
     "cache": 1470464,
     "cost": 0.4156,
     "input": 1539498,
@@ -3895,6 +4071,7 @@
     "provider_timed": 26,
     "reward": 0.0,
     "run_ms": 525000.0,
+    "seconds_sampled": 381.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T03:50:43.009349Z",
     "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
@@ -3911,7 +4088,9 @@
     }
   },
   "4dc0bb88442fc70f589f01790dcdbaf7a6b4c564e3f50cfa15a9b4d40659ae7d": {
+    "agent_cpu_s": 8.67,
     "agent_ms": 812800.0,
+    "agent_rss_max": 156274688,
     "cache": 767488,
     "cost": 0.5553,
     "input": 854474,
@@ -3944,6 +4123,7 @@
     "provider_timed": 34,
     "reward": 0.0,
     "run_ms": 883100.0,
+    "seconds_sampled": 811.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T08:20:11.082052Z",
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
@@ -3978,7 +4158,9 @@
     }
   },
   "4fa6319e1298cc4a89ef0b22414c7dd0349ec30663baec0c487da38db02a742b": {
+    "agent_cpu_s": 8.1,
     "agent_ms": 1656800.0,
+    "agent_rss_max": 245850112,
     "cache": 8523776,
     "cost": 1.7008,
     "input": 8664358,
@@ -4011,6 +4193,7 @@
     "provider_timed": 92,
     "reward": 1.0,
     "run_ms": 1992600.0,
+    "seconds_sampled": 1656.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T04:44:23.363061Z",
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
@@ -4027,7 +4210,9 @@
     }
   },
   "5016bcb66b34c9d5b73aa7e40dd57380f3765f3e087b0d3a646e3009b840199d": {
+    "agent_cpu_s": 11.83,
     "agent_ms": 497800.0,
+    "agent_rss_max": 613089280,
     "cache": 199168,
     "cost": 0.2547208,
     "input": 221300,
@@ -4060,6 +4245,7 @@
     "provider_timed": 12,
     "reward": 1.0,
     "run_ms": 754400.0,
+    "seconds_sampled": 496.0,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T05:02:38.124980Z",
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
@@ -4088,7 +4274,9 @@
     }
   },
   "51b42d33a16aa8810162c6f263eee35d3650ac9e610302b54a025dd47c07580f": {
+    "agent_cpu_s": 9.01,
     "agent_ms": 323100.0,
+    "agent_rss_max": 619597824,
     "cache": 264704,
     "cost": 0.2797404,
     "input": 323484,
@@ -4121,6 +4309,7 @@
     "provider_timed": 16,
     "reward": 1.0,
     "run_ms": 602900.0,
+    "seconds_sampled": 321.0,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T18:48:44.318556Z",
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
@@ -4155,7 +4344,9 @@
     }
   },
   "52289171dbe1d849e7cb279006ae9e366ef8c059a0a81c37d11a0c845e3ee31f": {
+    "agent_cpu_s": 3.21,
     "agent_ms": 345700.0,
+    "agent_rss_max": 228265984,
     "cache": 431616,
     "cost": 0.3144,
     "input": 510535,
@@ -4188,6 +4379,7 @@
     "provider_timed": 14,
     "reward": 1.0,
     "run_ms": 481300.0,
+    "seconds_sampled": 345.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T08:48:38.438956Z",
     "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
@@ -4204,7 +4396,9 @@
     }
   },
   "5272b7496901d8a73f2540fd2d0f9787bfc88895c34bc979d1190be602686a19": {
+    "agent_cpu_s": 14.25,
     "agent_ms": 460800.0,
+    "agent_rss_max": 670740480,
     "cache": 440576,
     "cost": 0.2918656,
     "input": 460390,
@@ -4237,6 +4431,7 @@
     "provider_timed": 18,
     "reward": 1.0,
     "run_ms": 543500.0,
+    "seconds_sampled": 459.0,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T00:18:51.421866Z",
     "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
@@ -4271,7 +4466,9 @@
     }
   },
   "52f047d4e6692fce3adf81eb70ddf8726577c8842946836fe03278318773a3b1": {
+    "agent_cpu_s": 2.56,
     "agent_ms": 416700.0,
+    "agent_rss_max": 138600448,
     "cache": 239872,
     "cost": 0.1889,
     "input": 261301,
@@ -4304,6 +4501,7 @@
     "provider_timed": 14,
     "reward": 1.0,
     "run_ms": 512200.00000000006,
+    "seconds_sampled": 415.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T17:23:10.691297Z",
     "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
@@ -4338,7 +4536,9 @@
     }
   },
   "54988e4823c2fc8ff97211438d00cf8b56457564c8243fcc2a15f4432f50c124": {
+    "agent_cpu_s": 4.52,
     "agent_ms": 347600.0,
+    "agent_rss_max": 614379520,
     "cache": 752384,
     "cost": 0.30575040000000003,
     "input": 810845,
@@ -4371,6 +4571,7 @@
     "provider_timed": 16,
     "reward": 1.0,
     "run_ms": 487800.0,
+    "seconds_sampled": 335.4,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T07:39:03.782975Z",
     "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
@@ -4399,7 +4600,9 @@
     }
   },
   "568bd1e3f56cb1f1e038e0e86261bcb582175c15d9da29ea601351f8c1d195ee": {
+    "agent_cpu_s": 4.59,
     "agent_ms": 112500.0,
+    "agent_rss_max": 612618240,
     "cache": 118528,
     "cost": 0.09689679999999999,
     "input": 144995,
@@ -4432,6 +4635,7 @@
     "provider_timed": 10,
     "reward": 1.0,
     "run_ms": 513700.00000000006,
+    "seconds_sampled": 110.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T18:13:36.093813Z",
     "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
@@ -4466,7 +4670,9 @@
     }
   },
   "56f04f5413e9d42a4e62eed5c03064ebe752c5e75077f91a6d9ec9181b8b547e": {
+    "agent_cpu_s": 18.95,
     "agent_ms": 987900.0,
+    "agent_rss_max": 613220352,
     "cache": 1025536,
     "cost": 0.6418856,
     "input": 1117277,
@@ -4499,6 +4705,7 @@
     "provider_timed": 38,
     "reward": 0.0,
     "run_ms": 1138800.0,
+    "seconds_sampled": 985.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T19:48:01.525864Z",
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
@@ -4533,7 +4740,9 @@
     }
   },
   "57ea4950cd6221b8954e3ea60643ac7805c6ce1bb2fea06f090b2fdebe5896d3": {
+    "agent_cpu_s": 14.99,
     "agent_ms": 775400.0,
+    "agent_rss_max": 606273536,
     "cache": 960768,
     "cost": 0.6043348000000001,
     "input": 1058482,
@@ -4566,6 +4775,7 @@
     "provider_timed": 36,
     "reward": 1.0,
     "run_ms": 968100.0,
+    "seconds_sampled": 773.3,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T18:22:11.406983Z",
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
@@ -4600,7 +4810,9 @@
     }
   },
   "59900cce7d2c9033fa0ab16007fc03bc41d8ebdfc2d4bc81c19dbfb63077a14f": {
+    "agent_cpu_s": 11.69,
     "agent_ms": 442900.0,
+    "agent_rss_max": 616701952,
     "cache": 528896,
     "cost": 0.3141416,
     "input": 573142,
@@ -4633,6 +4845,7 @@
     "provider_timed": 23,
     "reward": 1.0,
     "run_ms": 659000.0,
+    "seconds_sampled": 441.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T20:23:14.127454Z",
     "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
@@ -4667,7 +4880,9 @@
     }
   },
   "5cea5286fee0cb93afac942d6ea8b1dec03dc8850b429e9baf7cbbf0e208361a": {
+    "agent_cpu_s": 14.31,
     "agent_ms": 271300.0,
+    "agent_rss_max": 630624256,
     "cache": 322304,
     "cost": 0.2245224,
     "input": 365090,
@@ -4700,6 +4915,7 @@
     "provider_timed": 22,
     "reward": 1.0,
     "run_ms": 433700.0,
+    "seconds_sampled": 268.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T17:14:19.844499Z",
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
@@ -4734,7 +4950,9 @@
     }
   },
   "5db74861f6058039b9e216ca757fadc533334cd0d105b27eb33f90141460eddb": {
+    "agent_cpu_s": 3.09,
     "agent_ms": 133000.0,
+    "agent_rss_max": 136409088,
     "cache": 56576,
     "cost": 0.0927,
     "input": 73911,
@@ -4767,6 +4985,7 @@
     "provider_timed": 11,
     "reward": 1.0,
     "run_ms": 200900.0,
+    "seconds_sampled": 131.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T12:07:12.266333Z",
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
@@ -4795,7 +5014,9 @@
     }
   },
   "6236539e033b3fd176a00c945db8f5757ed5608dc2fb1995a1eb8e5f39b8cd5a": {
+    "agent_cpu_s": 2.62,
     "agent_ms": 372400.0,
+    "agent_rss_max": 231886848,
     "cache": 1508864,
     "cost": 0.4619,
     "input": 1598126,
@@ -4828,6 +5049,7 @@
     "provider_timed": 26,
     "reward": 1.0,
     "run_ms": 615600.0,
+    "seconds_sampled": 361.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T00:56:53.096042Z",
     "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
@@ -4850,7 +5072,9 @@
     }
   },
   "626cba928d40d996a5d14db1fc5e5f4ec9c7318d847cd443d5450cef49041e0a": {
+    "agent_cpu_s": 5.98,
     "agent_ms": 868400.0,
+    "agent_rss_max": 233828352,
     "cache": 2144256,
     "cost": 0.8092,
     "input": 2277476,
@@ -4883,6 +5107,7 @@
     "provider_timed": 46,
     "reward": 1.0,
     "run_ms": 1256300.0,
+    "seconds_sampled": 868.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T01:08:20.109576Z",
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
@@ -4899,7 +5124,9 @@
     }
   },
   "6315aa186298504cc653fe2e32bb2a8d36869dcf61e3f6003e7c6299097d4922": {
+    "agent_cpu_s": 6.99,
     "agent_ms": 1599700.0,
+    "agent_rss_max": 234749952,
     "cache": 3344000,
     "cost": 0.995,
     "input": 3428469,
@@ -4932,6 +5159,7 @@
     "provider_timed": 59,
     "reward": 1.0,
     "run_ms": 1797600.0,
+    "seconds_sampled": 1599.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T00:04:03.774802Z",
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
@@ -4954,7 +5182,9 @@
     }
   },
   "645335ada73feba2990b2aec9a70f8b525894e155f193ecf22e8b9411444e5de": {
+    "agent_cpu_s": 59.74,
     "agent_ms": 634600.0,
+    "agent_rss_max": 611553280,
     "cache": 810240,
     "cost": 0.464198,
     "input": 868027,
@@ -4987,6 +5217,7 @@
     "provider_timed": 26,
     "reward": 1.0,
     "run_ms": 710200.0,
+    "seconds_sampled": 632.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T20:59:36.556087Z",
     "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
@@ -5027,7 +5258,9 @@
     }
   },
   "6658dd2442460a8b91690b51c734322cc7f3be6b3fec2006137f55b0d68ecf7c": {
+    "agent_cpu_s": 1.78,
     "agent_ms": 117100.0,
+    "agent_rss_max": 134352896,
     "cache": 64256,
     "cost": 0.0856,
     "input": 86365,
@@ -5060,6 +5293,7 @@
     "provider_timed": 11,
     "reward": 1.0,
     "run_ms": 341000.0,
+    "seconds_sampled": 115.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T11:25:04.638315Z",
     "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
@@ -5088,7 +5322,9 @@
     }
   },
   "6689197fc360dcb734c6239569ff03bd63dedee37a9c38fc9dfdbf13c38eb1a4": {
+    "agent_cpu_s": 17.78,
     "agent_ms": 656200.0,
+    "agent_rss_max": 663740416,
     "cache": 341504,
     "cost": 0.3585304,
     "input": 381629,
@@ -5121,6 +5357,7 @@
     "provider_timed": 18,
     "reward": 1.0,
     "run_ms": 1077000.0,
+    "seconds_sampled": 651.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T16:45:31.350065Z",
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
@@ -5149,7 +5386,9 @@
     }
   },
   "67603f82449adbda01a6e8a024d50f9aaf1f49fc4c85fdb5c3bd6853447ffce2": {
+    "agent_cpu_s": 4.64,
     "agent_ms": 253100.0,
+    "agent_rss_max": 121217024,
     "cache": 185600,
     "cost": 0.18,
     "input": 221639,
@@ -5182,6 +5421,7 @@
     "provider_timed": 18,
     "reward": 1.0,
     "run_ms": 463900.0,
+    "seconds_sampled": 251.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T11:59:11.039023Z",
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
@@ -5210,7 +5450,9 @@
     }
   },
   "6d143ea5f09c2a964db4235118483d2b9e945a0bea7515c6f6e36e3bda56ff1e": {
+    "agent_cpu_s": 8.02,
     "agent_ms": 261300.0,
+    "agent_rss_max": 246788096,
     "cache": 355840,
     "cost": 0.266,
     "input": 418000,
@@ -5243,6 +5485,7 @@
     "provider_timed": 15,
     "reward": 1.0,
     "run_ms": 511600.0,
+    "seconds_sampled": 260.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T01:39:21.914516Z",
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
@@ -5259,7 +5502,9 @@
     }
   },
   "6e3d445af04b4226dc220dd21ffa935178d5460852395fbfacf2dd043fd4acd6": {
+    "agent_cpu_s": 2.78,
     "agent_ms": 384100.0,
+    "agent_rss_max": 137605120,
     "cache": 179712,
     "cost": 0.1679,
     "input": 200880,
@@ -5292,6 +5537,7 @@
     "provider_timed": 12,
     "reward": 1.0,
     "run_ms": 475900.0,
+    "seconds_sampled": 382.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T12:35:18.507173Z",
     "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
@@ -5326,7 +5572,9 @@
     }
   },
   "6e9fb006f47b4bc316abe928fe7f9d4bcb32ae1b8447b7bcd5988578eb5c327c": {
+    "agent_cpu_s": 8.03,
     "agent_ms": 449400.0,
+    "agent_rss_max": 292827136,
     "cache": 404224,
     "cost": 0.2632,
     "input": 425975,
@@ -5359,6 +5607,7 @@
     "provider_timed": 25,
     "reward": 1.0,
     "run_ms": 534600.0,
+    "seconds_sampled": 448.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T14:05:48.969914Z",
     "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
@@ -5393,7 +5642,9 @@
     }
   },
   "7088a179ddea507eea0bbfe687ea1a230ce31893c2208790233204b1b16c89b8": {
+    "agent_cpu_s": 3.25,
     "agent_ms": 512700.00000000006,
+    "agent_rss_max": 233496576,
     "cache": 2461056,
     "cost": 0.5844,
     "input": 2541958,
@@ -5426,6 +5677,7 @@
     "provider_timed": 37,
     "reward": 0.0,
     "run_ms": 655300.0,
+    "seconds_sampled": 502.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T08:17:21.005834Z",
     "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
@@ -5442,7 +5694,9 @@
     }
   },
   "71678a890b2cb5fc742fcaa6b37383f2d657783ff694d67408e8c25cdcc32dd4": {
+    "agent_cpu_s": 7.04,
     "agent_ms": 661100.0,
+    "agent_rss_max": 147746816,
     "cache": 851200,
     "cost": 0.4359,
     "input": 942905,
@@ -5475,6 +5729,7 @@
     "provider_timed": 36,
     "reward": 1.0,
     "run_ms": 832600.0,
+    "seconds_sampled": 659.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T08:46:16.025372Z",
     "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
@@ -5509,7 +5764,9 @@
     }
   },
   "716d08972564e076791d59e92fa4c545b890db8497f7b3412bb17efbfc3dd08d": {
+    "agent_cpu_s": 210.58,
     "agent_ms": 1246000.0,
+    "agent_rss_max": 3259256832,
     "cache": 2338816,
     "cost": 0.6129,
     "input": 2401904,
@@ -5542,6 +5799,7 @@
     "provider_timed": 72,
     "reward": 1.0,
     "run_ms": 1974100.0,
+    "seconds_sampled": 1242.8,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T20:23:55.609488Z",
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
@@ -5600,7 +5858,9 @@
     }
   },
   "718d73e126e55fd8f69669bf211c435ac8f40396c177e5a5f9fecc806f465c74": {
+    "agent_cpu_s": 2.83,
     "agent_ms": 448900.0,
+    "agent_rss_max": 146231296,
     "cache": 935168,
     "cost": 0.3209,
     "input": 990029,
@@ -5633,6 +5893,7 @@
     "provider_timed": 29,
     "reward": 1.0,
     "run_ms": 573800.0,
+    "seconds_sampled": 437.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T17:01:05.435062Z",
     "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
@@ -5667,7 +5928,9 @@
     }
   },
   "7193eb0a94212817522066be1c74415b606154cc1ebd99bf3f9636a980e67174": {
+    "agent_cpu_s": 10.98,
     "agent_ms": 969600.0,
+    "agent_rss_max": 159027200,
     "cache": 1114112,
     "cost": 0.5064,
     "input": 1147727,
@@ -5700,6 +5963,7 @@
     "provider_timed": 38,
     "reward": 1.0,
     "run_ms": 1161200.0,
+    "seconds_sampled": 968.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T18:51:32.622945Z",
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
@@ -5734,7 +5998,9 @@
     }
   },
   "72d15658315f7ebbd73a5568cc50f360975b290b88a8dddfe3faff3cf41bae37": {
+    "agent_cpu_s": 6.17,
     "agent_ms": 527900.0,
+    "agent_rss_max": 476745728,
     "cache": 668416,
     "cost": 0.3772,
     "input": 712905,
@@ -5767,6 +6033,7 @@
     "provider_timed": 20,
     "reward": 1.0,
     "run_ms": 605800.0,
+    "seconds_sampled": 527.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T05:30:37.972779Z",
     "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
@@ -5783,7 +6050,9 @@
     }
   },
   "750505e9c2f17df3ff7b6c2e44b9cb392e0b5037f055248b1d122a8cde7143e1": {
+    "agent_cpu_s": 14.45,
     "agent_ms": 579300.0,
+    "agent_rss_max": 646021120,
     "cache": 450560,
     "cost": 0.375348,
     "input": 509981,
@@ -5816,6 +6085,7 @@
     "provider_timed": 23,
     "reward": 1.0,
     "run_ms": 672800.0,
+    "seconds_sampled": 577.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T02:00:08.367287Z",
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
@@ -5850,7 +6120,9 @@
     }
   },
   "75b47e89bf4a26fec6f8882d121860e283ff71082997630cdef5a54353e72c45": {
+    "agent_cpu_s": 129.81,
     "agent_ms": 770100.0,
+    "agent_rss_max": 235704320,
     "cache": 1004544,
     "cost": 0.4467,
     "input": 1050256,
@@ -5883,6 +6155,7 @@
     "provider_timed": 28,
     "reward": 0.0,
     "run_ms": 1023200.0,
+    "seconds_sampled": 769.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T09:04:42.392051Z",
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
@@ -5905,7 +6178,9 @@
     }
   },
   "75e4d8a7b5c1fccb1a8a8710f4223ebb8caba7da2f9a882055c41ef0d929593f": {
+    "agent_cpu_s": 24.46,
     "agent_ms": 232000.0,
+    "agent_rss_max": 2068426752,
     "cache": 774016,
     "cost": 0.2072,
     "input": 816511,
@@ -5938,6 +6213,7 @@
     "provider_timed": 32,
     "reward": 0.0,
     "run_ms": 431100.0,
+    "seconds_sampled": 221.3,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T21:38:16.372042Z",
     "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
@@ -6014,7 +6290,9 @@
     }
   },
   "78238de10b414b02a1e048b710d6e0b175bd3f8718a5cec074d6b9f9bb7a1320": {
+    "agent_cpu_s": 4.11,
     "agent_ms": 442200.0,
+    "agent_rss_max": 238907392,
     "cache": 1204096,
     "cost": 0.4539,
     "input": 1289020,
@@ -6047,6 +6325,7 @@
     "provider_timed": 33,
     "reward": 1.0,
     "run_ms": 539700.0,
+    "seconds_sampled": 442.0,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T06:56:06.334188Z",
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
@@ -6063,7 +6342,9 @@
     }
   },
   "7a029a91118c3ffcb472f505242cb2b6d09f4d85829697c8e7d4baa08ad70b9e": {
+    "agent_cpu_s": 1.78,
     "agent_ms": 134500.0,
+    "agent_rss_max": 231112704,
     "cache": 117760,
     "cost": 0.1025,
     "input": 136006,
@@ -6096,6 +6377,7 @@
     "provider_timed": 6,
     "reward": 1.0,
     "run_ms": 282100.0,
+    "seconds_sampled": 134.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T03:45:59.482494Z",
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
@@ -6112,7 +6394,9 @@
     }
   },
   "7a391766466faab167e7be62176fbd9024ccdd5e85504357f119942569a7c1b0": {
+    "agent_cpu_s": 2.21,
     "agent_ms": 259800.0,
+    "agent_rss_max": 228155392,
     "cache": 271744,
     "cost": 0.2081,
     "input": 308718,
@@ -6145,6 +6429,7 @@
     "provider_timed": 11,
     "reward": 1.0,
     "run_ms": 508800.0,
+    "seconds_sampled": 259.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T05:40:45.971846Z",
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
@@ -6167,7 +6452,9 @@
     }
   },
   "7a421fe74ed03d59f8048431e77fd6b49029ae1a66360f1f5f021979a79f0870": {
+    "agent_cpu_s": 10.17,
     "agent_ms": 702400.0,
+    "agent_rss_max": 241360896,
     "cache": 2128384,
     "cost": 0.7077,
     "input": 2258278,
@@ -6200,6 +6487,7 @@
     "provider_timed": 42,
     "reward": 1.0,
     "run_ms": 862700.0,
+    "seconds_sampled": 702.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T09:21:48.737046Z",
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
@@ -6216,7 +6504,9 @@
     }
   },
   "7b995d0c7259e26061101671e44c533511baee75ab5c2e73585b3792ddd236f9": {
+    "agent_cpu_s": 12.63,
     "agent_ms": 849900.0,
+    "agent_rss_max": 144191488,
     "cache": 1028096,
     "cost": 0.4806,
     "input": 1067090,
@@ -6249,6 +6539,7 @@
     "provider_timed": 42,
     "reward": 1.0,
     "run_ms": 1093600.0,
+    "seconds_sampled": 848.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T16:17:00.424585Z",
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
@@ -6283,7 +6574,9 @@
     }
   },
   "7cc5c45be7290ae38c994632887fc25b5176f15c49c52b521e7fd416913d8315": {
+    "agent_cpu_s": 1.86,
     "agent_ms": 168200.0,
+    "agent_rss_max": 229789696,
     "cache": 158208,
     "cost": 0.1424,
     "input": 185873,
@@ -6316,6 +6609,7 @@
     "provider_timed": 8,
     "reward": 1.0,
     "run_ms": 270300.0,
+    "seconds_sampled": 168.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T08:12:49.101519Z",
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
@@ -6332,7 +6626,9 @@
     }
   },
   "7cd32c62aa61ea803e89943a35fb986a8c4c47b9f4e449c5c48db30ffc4b05e1": {
+    "agent_cpu_s": 1.96,
     "agent_ms": 112600.0,
+    "agent_rss_max": 134541312,
     "cache": 66816,
     "cost": 0.0677,
     "input": 79520,
@@ -6365,6 +6661,7 @@
     "provider_timed": 10,
     "reward": 1.0,
     "run_ms": 364900.0,
+    "seconds_sampled": 111.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T13:37:43.791416Z",
     "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
@@ -6393,7 +6690,9 @@
     }
   },
   "7e6f0627e3181017d9c5e098e9acb3272359779cd3a298f9d46bede2f2230dad": {
+    "agent_cpu_s": 6.73,
     "agent_ms": 115600.0,
+    "agent_rss_max": 659365888,
     "cache": 83456,
     "cost": 0.0848136,
     "input": 97745,
@@ -6426,6 +6725,7 @@
     "provider_timed": 8,
     "reward": 1.0,
     "run_ms": 208400.0,
+    "seconds_sampled": 113.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T04:21:30.956263Z",
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
@@ -6460,7 +6760,9 @@
     }
   },
   "7e8927f0502f19d152ae32aeca9d06a83849b0589e09db7829a2c33ccdc9ba0f": {
+    "agent_cpu_s": 42.82,
     "agent_ms": 270300.0,
+    "agent_rss_max": 2356973568,
     "cache": 1173376,
     "cost": 0.2722,
     "input": 1221360,
@@ -6493,6 +6795,7 @@
     "provider_timed": 53,
     "reward": 1.0,
     "run_ms": 404100.0,
+    "seconds_sampled": 269.2,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T21:30:14.756753Z",
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
@@ -6551,7 +6854,9 @@
     }
   },
   "8013a3204f2af9add55da3fa5a331136d2d9e1baa2b671f6371a6a49acfa8887": {
+    "agent_cpu_s": 5.05,
     "agent_ms": 838400.0,
+    "agent_rss_max": 235495424,
     "cache": 1472896,
     "cost": 0.7173,
     "input": 1576461,
@@ -6584,6 +6889,7 @@
     "provider_timed": 37,
     "reward": 1.0,
     "run_ms": 942800.0,
+    "seconds_sampled": 838.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-01T23:17:37.485106Z",
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
@@ -6600,7 +6906,9 @@
     }
   },
   "808dc420c983ac2a4f0b9a2d526f076a6ff23f7cdf4398ec106112e21fd0bc14": {
+    "agent_cpu_s": 5.06,
     "agent_ms": 816400.0,
+    "agent_rss_max": 238272512,
     "cache": 1565056,
     "cost": 0.6501,
     "input": 1636967,
@@ -6633,6 +6941,7 @@
     "provider_timed": 37,
     "reward": 0.0,
     "run_ms": 915900.0,
+    "seconds_sampled": 816.3,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T04:29:05.005541Z",
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
@@ -6649,7 +6958,9 @@
     }
   },
   "830d2d1d58a2fdf12e71ec46693e87866e34ee11f1eee1ae40a33b81deb383ba": {
+    "agent_cpu_s": 3.73,
     "agent_ms": 533000.0,
+    "agent_rss_max": 239169536,
     "cache": 924416,
     "cost": 0.4318,
     "input": 998632,
@@ -6682,6 +6993,7 @@
     "provider_timed": 28,
     "reward": 1.0,
     "run_ms": 742400.0,
+    "seconds_sampled": 532.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-01T23:44:51.643836Z",
     "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
@@ -6698,7 +7010,9 @@
     }
   },
   "863884e5c94469abc63eba88af696fc53231d40516ad76044755c5962265ea70": {
+    "agent_cpu_s": 5.29,
     "agent_ms": 450700.0,
+    "agent_rss_max": 143069184,
     "cache": 100352,
     "cost": 0.2616,
     "input": 140002,
@@ -6731,6 +7045,7 @@
     "provider_timed": 11,
     "reward": 1.0,
     "run_ms": 806900.0,
+    "seconds_sampled": 445.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T14:48:32.714804Z",
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
@@ -6759,7 +7074,9 @@
     }
   },
   "86d821cde5ee132852af8edef9f270423394b12e13fed27d2a89bed0d9803432": {
+    "agent_cpu_s": 8.46,
     "agent_ms": 1075300.0,
+    "agent_rss_max": 154267648,
     "cache": 2039296,
     "cost": 0.578,
     "input": 2099000,
@@ -6792,6 +7109,7 @@
     "provider_timed": 57,
     "reward": 1.0,
     "run_ms": 1259300.0,
+    "seconds_sampled": 1074.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T18:23:26.660500Z",
     "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
@@ -6826,7 +7144,9 @@
     }
   },
   "88420ffb7e9769197f65372f5a6d501ff52240779f04cf6ef279d9e3eafece2f": {
+    "agent_cpu_s": 9.28,
     "agent_ms": 476100.0,
+    "agent_rss_max": 603762688,
     "cache": 528640,
     "cost": 0.303058,
     "input": 572347,
@@ -6859,6 +7179,7 @@
     "provider_timed": 18,
     "reward": 1.0,
     "run_ms": 609900.0,
+    "seconds_sampled": 474.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T19:32:38.420245Z",
     "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
@@ -6887,7 +7208,9 @@
     }
   },
   "88434668b3b0cfeecd8f4ab97094be168fe13965118ec70ca60336449bd48d40": {
+    "agent_cpu_s": 7.11,
     "agent_ms": 293200.0,
+    "agent_rss_max": 653746176,
     "cache": 219648,
     "cost": 0.1819748,
     "input": 246753,
@@ -6920,6 +7243,7 @@
     "provider_timed": 9,
     "reward": 1.0,
     "run_ms": 407400.0,
+    "seconds_sampled": 291.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T01:44:05.768559Z",
     "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
@@ -6954,7 +7278,9 @@
     }
   },
   "89cf47c93482db3850bf8ce360d3e45ce8a5ca0d5aabf64419ad297035b80c9a": {
+    "agent_cpu_s": 5.45,
     "agent_ms": 452200.0,
+    "agent_rss_max": 144150528,
     "cache": 57856,
     "cost": 0.2553,
     "input": 89395,
@@ -6987,6 +7313,7 @@
     "provider_timed": 10,
     "reward": 1.0,
     "run_ms": 642200.0,
+    "seconds_sampled": 451.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T17:11:08.386113Z",
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
@@ -7015,7 +7342,9 @@
     }
   },
   "8aac7112331dd123406e5fc87575726c849e77aa009e10886bbd8301a34c8cac": {
+    "agent_cpu_s": 7.49,
     "agent_ms": 588200.0,
+    "agent_rss_max": 152109056,
     "cache": 375040,
     "cost": 0.3933,
     "input": 431195,
@@ -7048,6 +7377,7 @@
     "provider_timed": 25,
     "reward": 1.0,
     "run_ms": 661400.0,
+    "seconds_sampled": 587.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T12:49:21.591263Z",
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
@@ -7082,7 +7412,9 @@
     }
   },
   "8bcf4500ba48054386d19e8c513e2f114417e7d4c215323599ec7e69b111b413": {
+    "agent_cpu_s": 6.59,
     "agent_ms": 272700.0,
+    "agent_rss_max": 600137728,
     "cache": 232960,
     "cost": 0.178762,
     "input": 259323,
@@ -7115,6 +7447,7 @@
     "provider_timed": 10,
     "reward": 1.0,
     "run_ms": 394900.0,
+    "seconds_sampled": 270.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T21:48:03.420780Z",
     "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
@@ -7143,7 +7476,9 @@
     }
   },
   "8d93530b045be08f9e77be72062391936dc443579f469911f7d0fcb629f19d80": {
+    "agent_cpu_s": 9.85,
     "agent_ms": 409300.0,
+    "agent_rss_max": 670584832,
     "cache": 237056,
     "cost": 0.21641960000000002,
     "input": 270378,
@@ -7176,6 +7511,7 @@
     "provider_timed": 10,
     "reward": 1.0,
     "run_ms": 644700.0,
+    "seconds_sampled": 405.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T17:03:32.446161Z",
     "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
@@ -7210,7 +7546,9 @@
     }
   },
   "8df69d1fa3c5123425469c5c0283a759fd90c1f7b4e146ee64b4d3854221d041": {
+    "agent_cpu_s": 9.05,
     "agent_ms": 463600.0,
+    "agent_rss_max": 522649600,
     "cache": 673920,
     "cost": 0.3841,
     "input": 733787,
@@ -7243,6 +7581,7 @@
     "provider_timed": 21,
     "reward": 1.0,
     "run_ms": 653500.0,
+    "seconds_sampled": 463.3,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T10:48:39.147695Z",
     "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
@@ -7259,7 +7598,9 @@
     }
   },
   "8e2122068a039c89898419cc941d63f3a1083110a601ee59fc2f8524d9da8de4": {
+    "agent_cpu_s": 14.13,
     "agent_ms": 586200.0,
+    "agent_rss_max": 666107904,
     "cache": 699136,
     "cost": 0.3800036,
     "input": 741541,
@@ -7292,6 +7633,7 @@
     "provider_timed": 31,
     "reward": 1.0,
     "run_ms": 735800.0,
+    "seconds_sampled": 577.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T21:59:40.220225Z",
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
@@ -7326,7 +7668,9 @@
     }
   },
   "8ff96a9bbc260f9e49fbb38e201f6c2b0f3e1e50abf48d9e5563e52f16825eb9": {
+    "agent_cpu_s": 4.55,
     "agent_ms": 576000.0,
+    "agent_rss_max": 248741888,
     "cache": 2138240,
     "cost": 0.6061,
     "input": 2216359,
@@ -7359,6 +7703,7 @@
     "provider_timed": 39,
     "reward": 1.0,
     "run_ms": 688000.0,
+    "seconds_sampled": 575.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-01T23:33:21.912190Z",
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
@@ -7375,7 +7720,9 @@
     }
   },
   "901b00d3472e685348de81009ba96231ded5acfe69086226b17b8a92ffeba517": {
+    "agent_cpu_s": 13.36,
     "agent_ms": 457500.0,
+    "agent_rss_max": 651706368,
     "cache": 638976,
     "cost": 0.3599916,
     "input": 704543,
@@ -7408,6 +7755,7 @@
     "provider_timed": 25,
     "reward": 1.0,
     "run_ms": 660600.0,
+    "seconds_sampled": 455.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T06:36:53.536340Z",
     "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
@@ -7448,7 +7796,9 @@
     }
   },
   "901c8de23130ebe04f7bc067a388cdc6ca7ac1f8fa81fcea8b69b4aece3a30f1": {
+    "agent_cpu_s": 2.75,
     "agent_ms": 508700.0,
+    "agent_rss_max": 141475840,
     "cache": 1211904,
     "cost": 0.35,
     "input": 1274061,
@@ -7481,6 +7831,7 @@
     "provider_timed": 29,
     "reward": 1.0,
     "run_ms": 622400.0,
+    "seconds_sampled": 497.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T12:11:13.250244Z",
     "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
@@ -7515,7 +7866,9 @@
     }
   },
   "92116368346a281128cd9153a51815580c4fdb51ae1c3aa8097afe3ea24def07": {
+    "agent_cpu_s": 92.55,
     "agent_ms": 584700.0,
+    "agent_rss_max": 4226473984,
     "cache": 1441024,
     "cost": 0.4307,
     "input": 1503793,
@@ -7548,6 +7901,7 @@
     "provider_timed": 42,
     "reward": 1.0,
     "run_ms": 838500.0,
+    "seconds_sampled": 580.4,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T13:28:40.675608Z",
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
@@ -7606,7 +7960,9 @@
     }
   },
   "92a4799a175983ff14301696412ab3e682b05611c30cbc74245fd04bc7f27447": {
+    "agent_cpu_s": 2.81,
     "agent_ms": 456800.0,
+    "agent_rss_max": 139264000,
     "cache": 234496,
     "cost": 0.2289,
     "input": 275971,
@@ -7639,6 +7995,7 @@
     "provider_timed": 16,
     "reward": 1.0,
     "run_ms": 588200.0,
+    "seconds_sampled": 455.4,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T15:02:29.865763Z",
     "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
@@ -7673,7 +8030,9 @@
     }
   },
   "93c82dc92c097629daad1239022536f3792152ad0465c022303af76e9c99043d": {
+    "agent_cpu_s": 5.56,
     "agent_ms": 113600.0,
+    "agent_rss_max": 614174720,
     "cache": 78592,
     "cost": 0.1122772,
     "input": 107876,
@@ -7706,6 +8065,7 @@
     "provider_timed": 9,
     "reward": 1.0,
     "run_ms": 264500.0,
+    "seconds_sampled": 111.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T21:19:48.047912Z",
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
@@ -7740,7 +8100,9 @@
     }
   },
   "951ef0263a925d7f3a5772f07e40a76cc890f08c7f18b3718309b656a7b3c101": {
+    "agent_cpu_s": 2.35,
     "agent_ms": 383100.0,
+    "agent_rss_max": 143405056,
     "cache": 700928,
     "cost": 0.3702,
     "input": 796665,
@@ -7773,6 +8135,7 @@
     "provider_timed": 23,
     "reward": 0.0,
     "run_ms": 500400.0,
+    "seconds_sampled": 371.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T09:52:27.435930Z",
     "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
@@ -7807,7 +8170,9 @@
     }
   },
   "95a80d6afa45785542f6c5325a5665e918dc9de53f57e038c8731b685360f522": {
+    "agent_cpu_s": 11.29,
     "agent_ms": 752700.0,
+    "agent_rss_max": 239611904,
     "cache": 1561856,
     "cost": 0.5219,
     "input": 1623631,
@@ -7840,6 +8205,7 @@
     "provider_timed": 40,
     "reward": 1.0,
     "run_ms": 1469000.0,
+    "seconds_sampled": 750.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T09:36:14.128116Z",
     "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
@@ -7856,7 +8222,9 @@
     }
   },
   "97d7a478eb0aba9d141010d9c00888efc0c56040fc2adc0a07c1e47ec901daa0": {
+    "agent_cpu_s": 4.79,
     "agent_ms": 559800.0,
+    "agent_rss_max": 514211840,
     "cache": 718336,
     "cost": 0.3836,
     "input": 756736,
@@ -7889,6 +8257,7 @@
     "provider_timed": 20,
     "reward": 1.0,
     "run_ms": 727800.0,
+    "seconds_sampled": 559.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T07:48:20.578699Z",
     "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
@@ -7905,7 +8274,9 @@
     }
   },
   "98583ab5a4434e20c3a4ad92478fab552ca28b146d5d04157c62928be9fbceea": {
+    "agent_cpu_s": 9.35,
     "agent_ms": 437800.0,
+    "agent_rss_max": 655319040,
     "cache": 160000,
     "cost": 0.255266,
     "input": 185703,
@@ -7938,6 +8309,7 @@
     "provider_timed": 10,
     "reward": 1.0,
     "run_ms": 705800.0,
+    "seconds_sampled": 436.0,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T01:32:04.218879Z",
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
@@ -7972,7 +8344,9 @@
     }
   },
   "98c4336d7089fb5cd82f17e7f8c7bd93bf608aeecb57cb5cc0427f3c14f034de": {
+    "agent_cpu_s": 15.16,
     "agent_ms": 1514700.0,
+    "agent_rss_max": 233033728,
     "cache": 3303680,
     "cost": 1.0286,
     "input": 3390187,
@@ -8005,6 +8379,7 @@
     "provider_timed": 62,
     "reward": 1.0,
     "run_ms": 1978400.0,
+    "seconds_sampled": 1514.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T10:15:24.731545Z",
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
@@ -8027,7 +8402,9 @@
     }
   },
   "98f808b3136d0971c6709995c8a8aa1973b2a59a52a4c7680d11f422d5313f6b": {
+    "agent_cpu_s": 10.41,
     "agent_ms": 960300.0,
+    "agent_rss_max": 157626368,
     "cache": 997888,
     "cost": 0.5529,
     "input": 1070367,
@@ -8060,6 +8437,7 @@
     "provider_timed": 39,
     "reward": 0.0,
     "run_ms": 1114600.0,
+    "seconds_sampled": 959.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T13:45:47.608621Z",
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
@@ -8094,7 +8472,9 @@
     }
   },
   "999313e01929a817db5beaf6c1dc5b5dc22ad165cfc154d412a463d7a7855e76": {
+    "agent_cpu_s": 2.06,
     "agent_ms": 123000.0,
+    "agent_rss_max": 247443456,
     "cache": 278016,
     "cost": 0.1088,
     "input": 294844,
@@ -8127,6 +8507,7 @@
     "provider_timed": 12,
     "reward": 1.0,
     "run_ms": 406200.0,
+    "seconds_sampled": 122.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-01T23:57:15.971227Z",
     "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
@@ -8143,7 +8524,9 @@
     }
   },
   "99b21dcd7238089f68f23afb75ecfacf3812888cca42a490f4416fa4761b34b2": {
+    "agent_cpu_s": 1.73,
     "agent_ms": 186400.0,
+    "agent_rss_max": 229621760,
     "cache": 162816,
     "cost": 0.1246,
     "input": 180991,
@@ -8176,6 +8559,7 @@
     "provider_timed": 8,
     "reward": 1.0,
     "run_ms": 284000.0,
+    "seconds_sampled": 186.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T05:49:16.356891Z",
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
@@ -8192,7 +8576,9 @@
     }
   },
   "9a1b9bc04ea283f00683f182e3e5c7ddf84aa0b9de3798a3e1ab47217e8cce89": {
+    "agent_cpu_s": 17.15,
     "agent_ms": 659800.0,
+    "agent_rss_max": 599646208,
     "cache": 419328,
     "cost": 0.5460568,
     "input": 534530,
@@ -8225,6 +8611,7 @@
     "provider_timed": 14,
     "reward": 1.0,
     "run_ms": 1096000.0,
+    "seconds_sampled": 651.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T19:14:20.967223Z",
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
@@ -8259,7 +8646,9 @@
     }
   },
   "9a9c3ecbf54c3295d99a51094dec7169d3a3b4e2393e9e57fe822738bd1cdb85": {
+    "agent_cpu_s": 8.41,
     "agent_ms": 944300.0,
+    "agent_rss_max": 232099840,
     "cache": 1282944,
     "cost": 0.6075,
     "input": 1334696,
@@ -8292,6 +8681,7 @@
     "provider_timed": 35,
     "reward": 1.0,
     "run_ms": 1285900.0,
+    "seconds_sampled": 944.0,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T02:53:09.801581Z",
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
@@ -8308,7 +8698,9 @@
     }
   },
   "9b298b358633ff9c69ca003cb69cdef297a999159b8efe10c713d2c5bf038c38": {
+    "agent_cpu_s": 12.01,
     "agent_ms": 1131700.0,
+    "agent_rss_max": 243830784,
     "cache": 4646912,
     "cost": 1.1128,
     "input": 4759357,
@@ -8341,6 +8733,7 @@
     "provider_timed": 62,
     "reward": 1.0,
     "run_ms": 1280900.0,
+    "seconds_sampled": 1131.4,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T02:05:38.524832Z",
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
@@ -8357,7 +8750,9 @@
     }
   },
   "9c7cafa8f76916cd8c39e58f26198c81b0d29443d8f8ef28f34202308bbed478": {
+    "agent_cpu_s": 9.52,
     "agent_ms": 292100.0,
+    "agent_rss_max": 647913472,
     "cache": 249088,
     "cost": 0.19121680000000002,
     "input": 274262,
@@ -8390,6 +8785,7 @@
     "provider_timed": 14,
     "reward": 1.0,
     "run_ms": 527800.0,
+    "seconds_sampled": 290.3,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T07:25:01.690120Z",
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
@@ -8424,7 +8820,9 @@
     }
   },
   "9d9a1baad873ee1cea61700badded6a974a84ff1551149df63f6195bd7440b06": {
+    "agent_cpu_s": 31.99,
     "agent_ms": 786600.0,
+    "agent_rss_max": 175017984,
     "cache": 566784,
     "cost": 0.3043,
     "input": 605020,
@@ -8457,6 +8855,7 @@
     "provider_timed": 33,
     "reward": 1.0,
     "run_ms": 1026099.9999999999,
+    "seconds_sampled": 783.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T13:19:33.306899Z",
     "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
@@ -8491,7 +8890,9 @@
     }
   },
   "9ebbbd3af47682a3c7e6b63ff9dc75872dddc90ac2fad2bf89715793b120d18a": {
+    "agent_cpu_s": 2.24,
     "agent_ms": 112900.0,
+    "agent_rss_max": 134389760,
     "cache": 54528,
     "cost": 0.0811,
     "input": 74839,
@@ -8524,6 +8925,7 @@
     "provider_timed": 10,
     "reward": 1.0,
     "run_ms": 341400.0,
+    "seconds_sampled": 111.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T18:45:31.531004Z",
     "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
@@ -8552,7 +8954,9 @@
     }
   },
   "a0cf21d37c649b12a70ea9292a3bef492d365576dc60ae8d93bfafceb9fc67c4": {
+    "agent_cpu_s": 29.98,
     "agent_ms": 390000.0,
+    "agent_rss_max": 1826226176,
     "cache": 277888,
     "cost": 0.1594,
     "input": 289396,
@@ -8585,6 +8989,7 @@
     "provider_timed": 13,
     "reward": 1.0,
     "run_ms": 542900.0,
+    "seconds_sampled": 388.5,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T18:51:39.179988Z",
     "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
@@ -8637,7 +9042,9 @@
     }
   },
   "a292867123d6af00916d8b97036c0e4cdf487dec3c4752f35814e197f546240b": {
+    "agent_cpu_s": 202.26,
     "agent_ms": 1676100.0,
+    "agent_rss_max": 3293118464,
     "cache": 2554112,
     "cost": 0.6372,
     "input": 2645213,
@@ -8670,6 +9077,7 @@
     "provider_timed": 90,
     "reward": 0.0,
     "run_ms": 2007100.0,
+    "seconds_sampled": 1672.8,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T14:11:04.607419Z",
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
@@ -8746,7 +9154,9 @@
     }
   },
   "a319344baa0141f631960aa258e1b14fd01feaefe94a4dc96a582e554d78ecd5": {
+    "agent_cpu_s": 126.08,
     "agent_ms": 674200.0,
+    "agent_rss_max": 3311554560,
     "cache": 1960320,
     "cost": 0.4831,
     "input": 2024584,
@@ -8779,6 +9189,7 @@
     "provider_timed": 59,
     "reward": 1.0,
     "run_ms": 1070100.0,
+    "seconds_sampled": 669.0,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T19:51:22.984422Z",
     "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
@@ -8849,7 +9260,9 @@
     }
   },
   "a483cd76e4218b1e91e1e7836b5fd77bdc943cbed1c334e18c05954d53073c45": {
+    "agent_cpu_s": 2.67,
     "agent_ms": 363200.0,
+    "agent_rss_max": 144404480,
     "cache": 1221376,
     "cost": 0.3594,
     "input": 1286047,
@@ -8882,6 +9295,7 @@
     "provider_timed": 27,
     "reward": 0.0,
     "run_ms": 482900.0,
+    "seconds_sampled": 351.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T19:50:49.802777Z",
     "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
@@ -8910,7 +9324,9 @@
     }
   },
   "a6096a4f2fe41927c5eca68560bda8814531839b3f1d7a664729a96f960f3ea1": {
+    "agent_cpu_s": 5.36,
     "agent_ms": 518600.0,
+    "agent_rss_max": 141672448,
     "cache": 158720,
     "cost": 0.2344,
     "input": 173914,
@@ -8943,6 +9359,7 @@
     "provider_timed": 12,
     "reward": 1.0,
     "run_ms": 751700.0,
+    "seconds_sampled": 517.4,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T10:02:30.611568Z",
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
@@ -8971,7 +9388,9 @@
     }
   },
   "a64d824cc6b72a24a18d86f20d0518cba7eaff624755352c5096afe51c23c9dc": {
+    "agent_cpu_s": 8.26,
     "agent_ms": 822400.0,
+    "agent_rss_max": 159277056,
     "cache": 1482240,
     "cost": 0.6449,
     "input": 1579113,
@@ -9004,6 +9423,7 @@
     "provider_timed": 52,
     "reward": 1.0,
     "run_ms": 964600.0,
+    "seconds_sampled": 821.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T11:31:05.256489Z",
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
@@ -9038,7 +9458,9 @@
     }
   },
   "a74aeadd94c1a385b1d55cf2aabb82f1681f8e82423abfeb5acc1bc005886c15": {
+    "agent_cpu_s": 4.92,
     "agent_ms": 934100.0,
+    "agent_rss_max": 233000960,
     "cache": 1135360,
     "cost": 0.5511,
     "input": 1189827,
@@ -9071,6 +9493,7 @@
     "provider_timed": 28,
     "reward": 1.0,
     "run_ms": 1193800.0,
+    "seconds_sampled": 933.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T08:28:42.726886Z",
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
@@ -9087,7 +9510,9 @@
     }
   },
   "a9078d8f6e552e14f58855ae67f1398327aa72c08f7916077d373e33f7b46a32": {
+    "agent_cpu_s": 6.54,
     "agent_ms": 523400.0,
+    "agent_rss_max": 136364032,
     "cache": 822784,
     "cost": 0.3236,
     "input": 866927,
@@ -9120,6 +9545,7 @@
     "provider_timed": 32,
     "reward": 1.0,
     "run_ms": 596000.0,
+    "seconds_sampled": 522.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T08:36:13.877852Z",
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
@@ -9154,7 +9580,9 @@
     }
   },
   "aac4a52e8f16aee7c360b5fd2bba9ee55b7baa79550cb3da23c157dc6651e519": {
+    "agent_cpu_s": 17.15,
     "agent_ms": 1007900.0,
+    "agent_rss_max": 609173504,
     "cache": 1114368,
     "cost": 0.6547267999999999,
     "input": 1213318,
@@ -9187,6 +9615,7 @@
     "provider_timed": 37,
     "reward": 1.0,
     "run_ms": 1171300.0,
+    "seconds_sampled": 1006.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T06:54:57.089057Z",
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
@@ -9215,7 +9644,9 @@
     }
   },
   "ab0f992a93493527685271f941d15e81baf1794badb5ce8cddc5b4529a8ad173": {
+    "agent_cpu_s": 139.36,
     "agent_ms": 788800.0,
+    "agent_rss_max": 3318046720,
     "cache": 2528128,
     "cost": 0.6293,
     "input": 2624678,
@@ -9248,6 +9679,7 @@
     "provider_timed": 91,
     "reward": 1.0,
     "run_ms": 1072400.0,
+    "seconds_sampled": 786.2,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T14:45:25.676034Z",
     "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
@@ -9300,7 +9732,9 @@
     }
   },
   "ac8fce25a128f3b111e2f0503dd09cdaff27ae1cf16211d7264ffe35fca2a6b4": {
+    "agent_cpu_s": 2.17,
     "agent_ms": 153700.0,
+    "agent_rss_max": 230031360,
     "cache": 275712,
     "cost": 0.1167,
     "input": 294097,
@@ -9333,6 +9767,7 @@
     "provider_timed": 12,
     "reward": 1.0,
     "run_ms": 532800.0,
+    "seconds_sampled": 153.0,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T16:15:22.818468Z",
     "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
@@ -9349,7 +9784,9 @@
     }
   },
   "ae4093cf8dcde9a36ad95ee4be6253ed397d5f545f761b9186e242e0cdd38a22": {
+    "agent_cpu_s": 6.77,
     "agent_ms": 368200.0,
+    "agent_rss_max": 146427904,
     "cache": 1115648,
     "cost": 0.3305,
     "input": 1174095,
@@ -9382,6 +9819,7 @@
     "provider_timed": 29,
     "reward": 1.0,
     "run_ms": 709400.0,
+    "seconds_sampled": 351.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T14:34:39.405364Z",
     "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
@@ -9416,7 +9854,9 @@
     }
   },
   "aef0b82f5d3831a9884c7a1879efc7937252be58b1af3c9c8537f1ef1bd69ffa": {
+    "agent_cpu_s": 59.03,
     "agent_ms": 425800.0,
+    "agent_rss_max": 2628243456,
     "cache": 1489024,
     "cost": 0.3935,
     "input": 1561671,
@@ -9449,6 +9889,7 @@
     "provider_timed": 61,
     "reward": 1.0,
     "run_ms": 674900.0,
+    "seconds_sampled": 423.9,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T15:03:32.692906Z",
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
@@ -9519,7 +9960,9 @@
     }
   },
   "b1e71eb5124228e95f5cd6a524069556cea5e2a77e9bc33a51382180d8baea39": {
+    "agent_cpu_s": 7.1,
     "agent_ms": 1030099.9999999999,
+    "agent_rss_max": 232857600,
     "cache": 2269440,
     "cost": 0.957,
     "input": 2441211,
@@ -9552,6 +9995,7 @@
     "provider_timed": 42,
     "reward": 0.0,
     "run_ms": 1250300.0,
+    "seconds_sampled": 1029.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T07:27:28.596632Z",
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
@@ -9568,7 +10012,9 @@
     }
   },
   "b20b32248908e01b6c362acfc656e275526774d7b67aa7cad53441b37ae164da": {
+    "agent_cpu_s": 4.92,
     "agent_ms": 297500.0,
+    "agent_rss_max": 509063168,
     "cache": 873728,
     "cost": 0.3256448,
     "input": 943409,
@@ -9601,6 +10047,7 @@
     "provider_timed": 18,
     "reward": 1.0,
     "run_ms": 431000.0,
+    "seconds_sampled": 285.4,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T01:24:01.437272Z",
     "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
@@ -9629,7 +10076,9 @@
     }
   },
   "b3b28391f0fbffc30705f7a207a710c5f02a691033d0384578b52a2844053543": {
+    "agent_cpu_s": 57.45,
     "agent_ms": 878900.0,
+    "agent_rss_max": 2092179456,
     "cache": 587008,
     "cost": 0.4612,
     "input": 656026,
@@ -9662,6 +10111,7 @@
     "provider_timed": 24,
     "reward": 1.0,
     "run_ms": 1191300.0,
+    "seconds_sampled": 873.3,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T12:42:47.363089Z",
     "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
@@ -9720,7 +10170,9 @@
     }
   },
   "b6cc6049bd1e7e77fcb7c5ef5587cb76b0d0dbb21feeb50b74890b5cfee631d2": {
+    "agent_cpu_s": 7.33,
     "agent_ms": 660500.0,
+    "agent_rss_max": 157868032,
     "cache": 925184,
     "cost": 0.4021,
     "input": 992574,
@@ -9753,6 +10205,7 @@
     "provider_timed": 33,
     "reward": 1.0,
     "run_ms": 860200.0,
+    "seconds_sampled": 659.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T15:50:49.685141Z",
     "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
@@ -9787,7 +10240,9 @@
     }
   },
   "b7df66d29f25458e6ea7af9db38ae89f8cfc8ecbb2f7be68b744ef4ac7b7c6b0": {
+    "agent_cpu_s": 2.15,
     "agent_ms": 118000.0,
+    "agent_rss_max": 230977536,
     "cache": 178560,
     "cost": 0.11,
     "input": 200724,
@@ -9820,6 +10275,7 @@
     "provider_timed": 9,
     "reward": 1.0,
     "run_ms": 255300.0,
+    "seconds_sampled": 117.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T11:09:28.272210Z",
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
@@ -9836,7 +10292,9 @@
     }
   },
   "ba66582d29a3715f04f43f54bf6dfd169751d6a370db8434f2a5d2357b03be0a": {
+    "agent_cpu_s": 27.22,
     "agent_ms": 480000.0,
+    "agent_rss_max": 240832512,
     "cache": 1579904,
     "cost": 0.4961,
     "input": 1673906,
@@ -9869,6 +10327,7 @@
     "provider_timed": 27,
     "reward": 1.0,
     "run_ms": 959800.0,
+    "seconds_sampled": 468.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T11:13:47.709883Z",
     "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
@@ -9885,7 +10344,9 @@
     }
   },
   "bc3fb9dbc9c720a903a3407fcf745430a53c4625eca2bda20ba4ae984d11dec3": {
+    "agent_cpu_s": 1.86,
     "agent_ms": 100800.0,
+    "agent_rss_max": 136675328,
     "cache": 25344,
     "cost": 0.0594,
     "input": 32964,
@@ -9918,6 +10379,7 @@
     "provider_timed": 6,
     "reward": 1.0,
     "run_ms": 181900.0,
+    "seconds_sampled": 99.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T19:47:10.745096Z",
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
@@ -9946,7 +10408,9 @@
     }
   },
   "bc4c2d90607c9ee42033fca5afadc037ccf23093e431ecd5a98e4178155e505f": {
+    "agent_cpu_s": 13.56,
     "agent_ms": 1271700.0,
+    "agent_rss_max": 164069376,
     "cache": 1969408,
     "cost": 0.6664,
     "input": 2018579,
@@ -9979,6 +10443,7 @@
     "provider_timed": 57,
     "reward": 1.0,
     "run_ms": 1410700.0,
+    "seconds_sampled": 1270.4,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T09:06:19.768971Z",
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
@@ -10013,7 +10478,9 @@
     }
   },
   "bf31523ca0d6bc4ea9fcf72a58a6af60594f1b4065adfd2a06a9cb67caab0182": {
+    "agent_cpu_s": 7.42,
     "agent_ms": 245500.0,
+    "agent_rss_max": 656932864,
     "cache": 166912,
     "cost": 0.2164132,
     "input": 214033,
@@ -10046,6 +10513,7 @@
     "provider_timed": 12,
     "reward": 1.0,
     "run_ms": 489700.0,
+    "seconds_sampled": 243.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T00:28:54.057472Z",
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
@@ -10074,7 +10542,9 @@
     }
   },
   "c0eeb19bfbcfb468e429519ccf47c16e5a0a67e7edaaa4b4b867d8f7d5fd7726": {
+    "agent_cpu_s": 2.54,
     "agent_ms": 391900.0,
+    "agent_rss_max": 250916864,
     "cache": 468224,
     "cost": 0.276,
     "input": 502778,
@@ -10107,6 +10577,7 @@
     "provider_timed": 14,
     "reward": 1.0,
     "run_ms": 500800.0,
+    "seconds_sampled": 391.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T04:15:09.619604Z",
     "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
@@ -10123,7 +10594,9 @@
     }
   },
   "c26f331380ffd9b3a8bf0e51a18d060d3ae8f5d602e80bab84543d855e77ccb3": {
+    "agent_cpu_s": 15.74,
     "agent_ms": 598300.0,
+    "agent_rss_max": 617545728,
     "cache": 1313024,
     "cost": 0.5519524,
     "input": 1411404,
@@ -10156,6 +10629,7 @@
     "provider_timed": 37,
     "reward": 1.0,
     "run_ms": 869600.0,
+    "seconds_sampled": 589.0,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T22:53:30.108818Z",
     "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
@@ -10190,7 +10664,9 @@
     }
   },
   "c39dd0e02547a8c4ebda9149f40e06a8d3a53523c0b167071200a8963709f717": {
+    "agent_cpu_s": 38.49,
     "agent_ms": 242500.0,
+    "agent_rss_max": 2223742976,
     "cache": 713600,
     "cost": 0.1444,
     "input": 726616,
@@ -10223,6 +10699,7 @@
     "provider_timed": 29,
     "reward": 1.0,
     "run_ms": 825900.0,
+    "seconds_sampled": 237.9,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T20:09:33.102271Z",
     "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
@@ -10275,7 +10752,9 @@
     }
   },
   "c4736d08bc1d5c9ceb80709ca7f7213112601b0bca4a2a3ae63d3262f53691ff": {
+    "agent_cpu_s": 9.03,
     "agent_ms": 683000.0,
+    "agent_rss_max": 161083392,
     "cache": 2695680,
     "cost": 0.7868,
     "input": 2824419,
@@ -10308,6 +10787,7 @@
     "provider_timed": 43,
     "reward": 1.0,
     "run_ms": 750000.0,
+    "seconds_sampled": 681.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T10:56:59.080868Z",
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
@@ -10342,7 +10822,9 @@
     }
   },
   "c4fed68ed46d7bf36f588148dcfdef0bf089e1de01dd4d2549e6d94ff41847b9": {
+    "agent_cpu_s": 7.45,
     "agent_ms": 452400.0,
+    "agent_rss_max": 155435008,
     "cache": 565760,
     "cost": 0.2995,
     "input": 594018,
@@ -10375,6 +10857,7 @@
     "provider_timed": 31,
     "reward": 1.0,
     "run_ms": 541000.0,
+    "seconds_sampled": 451.0,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T19:26:39.410489Z",
     "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
@@ -10409,7 +10892,9 @@
     }
   },
   "c60f6265fcc4a21f556f9d4a06ae4d7867fe5967e4f8cbbe21549841f837bf98": {
+    "agent_cpu_s": 57.76,
     "agent_ms": 451200.0,
+    "agent_rss_max": 2086813696,
     "cache": 490368,
     "cost": 0.2642,
     "input": 520007,
@@ -10442,6 +10927,7 @@
     "provider_timed": 22,
     "reward": 1.0,
     "run_ms": 1069100.0,
+    "seconds_sampled": 442.6,
     "setup": "3ea92e411e1968a229eedb84035dddf24bd72dd47a3c282c205398cc9be4267b",
     "started_at": "2026-12-04T20:56:58.422819Z",
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
@@ -10494,7 +10980,9 @@
     }
   },
   "c64f1d91130cbcf934cb2ffd9e3d0093f71098b394458d1d3ffc0eaeb46c134d": {
+    "agent_cpu_s": 11.41,
     "agent_ms": 321300.0,
+    "agent_rss_max": 673030144,
     "cache": 532352,
     "cost": 0.2257192,
     "input": 557534,
@@ -10527,6 +11015,7 @@
     "provider_timed": 28,
     "reward": 1.0,
     "run_ms": 419500.0,
+    "seconds_sampled": 319.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T01:52:07.127454Z",
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
@@ -10555,7 +11044,9 @@
     }
   },
   "c8eea73458c31ec8c1df70f006ff35aec5bba575c6cd93cdf720a03a8e6a2cb1": {
+    "agent_cpu_s": 2.27,
     "agent_ms": 707000.0,
+    "agent_rss_max": 230764544,
     "cache": 497024,
     "cost": 0.3076,
     "input": 538706,
@@ -10588,6 +11079,7 @@
     "provider_timed": 13,
     "reward": 1.0,
     "run_ms": 826400.0,
+    "seconds_sampled": 706.9,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T06:22:28.931738Z",
     "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
@@ -10604,7 +11096,9 @@
     }
   },
   "ccbfc33ed0c139d959be5fade5327afa277bbb8a40e9f1f5f2d0b469077e3c8c": {
+    "agent_cpu_s": 12.15,
     "agent_ms": 488300.0,
+    "agent_rss_max": 635699200,
     "cache": 323840,
     "cost": 0.27090000000000003,
     "input": 347888,
@@ -10637,6 +11131,7 @@
     "provider_timed": 17,
     "reward": 1.0,
     "run_ms": 771700.0,
+    "seconds_sampled": 486.4,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T21:35:10.204545Z",
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
@@ -10665,7 +11160,9 @@
     }
   },
   "ceaded37b8a3335a849bcd58cfad6bf4e5c2f70e82e50cca9e4f27342ad71b42": {
+    "agent_cpu_s": 1.88,
     "agent_ms": 372700.0,
+    "agent_rss_max": 234565632,
     "cache": 988928,
     "cost": 0.3528,
     "input": 1061810,
@@ -10698,6 +11195,7 @@
     "provider_timed": 20,
     "reward": 0.0,
     "run_ms": 531300.0,
+    "seconds_sampled": 362.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T05:54:02.071842Z",
     "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
@@ -10714,7 +11212,9 @@
     }
   },
   "d30b9dd1df6796323469002aef931f69e895065624f1206013b6ecd12645839d": {
+    "agent_cpu_s": 17.37,
     "agent_ms": 870100.0,
+    "agent_rss_max": 603172864,
     "cache": 1840896,
     "cost": 0.7445656,
     "input": 1975254,
@@ -10747,6 +11247,7 @@
     "provider_timed": 39,
     "reward": 1.0,
     "run_ms": 971000.0,
+    "seconds_sampled": 868.3,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T20:07:01.793372Z",
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
@@ -10775,7 +11276,9 @@
     }
   },
   "d3d870d797c18935ab862a56149714080b9b7831c4d669c80900418c119aa0b7": {
+    "agent_cpu_s": 9.1,
     "agent_ms": 237700.0,
+    "agent_rss_max": 615206912,
     "cache": 141056,
     "cost": 0.1732296,
     "input": 169028,
@@ -10808,6 +11311,7 @@
     "provider_timed": 10,
     "reward": 1.0,
     "run_ms": 474400.0,
+    "seconds_sampled": 235.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T04:13:29.910549Z",
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
@@ -10836,7 +11340,9 @@
     }
   },
   "d4ba94ce62845976beac4366ae0fb22d8b2706ab2ff488c746367a5873e3790a": {
+    "agent_cpu_s": 6.57,
     "agent_ms": 370500.0,
+    "agent_rss_max": 229634048,
     "cache": 545664,
     "cost": 0.3015,
     "input": 606782,
@@ -10869,6 +11375,7 @@
     "provider_timed": 17,
     "reward": 1.0,
     "run_ms": 588900.0,
+    "seconds_sampled": 370.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T01:29:23.408541Z",
     "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
@@ -10885,7 +11392,9 @@
     }
   },
   "d63010b7d7c2170fb71bd908f104a8b07a344873b1287752d3119d2c0cccaa4a": {
+    "agent_cpu_s": 1.91,
     "agent_ms": 116000.0,
+    "agent_rss_max": 231567360,
     "cache": 215296,
     "cost": 0.1105,
     "input": 240525,
@@ -10918,6 +11427,7 @@
     "provider_timed": 10,
     "reward": 1.0,
     "run_ms": 513200.00000000006,
+    "seconds_sampled": 115.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T02:44:34.112292Z",
     "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
@@ -10934,7 +11444,9 @@
     }
   },
   "d63a06ae0c6bcaab40222c8f8b8e9581e163ef47272f8cf8ccce5defe8035314": {
+    "agent_cpu_s": 5.08,
     "agent_ms": 800800.0,
+    "agent_rss_max": 232177664,
     "cache": 1383040,
     "cost": 0.6154,
     "input": 1460959,
@@ -10967,6 +11479,7 @@
     "provider_timed": 35,
     "reward": 0.0,
     "run_ms": 895100.0,
+    "seconds_sampled": 800.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T06:41:09.605590Z",
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
@@ -10983,7 +11496,9 @@
     }
   },
   "d6a437ac60b482b0ce1263260627ef2870440189383392a7e52f3c8626a7d17e": {
+    "agent_cpu_s": 8.4,
     "agent_ms": 474100.0,
+    "agent_rss_max": 231993344,
     "cache": 495616,
     "cost": 0.3646,
     "input": 554742,
@@ -11016,6 +11531,7 @@
     "provider_timed": 30,
     "reward": 1.0,
     "run_ms": 607500.0,
+    "seconds_sampled": 472.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T16:37:23.643624Z",
     "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
@@ -11050,7 +11566,9 @@
     }
   },
   "d780e2ef487cbfa228baa064e3ef68828f78e2bcd5a61e894aead4124f93ee6b": {
+    "agent_cpu_s": 1.99,
     "agent_ms": 102600.0,
+    "agent_rss_max": 135761920,
     "cache": 45056,
     "cost": 0.0652,
     "input": 58098,
@@ -11083,6 +11601,7 @@
     "provider_timed": 8,
     "reward": 1.0,
     "run_ms": 510000.0,
+    "seconds_sampled": 100.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T16:06:52.709423Z",
     "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
@@ -11111,7 +11630,9 @@
     }
   },
   "d7be11962d1c8710b091cb6d04426ccfacd588b6904d85f337f342c1cc2ffac6": {
+    "agent_cpu_s": 39.44,
     "agent_ms": 362200.0,
+    "agent_rss_max": 2161446912,
     "cache": 817024,
     "cost": 0.2591,
     "input": 845874,
@@ -11144,6 +11665,7 @@
     "provider_timed": 29,
     "reward": 1.0,
     "run_ms": 480200.0,
+    "seconds_sampled": 361.0,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T13:04:28.054652Z",
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
@@ -11214,7 +11736,9 @@
     }
   },
   "d7d11b72735dca34c86da8a03c0fff9720b736f8737bf72bf4064504f2d7236c": {
+    "agent_cpu_s": 5.77,
     "agent_ms": 224100.0,
+    "agent_rss_max": 154304512,
     "cache": 146304,
     "cost": 0.1703,
     "input": 183476,
@@ -11247,6 +11771,7 @@
     "provider_timed": 18,
     "reward": 1.0,
     "run_ms": 333400.0,
+    "seconds_sampled": 221.3,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T10:30:46.056025Z",
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
@@ -11281,7 +11806,9 @@
     }
   },
   "d80f2afcae6cb6ce0a5dc22f1330a0bbbd24e25ef53e0d9460fc64a0bb8df4f7": {
+    "agent_cpu_s": 10.68,
     "agent_ms": 193200.0,
+    "agent_rss_max": 610025472,
     "cache": 186880,
     "cost": 0.161388,
     "input": 216065,
@@ -11314,6 +11841,7 @@
     "provider_timed": 13,
     "reward": 1.0,
     "run_ms": 299100.0,
+    "seconds_sampled": 191.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T21:54:39.748264Z",
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
@@ -11342,7 +11870,9 @@
     }
   },
   "da404853bf32f06b9056de738dd385aeda7d456323a013d52335f50dcd70be6e": {
+    "agent_cpu_s": 3.45,
     "agent_ms": 213100.0,
+    "agent_rss_max": 140910592,
     "cache": 127744,
     "cost": 0.1542,
     "input": 160495,
@@ -11375,6 +11905,7 @@
     "provider_timed": 14,
     "reward": 1.0,
     "run_ms": 600200.0,
+    "seconds_sampled": 208.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T14:15:51.512299Z",
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
@@ -11409,7 +11940,9 @@
     }
   },
   "dbe7f5454f4faa67a0a7637c52b5e15ba5a158659af77e5016c48afab1a92a74": {
+    "agent_cpu_s": 9.54,
     "agent_ms": 894900.0,
+    "agent_rss_max": 230633472,
     "cache": 1099648,
     "cost": 0.588,
     "input": 1158048,
@@ -11442,6 +11975,7 @@
     "provider_timed": 27,
     "reward": 1.0,
     "run_ms": 1059200.0,
+    "seconds_sampled": 894.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T01:47:57.159773Z",
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
@@ -11458,7 +11992,9 @@
     }
   },
   "df97db064d21b3fcb55cba233f0316b6ba12ff09a6089b74bdebb62f01ded9fb": {
+    "agent_cpu_s": 13.28,
     "agent_ms": 331400.0,
+    "agent_rss_max": 662216704,
     "cache": 381184,
     "cost": 0.2104804,
     "input": 416480,
@@ -11491,6 +12027,7 @@
     "provider_timed": 20,
     "reward": 1.0,
     "run_ms": 435300.0,
+    "seconds_sampled": 329.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T05:26:41.613545Z",
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
@@ -11525,7 +12062,9 @@
     }
   },
   "e136994baabae379a84d69c0893860d63929bdb5429c3f0e2dc28960b47bc1d4": {
+    "agent_cpu_s": 15.47,
     "agent_ms": 1203400.0,
+    "agent_rss_max": 671223808,
     "cache": 1636864,
     "cost": 0.6580223999999999,
     "input": 1703712,
@@ -11558,6 +12097,7 @@
     "provider_timed": 43,
     "reward": 1.0,
     "run_ms": 1356100.0,
+    "seconds_sampled": 1201.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T03:30:22.718005Z",
     "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
@@ -11592,7 +12132,9 @@
     }
   },
   "e1d652f5a758879bad2738afbc0ec971c58db5ecd2f9812507f162d328a16fe7": {
+    "agent_cpu_s": 4.14,
     "agent_ms": 480400.0,
+    "agent_rss_max": 319193088,
     "cache": 689280,
     "cost": 0.3662,
     "input": 730647,
@@ -11625,6 +12167,7 @@
     "provider_timed": 21,
     "reward": 1.0,
     "run_ms": 562500.0,
+    "seconds_sampled": 480.3,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T00:34:06.247739Z",
     "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
@@ -11641,7 +12184,9 @@
     }
   },
   "e24be18ad8a02370e797aafb8ebe79e807b4aba58f6ffd7e014ba02b06062b25": {
+    "agent_cpu_s": 56.58,
     "agent_ms": 388800.0,
+    "agent_rss_max": 2347520000,
     "cache": 481152,
     "cost": 0.2936,
     "input": 535661,
@@ -11674,6 +12219,7 @@
     "provider_timed": 23,
     "reward": 1.0,
     "run_ms": 824100.0,
+    "seconds_sampled": 386.5,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T18:37:34.915096Z",
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
@@ -11726,7 +12272,9 @@
     }
   },
   "e374c05d6672a9eb0a817abdf499556b041834d0424dbbf9f11c16e45d11a663": {
+    "agent_cpu_s": 5.47,
     "agent_ms": 451500.0,
+    "agent_rss_max": 139493376,
     "cache": 107776,
     "cost": 0.2416,
     "input": 138811,
@@ -11759,6 +12307,7 @@
     "provider_timed": 11,
     "reward": 1.0,
     "run_ms": 709200.0,
+    "seconds_sampled": 450.3,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T12:23:16.139817Z",
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
@@ -11787,7 +12336,9 @@
     }
   },
   "e4384c6cbf0e970174f453e49bdbb8dc5ba78ab91fd4ce1ea6690b52f0d1784e": {
+    "agent_cpu_s": 3.52,
     "agent_ms": 554700.0,
+    "agent_rss_max": 241180672,
     "cache": 992384,
     "cost": 0.4292,
     "input": 1064813,
@@ -11820,6 +12371,7 @@
     "provider_timed": 25,
     "reward": 1.0,
     "run_ms": 763600.0,
+    "seconds_sampled": 554.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T05:17:37.655907Z",
     "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
@@ -11836,7 +12388,9 @@
     }
   },
   "e44c7d6969b6bb5faab6b09ebd72f55fd0c190bac8b39a0b720d834edf765941": {
+    "agent_cpu_s": 6.69,
     "agent_ms": 432400.0,
+    "agent_rss_max": 665583616,
     "cache": 1189120,
     "cost": 0.510656,
     "input": 1314982,
@@ -11869,6 +12423,7 @@
     "provider_timed": 27,
     "reward": 1.0,
     "run_ms": 565900.0,
+    "seconds_sampled": 419.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T21:24:14.000828Z",
     "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
@@ -11897,7 +12452,9 @@
     }
   },
   "e66a2b344b90342220243410133e4f83f0cfdc5e9eeefda531efa0bcb699ef45": {
+    "agent_cpu_s": 13.44,
     "agent_ms": 459500.0,
+    "agent_rss_max": 649039872,
     "cache": 333568,
     "cost": 0.3580888,
     "input": 394304,
@@ -11930,6 +12487,7 @@
     "provider_timed": 16,
     "reward": 1.0,
     "run_ms": 533700.0,
+    "seconds_sampled": 457.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T07:14:59.582320Z",
     "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
@@ -11970,7 +12528,9 @@
     }
   },
   "e778f9908d5cd9521f3796fa8e5666bf8c998f7c0d6e8b7dade289185bc22d58": {
+    "agent_cpu_s": 1.56,
     "agent_ms": 108900.0,
+    "agent_rss_max": 230522880,
     "cache": 86656,
     "cost": 0.0994,
     "input": 107679,
@@ -12003,6 +12563,7 @@
     "provider_timed": 5,
     "reward": 1.0,
     "run_ms": 292300.0,
+    "seconds_sampled": 108.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T00:51:57.755605Z",
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
@@ -12019,7 +12580,9 @@
     }
   },
   "e94e158e20e4e26a642b41ced460b3b74f6a0235663267fc792b99285eecf404": {
+    "agent_cpu_s": 4.7,
     "agent_ms": 230800.0,
+    "agent_rss_max": 125505536,
     "cache": 116480,
     "cost": 0.1749,
     "input": 149514,
@@ -12052,6 +12615,7 @@
     "provider_timed": 12,
     "reward": 1.0,
     "run_ms": 446900.0,
+    "seconds_sampled": 229.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T16:49:03.199936Z",
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
@@ -12080,7 +12644,9 @@
     }
   },
   "e9db3597cf94889ece3a4ce6495b89e943e9a758a6a96f4518dbe1945808d029": {
+    "agent_cpu_s": 20.67,
     "agent_ms": 593900.0,
+    "agent_rss_max": 598097920,
     "cache": 1629952,
     "cost": 0.5065312,
     "input": 1697540,
@@ -12113,6 +12679,7 @@
     "provider_timed": 44,
     "reward": 1.0,
     "run_ms": 924200.0,
+    "seconds_sampled": 583.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T17:36:46.701228Z",
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
@@ -12141,7 +12708,9 @@
     }
   },
   "ea66f067133a74659dec78945e27912e661fea1fa926d7ed972b1ce776b5405e": {
+    "agent_cpu_s": 4.67,
     "agent_ms": 363500.0,
+    "agent_rss_max": 511770624,
     "cache": 1111296,
     "cost": 0.3582696,
     "input": 1178726,
@@ -12174,6 +12743,7 @@
     "provider_timed": 22,
     "reward": 1.0,
     "run_ms": 517600.0,
+    "seconds_sampled": 350.4,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T04:25:31.840305Z",
     "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
@@ -12208,7 +12778,9 @@
     }
   },
   "eada18e5f4a501d110289eaa95fbb3bc46e0a303849c91da5a1800535bd0aea8": {
+    "agent_cpu_s": 5.15,
     "agent_ms": 243500.0,
+    "agent_rss_max": 154292224,
     "cache": 169344,
     "cost": 0.1299,
     "input": 188245,
@@ -12241,6 +12813,7 @@
     "provider_timed": 18,
     "reward": 1.0,
     "run_ms": 425200.0,
+    "seconds_sampled": 227.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T15:12:43.957146Z",
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
@@ -12275,7 +12848,9 @@
     }
   },
   "ecede60fec3d01cb98dd9caa68c76bce69c01d731a442acff4772efd11621e5a": {
+    "agent_cpu_s": 5.36,
     "agent_ms": 497100.0,
+    "agent_rss_max": 149741568,
     "cache": 529408,
     "cost": 0.3137,
     "input": 586877,
@@ -12308,6 +12883,7 @@
     "provider_timed": 27,
     "reward": 1.0,
     "run_ms": 612200.0,
+    "seconds_sampled": 490.1,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T15:38:46.119760Z",
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
@@ -12342,7 +12918,9 @@
     }
   },
   "ef40b36ec3c0c436362f716d0c5d5c6fcff217dc9e1ae170c387d958cc7c7aa5": {
+    "agent_cpu_s": 48.76,
     "agent_ms": 2498100.0,
+    "agent_rss_max": 653541376,
     "cache": 6452736,
     "cost": 1.5504976,
     "input": 6571833,
@@ -12375,6 +12953,7 @@
     "provider_timed": 84,
     "reward": 0.0,
     "run_ms": 2796700.0,
+    "seconds_sampled": 2495.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T23:58:02.439811Z",
     "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
@@ -12403,7 +12982,9 @@
     }
   },
   "ef4fd537590459476ffa85ee8de2b3bbb8579758827424eaf5966fd4075f5717": {
+    "agent_cpu_s": 4.36,
     "agent_ms": 675400.0,
+    "agent_rss_max": 239448064,
     "cache": 1297920,
     "cost": 0.5429,
     "input": 1372643,
@@ -12436,6 +13017,7 @@
     "provider_timed": 32,
     "reward": 1.0,
     "run_ms": 893600.0,
+    "seconds_sampled": 675.2,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T07:05:07.682421Z",
     "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
@@ -12452,7 +13034,9 @@
     }
   },
   "f165d45662eb0f6b01b7a71d590bff1257ae95bee1884329ec00a794549d03b0": {
+    "agent_cpu_s": 4.29,
     "agent_ms": 158100.0,
+    "agent_rss_max": 154673152,
     "cache": 99584,
     "cost": 0.1102,
     "input": 117001,
@@ -12485,6 +13069,7 @@
     "provider_timed": 14,
     "reward": 1.0,
     "run_ms": 239800.0,
+    "seconds_sampled": 156.8,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T17:33:12.748020Z",
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
@@ -12519,7 +13104,9 @@
     }
   },
   "f4ddabb6e9111f065e64102ee89f69d2c09a541f18aaed9b4feb3a65d37556fa": {
+    "agent_cpu_s": 3.69,
     "agent_ms": 693900.0,
+    "agent_rss_max": 231927808,
     "cache": 961920,
     "cost": 0.5325,
     "input": 1041609,
@@ -12552,6 +13139,7 @@
     "provider_timed": 25,
     "reward": 1.0,
     "run_ms": 909900.0,
+    "seconds_sampled": 693.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T03:59:58.097917Z",
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
@@ -12574,7 +13162,9 @@
     }
   },
   "f5c29411c24e92e9ba738e31dc0ada15e6d257d849da39c3dc8f5bc714a0badb": {
+    "agent_cpu_s": 4.48,
     "agent_ms": 211900.0,
+    "agent_rss_max": 149893120,
     "cache": 110720,
     "cost": 0.1638,
     "input": 151346,
@@ -12607,6 +13197,7 @@
     "provider_timed": 16,
     "reward": 1.0,
     "run_ms": 277100.0,
+    "seconds_sampled": 210.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T08:14:09.939819Z",
     "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
@@ -12641,7 +13232,9 @@
     }
   },
   "f77b85aceb12d1d2bf50ca0c5fc9b40ffad7cacfbc123b207cfe86eeb3b10b30": {
+    "agent_cpu_s": 84.35,
     "agent_ms": 583500.0,
+    "agent_rss_max": 2986000384,
     "cache": 1330688,
     "cost": 0.397,
     "input": 1373280,
@@ -12674,6 +13267,7 @@
     "provider_timed": 46,
     "reward": 1.0,
     "run_ms": 750600.0,
+    "seconds_sampled": 581.6,
     "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
     "started_at": "2026-12-05T13:14:33.129442Z",
     "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
@@ -12738,7 +13332,9 @@
     }
   },
   "f7dde6a713f3ce3213c5aa2db8e3215575cb5b1acb1e6a81268adb5836e2609b": {
+    "agent_cpu_s": 23.28,
     "agent_ms": 573300.0,
+    "agent_rss_max": 233504768,
     "cache": 1129856,
     "cost": 0.4345,
     "input": 1176223,
@@ -12771,6 +13367,7 @@
     "provider_timed": 29,
     "reward": 1.0,
     "run_ms": 1140100.0,
+    "seconds_sampled": 572.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-01T22:45:24.674620Z",
     "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
@@ -12787,7 +13384,9 @@
     }
   },
   "f81b153442dc38b94c7873af8318bfd385b38b69a6c28096477d567c834e4b6e": {
+    "agent_cpu_s": 4.67,
     "agent_ms": 88400.0,
+    "agent_rss_max": 663703552,
     "cache": 93952,
     "cost": 0.0776752,
     "input": 111387,
@@ -12820,6 +13419,7 @@
     "provider_timed": 8,
     "reward": 1.0,
     "run_ms": 341700.0,
+    "seconds_sampled": 86.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T23:13:42.327912Z",
     "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
@@ -12854,7 +13454,9 @@
     }
   },
   "fab9ea6dcee1a2ab3904caa57a38ed28017b5a3b64a961c963eef24ba507da08": {
+    "agent_cpu_s": 4.97,
     "agent_ms": 105400.0,
+    "agent_rss_max": 618590208,
     "cache": 130048,
     "cost": 0.1172328,
     "input": 164307,
@@ -12887,6 +13489,7 @@
     "provider_timed": 11,
     "reward": 1.0,
     "run_ms": 377600.0,
+    "seconds_sampled": 103.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T20:34:14.771054Z",
     "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
@@ -12921,7 +13524,9 @@
     }
   },
   "fc126f7da1a983084a1701d59911fb77672a1c00df842367f11bc0cf32e81ffa": {
+    "agent_cpu_s": 15.39,
     "agent_ms": 533600.0,
+    "agent_rss_max": 613531648,
     "cache": 600064,
     "cost": 0.3983424,
     "input": 652012,
@@ -12954,6 +13559,7 @@
     "provider_timed": 23,
     "reward": 1.0,
     "run_ms": 621300.0,
+    "seconds_sampled": 531.5,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T18:38:21.167625Z",
     "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
@@ -12988,7 +13594,9 @@
     }
   },
   "fce534bfeac4379762d210914914007b388d7bb5a78f684cfe32d7c94c54b72b": {
+    "agent_cpu_s": 5.64,
     "agent_ms": 98400.0,
+    "agent_rss_max": 612446208,
     "cache": 45568,
     "cost": 0.09438479999999999,
     "input": 69607,
@@ -13021,6 +13629,7 @@
     "provider_timed": 6,
     "reward": 1.0,
     "run_ms": 209000.0,
+    "seconds_sampled": 96.6,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-03T01:20:01.243460Z",
     "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
@@ -13061,7 +13670,9 @@
     }
   },
   "feeec1432167ef1c280c5e3b3fd14b0ccfe0a031b966f94ba3039dcfeb80f597": {
+    "agent_cpu_s": 2.68,
     "agent_ms": 278200.0,
+    "agent_rss_max": 233910272,
     "cache": 216960,
     "cost": 0.2263,
     "input": 260974,
@@ -13094,6 +13705,7 @@
     "provider_timed": 9,
     "reward": 1.0,
     "run_ms": 735600.0,
+    "seconds_sampled": 277.7,
     "setup": "8dbfc6c16c3c2dfe303b10769c8f1be47b32a1ffc88bc1993149b91d18e80ed5",
     "started_at": "2026-12-02T08:00:31.647338Z",
     "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
