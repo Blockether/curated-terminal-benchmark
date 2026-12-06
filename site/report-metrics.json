@@ -703,6 +703,94 @@
       }
     }
   },
+  "0cd89999f6d2a8bc13a55086da9661ddf13bed9f21062723683a8cda3ce6e1a9": {
+    "agent_cpu_s": 62.91,
+    "agent_ms": 432800.0,
+    "agent_rss_max": 2738380800,
+    "cache": 768640,
+    "cost": 0.2898,
+    "input": 801709,
+    "output": 14680,
+    "phases": [
+      {
+        "end": 1796530389710.4958,
+        "name": "environment_setup",
+        "start": 1796530386021.111
+      },
+      {
+        "end": 1796530432707.521,
+        "name": "agent_setup",
+        "start": 1796530389710.623
+      },
+      {
+        "end": 1796530865528.676,
+        "name": "agent_execution",
+        "start": 1796530432709.343
+      },
+      {
+        "end": 1796531187527.1921,
+        "name": "verifier",
+        "start": 1796530916461.684
+      }
+    ],
+    "provider_calls": 29,
+    "provider_errors": 0,
+    "provider_ms": 368775,
+    "provider_timed": 29,
+    "reward": 1.0,
+    "run_ms": 801600.0,
+    "seconds_sampled": 428.9,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T04:13:05.906643Z",
+    "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
+    "tool_calls": 29,
+    "tool_errors": 1,
+    "tool_ms": 4855.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 109.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 11,
+        "errors": 0,
+        "ms": 657.0,
+        "timed": 11
+      },
+      "plan": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 52.0,
+        "timed": 2
+      },
+      "shell": {
+        "calls": 9,
+        "errors": 1,
+        "ms": 3594.0,
+        "timed": 9
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 33.0,
+        "timed": 2
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 6.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 404.0,
+        "timed": 3
+      }
+    }
+  },
   "0d77a39ee4e2d888993827876354e11b3189b1cf3d0c491ac41b564df9712b5b": {
     "agent_cpu_s": 19.43,
     "agent_ms": 648300.0,
@@ -1619,6 +1707,112 @@
       }
     }
   },
+  "1ae79daf2a07c9c085c61579504a522e11d6f403c2d5242f6feaf53a4b526e6b": {
+    "agent_cpu_s": 535.64,
+    "agent_ms": 1746700.0,
+    "agent_rss_max": 3660759040,
+    "cache": 2432640,
+    "cost": 0.5768,
+    "input": 2509100,
+    "output": 18062,
+    "phases": [
+      {
+        "end": 1796536372671.825,
+        "name": "environment_setup",
+        "start": 1796536351223.557
+      },
+      {
+        "end": 1796536784572.987,
+        "name": "agent_setup",
+        "start": 1796536372672.761
+      },
+      {
+        "end": 1796538531278.9358,
+        "name": "agent_execution",
+        "start": 1796536784581.9321
+      },
+      {
+        "end": 1796538987350.58,
+        "name": "verifier",
+        "start": 1796538573545.168
+      }
+    ],
+    "provider_calls": 93,
+    "provider_errors": 0,
+    "provider_ms": 629618,
+    "provider_timed": 93,
+    "reward": 1.0,
+    "run_ms": 2643700.0,
+    "seconds_sampled": 1732.8,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T05:52:23.665553Z",
+    "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
+    "tool_calls": 93,
+    "tool_errors": 5,
+    "tool_ms": 733981.0,
+    "tools": {
+      "done": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 602.0,
+        "timed": 2
+      },
+      "edit_file": {
+        "calls": 24,
+        "errors": 0,
+        "ms": 11805.0,
+        "timed": 24
+      },
+      "fetch_turn": {
+        "calls": 5,
+        "errors": 0,
+        "ms": 219.0,
+        "timed": 5
+      },
+      "jobs": {
+        "calls": 6,
+        "errors": 0,
+        "ms": 560703.0,
+        "timed": 6
+      },
+      "plan": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 245.0,
+        "timed": 3
+      },
+      "read_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 187.0,
+        "timed": 2
+      },
+      "shell": {
+        "calls": 30,
+        "errors": 5,
+        "ms": 158103.0,
+        "timed": 30
+      },
+      "task": {
+        "calls": 11,
+        "errors": 0,
+        "ms": 968.0,
+        "timed": 11
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 11.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 9,
+        "errors": 0,
+        "ms": 1138.0,
+        "timed": 9
+      }
+    }
+  },
   "1e175b8e0771704874403577cb264527dbcfdfd420635db200da3b831fc4e1b0": {
     "agent_cpu_s": 41.58,
     "agent_ms": 287200.0,
@@ -2337,6 +2531,106 @@
       }
     }
   },
+  "24da988d56c8687bd950c6ac28a83bbcc5e725bb0b79af8198a2223b6d08d086": {
+    "agent_cpu_s": 1109.37,
+    "agent_ms": 1144900.0,
+    "agent_rss_max": 2675425280,
+    "cache": 251008,
+    "cost": 0.0866,
+    "input": 269088,
+    "output": 2538,
+    "phases": [
+      {
+        "end": 1796513870257.79,
+        "name": "environment_setup",
+        "start": 1796513790842.0378
+      },
+      {
+        "end": 1796514163487.89,
+        "name": "agent_setup",
+        "start": 1796513870258.956
+      },
+      {
+        "end": 1796515308444.921,
+        "name": "agent_execution",
+        "start": 1796514163496.4348
+      },
+      {
+        "end": 1796515442457.9749,
+        "name": "verifier",
+        "start": 1796515338480.819
+      }
+    ],
+    "provider_calls": 16,
+    "provider_errors": 0,
+    "provider_ms": 79768,
+    "provider_timed": 16,
+    "reward": 0.0,
+    "run_ms": 1655700.0,
+    "seconds_sampled": 1136.0,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-05T23:36:26.777024Z",
+    "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
+    "tool_calls": 16,
+    "tool_errors": 0,
+    "tool_ms": 12546.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 266.0,
+        "timed": 1
+      },
+      "eval": {
+        "calls": 6,
+        "errors": 0,
+        "ms": 11659.0,
+        "timed": 6
+      },
+      "fetch_turn": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 112.0,
+        "timed": 2
+      },
+      "intervene": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 29.0,
+        "timed": 1
+      },
+      "introspect": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 35.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 48.0,
+        "timed": 1
+      },
+      "task": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 267.0,
+        "timed": 1
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 27.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 103.0,
+        "timed": 2
+      }
+    }
+  },
   "2526b9b23f2dafad91793eafca549fe5a4e2e8df48beb62c153f626c94ba2773": {
     "agent_cpu_s": 14.87,
     "agent_ms": 986200.0,
@@ -2823,6 +3117,106 @@
       }
     }
   },
+  "3881940d087867967ebd45fd06a0c311b7feb9dbd87bc19dea4c87993b3c38f2": {
+    "agent_cpu_s": 55.93,
+    "agent_ms": 435000.0,
+    "agent_rss_max": 2339868672,
+    "cache": 1491072,
+    "cost": 0.3857,
+    "input": 1557863,
+    "output": 10297,
+    "phases": [
+      {
+        "end": 1796564237995.807,
+        "name": "environment_setup",
+        "start": 1796564232231.272
+      },
+      {
+        "end": 1796564282741.601,
+        "name": "agent_setup",
+        "start": 1796564237996.0178
+      },
+      {
+        "end": 1796564717699.919,
+        "name": "agent_execution",
+        "start": 1796564282742.949
+      },
+      {
+        "end": 1796564927033.611,
+        "name": "verifier",
+        "start": 1796564730327.776
+      }
+    ],
+    "provider_calls": 61,
+    "provider_errors": 0,
+    "provider_ms": 380852,
+    "provider_timed": 61,
+    "reward": 1.0,
+    "run_ms": 694900.0,
+    "seconds_sampled": 433.1,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T13:37:12.121989Z",
+    "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
+    "tool_calls": 61,
+    "tool_errors": 2,
+    "tool_ms": 9473.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 36.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 13,
+        "errors": 0,
+        "ms": 410.0,
+        "timed": 13
+      },
+      "fetch_turn": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 10.0,
+        "timed": 2
+      },
+      "plan": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 23.0,
+        "timed": 2
+      },
+      "read_file": {
+        "calls": 18,
+        "errors": 0,
+        "ms": 156.0,
+        "timed": 18
+      },
+      "run_check": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 22.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 12,
+        "errors": 2,
+        "ms": 8557.0,
+        "timed": 12
+      },
+      "task": {
+        "calls": 10,
+        "errors": 0,
+        "ms": 215.0,
+        "timed": 10
+      },
+      "write_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 44.0,
+        "timed": 2
+      }
+    }
+  },
   "3986d16fc97b2fcb29c1b7bf165c853fe25e9e926f72c78eb4cbc5c5d714b6f2": {
     "agent_cpu_s": 64.34,
     "agent_ms": 430600.0,
@@ -3008,6 +3402,118 @@
         "errors": 0,
         "ms": 28241.0,
         "timed": 5
+      }
+    }
+  },
+  "3afed9276ad770db7d35633d122a257da162f2375ed9e7305cf81d8fbaed9979": {
+    "agent_cpu_s": 270.92,
+    "agent_ms": 893500.0,
+    "agent_rss_max": 3248340992,
+    "cache": 2440960,
+    "cost": 0.5693,
+    "input": 2514155,
+    "output": 17886,
+    "phases": [
+      {
+        "end": 1796539193809.3618,
+        "name": "environment_setup",
+        "start": 1796539158228.3982
+      },
+      {
+        "end": 1796539498418.856,
+        "name": "agent_setup",
+        "start": 1796539193836.542
+      },
+      {
+        "end": 1796540392096.449,
+        "name": "agent_execution",
+        "start": 1796539498561.023
+      },
+      {
+        "end": 1796540730992.012,
+        "name": "verifier",
+        "start": 1796540439629.939
+      }
+    ],
+    "provider_calls": 92,
+    "provider_errors": 0,
+    "provider_ms": 597472,
+    "provider_timed": 92,
+    "reward": 1.0,
+    "run_ms": 1575300.0,
+    "seconds_sampled": 880.6,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T06:39:15.720699Z",
+    "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
+    "tool_calls": 92,
+    "tool_errors": 8,
+    "tool_ms": 70085.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 154.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 18,
+        "errors": 0,
+        "ms": 1841.0,
+        "timed": 18
+      },
+      "fetch_turn": {
+        "calls": 4,
+        "errors": 0,
+        "ms": 98.0,
+        "timed": 4
+      },
+      "glob": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 435.0,
+        "timed": 1
+      },
+      "grep": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 1101.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 182.0,
+        "timed": 3
+      },
+      "read_digest": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 146.0,
+        "timed": 1
+      },
+      "read_file": {
+        "calls": 21,
+        "errors": 0,
+        "ms": 1473.0,
+        "timed": 21
+      },
+      "shell": {
+        "calls": 22,
+        "errors": 8,
+        "ms": 62777.0,
+        "timed": 22
+      },
+      "task": {
+        "calls": 12,
+        "errors": 0,
+        "ms": 1142.0,
+        "timed": 12
+      },
+      "write_file": {
+        "calls": 8,
+        "errors": 0,
+        "ms": 736.0,
+        "timed": 8
       }
     }
   },
@@ -3459,6 +3965,94 @@
       }
     }
   },
+  "40a53f47ca7edbf105e75ce3c91989a91bcb2f35e34301521ed1ea8cdc1bb35a": {
+    "agent_cpu_s": 61.99,
+    "agent_ms": 304200.0,
+    "agent_rss_max": 1982689280,
+    "cache": 447616,
+    "cost": 0.1716,
+    "input": 468966,
+    "output": 8414,
+    "phases": [
+      {
+        "end": 1796548189980.134,
+        "name": "environment_setup",
+        "start": 1796548163584.771
+      },
+      {
+        "end": 1796548493739.372,
+        "name": "agent_setup",
+        "start": 1796548189984.261
+      },
+      {
+        "end": 1796548797919.737,
+        "name": "agent_execution",
+        "start": 1796548493765.282
+      },
+      {
+        "end": 1796549045543.0852,
+        "name": "verifier",
+        "start": 1796548831959.316
+      }
+    ],
+    "provider_calls": 17,
+    "provider_errors": 0,
+    "provider_ms": 212551,
+    "provider_timed": 17,
+    "reward": 1.0,
+    "run_ms": 886700.0,
+    "seconds_sampled": 294.4,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T09:09:18.887511Z",
+    "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
+    "tool_calls": 17,
+    "tool_errors": 4,
+    "tool_ms": 22303.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 119.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 193.0,
+        "timed": 2
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 68.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 9,
+        "errors": 4,
+        "ms": 21647.0,
+        "timed": 9
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 100.0,
+        "timed": 2
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 12.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 164.0,
+        "timed": 1
+      }
+    }
+  },
   "42831383a47c91ecc25315fefb44942c13497b88f706449daad878bc9fd4c6db": {
     "agent_cpu_s": 1.55,
     "agent_ms": 135000.0,
@@ -3733,6 +4327,112 @@
       }
     }
   },
+  "460c78a756a61bef431faf3ec8b056e7fe5ba3d5195c51f148d9204cbdd5b1f8": {
+    "agent_cpu_s": 184.64,
+    "agent_ms": 939200.0,
+    "agent_rss_max": 3258888192,
+    "cache": 2902272,
+    "cost": 0.5864,
+    "input": 2961929,
+    "output": 17681,
+    "phases": [
+      {
+        "end": 1796543302746.969,
+        "name": "environment_setup",
+        "start": 1796543252995.025
+      },
+      {
+        "end": 1796543607093.467,
+        "name": "agent_setup",
+        "start": 1796543318973.492
+      },
+      {
+        "end": 1796544546345.4448,
+        "name": "agent_execution",
+        "start": 1796543607105.415
+      },
+      {
+        "end": 1796544836704.88,
+        "name": "verifier",
+        "start": 1796544607303.008
+      }
+    ],
+    "provider_calls": 73,
+    "provider_errors": 0,
+    "provider_ms": 637526,
+    "provider_timed": 67,
+    "reward": 1.0,
+    "run_ms": 1588200.0,
+    "seconds_sampled": 914.6,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T07:47:28.489120Z",
+    "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
+    "tool_calls": 73,
+    "tool_errors": 4,
+    "tool_ms": 87286.0,
+    "tools": {
+      "__provider_error__": {
+        "calls": 6,
+        "errors": 0,
+        "ms": 0.0,
+        "timed": 0
+      },
+      "done": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 229.0,
+        "timed": 2
+      },
+      "edit_file": {
+        "calls": 14,
+        "errors": 0,
+        "ms": 1392.0,
+        "timed": 14
+      },
+      "fetch_turn": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 238.0,
+        "timed": 3
+      },
+      "intervene": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 314.0,
+        "timed": 1
+      },
+      "introspect": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 50.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 86.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 38,
+        "errors": 4,
+        "ms": 84113.0,
+        "timed": 38
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 174.0,
+        "timed": 2
+      },
+      "write_file": {
+        "calls": 5,
+        "errors": 0,
+        "ms": 690.0,
+        "timed": 5
+      }
+    }
+  },
   "4699be22193b5c1950f1b4e4dc90b9dd6e677eb56065ea457c9e450935f08f55": {
     "agent_cpu_s": 2.06,
     "agent_ms": 223800.0,
@@ -3843,6 +4543,118 @@
       }
     }
   },
+  "47050f343f5f392a2c72bd549608a65d6ef3d81a39b015749467433d021e8707": {
+    "agent_cpu_s": 183.13,
+    "agent_ms": 936200.0,
+    "agent_rss_max": 3272318976,
+    "cache": 1961344,
+    "cost": 0.5166,
+    "input": 2042966,
+    "output": 15725,
+    "phases": [
+      {
+        "end": 1796525167512.1838,
+        "name": "environment_setup",
+        "start": 1796525073171.0479
+      },
+      {
+        "end": 1796525493935.643,
+        "name": "agent_setup",
+        "start": 1796525178155.95
+      },
+      {
+        "end": 1796526430158.5742,
+        "name": "agent_execution",
+        "start": 1796525493940.736
+      },
+      {
+        "end": 1796526704975.964,
+        "name": "verifier",
+        "start": 1796526478342.984
+      }
+    ],
+    "provider_calls": 67,
+    "provider_errors": 0,
+    "provider_ms": 493098,
+    "provider_timed": 50,
+    "reward": 1.0,
+    "run_ms": 1632000.0,
+    "seconds_sampled": 910.4,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T02:44:32.976079Z",
+    "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
+    "tool_calls": 67,
+    "tool_errors": 9,
+    "tool_ms": 55592.0,
+    "tools": {
+      "__provider_error__": {
+        "calls": 17,
+        "errors": 0,
+        "ms": 0.0,
+        "timed": 0
+      },
+      "done": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 772.0,
+        "timed": 2
+      },
+      "edit_file": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 454.0,
+        "timed": 3
+      },
+      "fetch_turn": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 43.0,
+        "timed": 1
+      },
+      "introspect": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 116.0,
+        "timed": 1
+      },
+      "jobs": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 18892.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 299.0,
+        "timed": 2
+      },
+      "shell": {
+        "calls": 32,
+        "errors": 9,
+        "ms": 33645.0,
+        "timed": 32
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 251.0,
+        "timed": 2
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 93.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 5,
+        "errors": 0,
+        "ms": 1027.0,
+        "timed": 5
+      }
+    }
+  },
   "4864ba8ba1b452bd235968a0db46aaac0becc2511a1a279e78a37d317a4159be": {
     "agent_cpu_s": 14.55,
     "agent_ms": 978700.0,
@@ -3910,6 +4722,188 @@
         "errors": 0,
         "ms": 110613.0,
         "timed": 31
+      }
+    }
+  },
+  "48fd0fc9ad204a705a5ccd771b9cfe8c85f522fe688f54974ebbe9e1816448c2": {
+    "agent_cpu_s": 334.35,
+    "agent_ms": 1043599.9999999999,
+    "agent_rss_max": 3339960320,
+    "cache": 2862336,
+    "cost": 0.6398,
+    "input": 2942032,
+    "output": 19414,
+    "phases": [
+      {
+        "end": 1796520474045.4978,
+        "name": "environment_setup",
+        "start": 1796520395326.7751
+      },
+      {
+        "end": 1796520807325.989,
+        "name": "agent_setup",
+        "start": 1796520474046.963
+      },
+      {
+        "end": 1796521850968.0222,
+        "name": "agent_execution",
+        "start": 1796520807360.269
+      },
+      {
+        "end": 1796522316073.644,
+        "name": "verifier",
+        "start": 1796521933260.151
+      }
+    ],
+    "provider_calls": 102,
+    "provider_errors": 0,
+    "provider_ms": 634801,
+    "provider_timed": 102,
+    "reward": 1.0,
+    "run_ms": 1922500.0,
+    "seconds_sampled": 1028.4,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T01:26:33.596888Z",
+    "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
+    "tool_calls": 102,
+    "tool_errors": 9,
+    "tool_ms": 110899.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 206.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 29,
+        "errors": 0,
+        "ms": 4094.0,
+        "timed": 29
+      },
+      "fetch_turn": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 868.0,
+        "timed": 3
+      },
+      "plan": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 268.0,
+        "timed": 3
+      },
+      "read_file": {
+        "calls": 23,
+        "errors": 0,
+        "ms": 2295.0,
+        "timed": 23
+      },
+      "shell": {
+        "calls": 23,
+        "errors": 9,
+        "ms": 100013.0,
+        "timed": 23
+      },
+      "task": {
+        "calls": 13,
+        "errors": 0,
+        "ms": 2052.0,
+        "timed": 13
+      },
+      "write_file": {
+        "calls": 7,
+        "errors": 0,
+        "ms": 1103.0,
+        "timed": 7
+      }
+    }
+  },
+  "49b3a62dce063fae24c35ec79fd43dead656d2b270f5fa3b6e40b3248e50f01f": {
+    "agent_cpu_s": 72.51,
+    "agent_ms": 460200.0,
+    "agent_rss_max": 2489708544,
+    "cache": 562560,
+    "cost": 0.242,
+    "input": 582398,
+    "output": 14608,
+    "phases": [
+      {
+        "end": 1796545000131.8718,
+        "name": "environment_setup",
+        "start": 1796544976807.338
+      },
+      {
+        "end": 1796545348794.907,
+        "name": "agent_setup",
+        "start": 1796545000152.158
+      },
+      {
+        "end": 1796545808966.1208,
+        "name": "agent_execution",
+        "start": 1796545348803.319
+      },
+      {
+        "end": 1796546303038.812,
+        "name": "verifier",
+        "start": 1796545844022.43
+      }
+    ],
+    "provider_calls": 25,
+    "provider_errors": 0,
+    "provider_ms": 378833,
+    "provider_timed": 25,
+    "reward": 1.0,
+    "run_ms": 1331900.0,
+    "seconds_sampled": 448.4,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T08:16:11.155591Z",
+    "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
+    "tool_calls": 25,
+    "tool_errors": 1,
+    "tool_ms": 8230.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 414.0,
+        "timed": 1
+      },
+      "edit_clojure": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 113.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 14,
+        "errors": 0,
+        "ms": 1204.0,
+        "timed": 14
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 45.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 4,
+        "errors": 1,
+        "ms": 6045.0,
+        "timed": 4
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 171.0,
+        "timed": 2
+      },
+      "write_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 238.0,
+        "timed": 2
       }
     }
   },
@@ -4154,6 +5148,118 @@
         "errors": 0,
         "ms": 30.0,
         "timed": 5
+      }
+    }
+  },
+  "4dce816eccd3818664a950fa1935369779effac2dd921632c729c19c2732c59f": {
+    "agent_cpu_s": 50.18,
+    "agent_ms": 289600.0,
+    "agent_rss_max": 3029872640,
+    "cache": 1188352,
+    "cost": 0.2975,
+    "input": 1245368,
+    "output": 6462,
+    "phases": [
+      {
+        "end": 1796569204692.229,
+        "name": "environment_setup",
+        "start": 1796569191725.563
+      },
+      {
+        "end": 1796569227254.728,
+        "name": "agent_setup",
+        "start": 1796569204692.3699
+      },
+      {
+        "end": 1796569516848.2102,
+        "name": "agent_execution",
+        "start": 1796569227255.031
+      },
+      {
+        "end": 1796569586311.6729,
+        "name": "verifier",
+        "start": 1796569529658.515
+      }
+    ],
+    "provider_calls": 49,
+    "provider_errors": 0,
+    "provider_ms": 252926,
+    "provider_timed": 49,
+    "reward": 1.0,
+    "run_ms": 394700.0,
+    "seconds_sampled": 288.5,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T14:59:51.608098Z",
+    "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
+    "tool_calls": 49,
+    "tool_errors": 0,
+    "tool_ms": 1715.0,
+    "tools": {
+      "done": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 59.0,
+        "timed": 2
+      },
+      "edit_file": {
+        "calls": 15,
+        "errors": 0,
+        "ms": 385.0,
+        "timed": 15
+      },
+      "fetch_turn": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 11.0,
+        "timed": 1
+      },
+      "introspect": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 16.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 6.0,
+        "timed": 1
+      },
+      "read_file": {
+        "calls": 6,
+        "errors": 0,
+        "ms": 25.0,
+        "timed": 6
+      },
+      "remember": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 56.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 7,
+        "errors": 0,
+        "ms": 913.0,
+        "timed": 7
+      },
+      "split": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 17.0,
+        "timed": 1
+      },
+      "task": {
+        "calls": 13,
+        "errors": 0,
+        "ms": 202.0,
+        "timed": 13
+      },
+      "write_file": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 25.0,
+        "timed": 1
       }
     }
   },
@@ -4879,6 +5985,118 @@
       }
     }
   },
+  "5c91a3d701c0de32261a57669fedf922dddd03dfc37cc05959b997fa3c6dfb68": {
+    "agent_cpu_s": 197.27,
+    "agent_ms": 784700.0,
+    "agent_rss_max": 3249569792,
+    "cache": 1674880,
+    "cost": 0.4705,
+    "input": 1739754,
+    "output": 17324,
+    "phases": [
+      {
+        "end": 1796558995472.2341,
+        "name": "environment_setup",
+        "start": 1796558913259.5
+      },
+      {
+        "end": 1796559209205.242,
+        "name": "agent_setup",
+        "start": 1796558995475.179
+      },
+      {
+        "end": 1796559993880.463,
+        "name": "agent_execution",
+        "start": 1796559209213.6892
+      },
+      {
+        "end": 1796560231252.723,
+        "name": "verifier",
+        "start": 1796560048587.703
+      }
+    ],
+    "provider_calls": 51,
+    "provider_errors": 0,
+    "provider_ms": 557286,
+    "provider_timed": 51,
+    "reward": 1.0,
+    "run_ms": 1319700.0,
+    "seconds_sampled": 777.9,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T12:08:31.553717Z",
+    "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
+    "tool_calls": 51,
+    "tool_errors": 2,
+    "tool_ms": 67700.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 152.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 13,
+        "errors": 0,
+        "ms": 994.0,
+        "timed": 13
+      },
+      "jobs": {
+        "calls": 7,
+        "errors": 0,
+        "ms": 4575.0,
+        "timed": 7
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 60.0,
+        "timed": 1
+      },
+      "read_digest": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 14199.0,
+        "timed": 1
+      },
+      "read_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 58.0,
+        "timed": 2
+      },
+      "resource": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 69.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 19,
+        "errors": 2,
+        "ms": 46708.0,
+        "timed": 19
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 114.0,
+        "timed": 2
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 114.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 657.0,
+        "timed": 3
+      }
+    }
+  },
   "5cea5286fee0cb93afac942d6ea8b1dec03dc8850b429e9baf7cbbf0e208361a": {
     "agent_cpu_s": 14.31,
     "agent_ms": 271300.0,
@@ -5010,6 +6228,94 @@
         "errors": 0,
         "ms": 61.0,
         "timed": 8
+      }
+    }
+  },
+  "603e8daac52c2e3855be5d73f95aa0cff624012d2d0df09e174e6afee83b6a11": {
+    "agent_cpu_s": 47.98,
+    "agent_ms": 454300.0,
+    "agent_rss_max": 2562543616,
+    "cache": 978944,
+    "cost": 0.3074,
+    "input": 1005701,
+    "output": 15598,
+    "phases": [
+      {
+        "end": 1796507184635.0269,
+        "name": "environment_setup",
+        "start": 1796507180918.072
+      },
+      {
+        "end": 1796507228715.975,
+        "name": "agent_setup",
+        "start": 1796507184635.207
+      },
+      {
+        "end": 1796507682981.0332,
+        "name": "agent_execution",
+        "start": 1796507228716.521
+      },
+      {
+        "end": 1796507896098.9822,
+        "name": "verifier",
+        "start": 1796507695632.075
+      }
+    ],
+    "provider_calls": 40,
+    "provider_errors": 0,
+    "provider_ms": 402397,
+    "provider_timed": 40,
+    "reward": 1.0,
+    "run_ms": 715300.0,
+    "seconds_sampled": 452.8,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-05T21:46:20.781444Z",
+    "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
+    "tool_calls": 40,
+    "tool_errors": 1,
+    "tool_ms": 2610.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 79.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 26,
+        "errors": 0,
+        "ms": 680.0,
+        "timed": 26
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 8.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 7,
+        "errors": 1,
+        "ms": 1694.0,
+        "timed": 7
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 77.0,
+        "timed": 2
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 9.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 63.0,
+        "timed": 2
       }
     }
   },
@@ -5257,6 +6563,100 @@
       }
     }
   },
+  "653904f8c89c1147548105ffce5cfc61f5026d1d97fff55811e251524df3f6d2": {
+    "agent_cpu_s": 1139.48,
+    "agent_ms": 1121400.0,
+    "agent_rss_max": 2802610176,
+    "cache": 89856,
+    "cost": 0.0776,
+    "input": 120172,
+    "output": 801,
+    "phases": [
+      {
+        "end": 1796557136515.275,
+        "name": "environment_setup",
+        "start": 1796557083593.546
+      },
+      {
+        "end": 1796557496886.8452,
+        "name": "agent_setup",
+        "start": 1796557136520.215
+      },
+      {
+        "end": 1796558618288.052,
+        "name": "agent_execution",
+        "start": 1796557496899.2021
+      },
+      {
+        "end": 1796558817182.084,
+        "name": "verifier",
+        "start": 1796558639744.615
+      }
+    ],
+    "provider_calls": 8,
+    "provider_errors": 0,
+    "provider_ms": 43146,
+    "provider_timed": 8,
+    "reward": 0.0,
+    "run_ms": 1736400.0,
+    "seconds_sampled": 1113.0,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T11:38:00.832274Z",
+    "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
+    "tool_calls": 8,
+    "tool_errors": 0,
+    "tool_ms": 11222.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 117.0,
+        "timed": 1
+      },
+      "eval": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 10748.0,
+        "timed": 1
+      },
+      "intervene": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 54.0,
+        "timed": 1
+      },
+      "introspect": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 58.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 46.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 157.0,
+        "timed": 1
+      },
+      "task": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 33.0,
+        "timed": 1
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 9.0,
+        "timed": 1
+      }
+    }
+  },
   "6658dd2442460a8b91690b51c734322cc7f3be6b3fec2006137f55b0d68ecf7c": {
     "agent_cpu_s": 1.78,
     "agent_ms": 117100.0,
@@ -5449,6 +6849,112 @@
       }
     }
   },
+  "6b05f59956e2c26edbb30d265df86b67d1dbd7f3ade270d7f66a02f79a9d7427": {
+    "agent_cpu_s": 142.11,
+    "agent_ms": 763200.0,
+    "agent_rss_max": 3395796992,
+    "cache": 2602752,
+    "cost": 0.6949,
+    "input": 2739460,
+    "output": 16125,
+    "phases": [
+      {
+        "end": 1796563184173.1948,
+        "name": "environment_setup",
+        "start": 1796563154866.632
+      },
+      {
+        "end": 1796563268254.3499,
+        "name": "agent_setup",
+        "start": 1796563184173.527
+      },
+      {
+        "end": 1796564031437.668,
+        "name": "agent_execution",
+        "start": 1796563268255.49
+      },
+      {
+        "end": 1796564144948.511,
+        "name": "verifier",
+        "start": 1796564048459.351
+      }
+    ],
+    "provider_calls": 97,
+    "provider_errors": 0,
+    "provider_ms": 580509,
+    "provider_timed": 97,
+    "reward": 1.0,
+    "run_ms": 991000.0,
+    "seconds_sampled": 761.7,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T13:19:13.993902Z",
+    "task_checksum": "66dd9d2ebdda141febc04ab071d4c46b4ff0d9969a4e3c9d1793692c31dfdbbd",
+    "tool_calls": 97,
+    "tool_errors": 10,
+    "tool_ms": 73587.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 927.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 14,
+        "errors": 0,
+        "ms": 608.0,
+        "timed": 14
+      },
+      "eval": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 20323.0,
+        "timed": 2
+      },
+      "fetch_turn": {
+        "calls": 6,
+        "errors": 0,
+        "ms": 501.0,
+        "timed": 6
+      },
+      "plan": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 64.0,
+        "timed": 3
+      },
+      "read_file": {
+        "calls": 26,
+        "errors": 0,
+        "ms": 416.0,
+        "timed": 26
+      },
+      "resource": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 32.0,
+        "timed": 2
+      },
+      "shell": {
+        "calls": 23,
+        "errors": 10,
+        "ms": 50103.0,
+        "timed": 23
+      },
+      "task": {
+        "calls": 13,
+        "errors": 0,
+        "ms": 273.0,
+        "timed": 13
+      },
+      "write_file": {
+        "calls": 7,
+        "errors": 0,
+        "ms": 340.0,
+        "timed": 7
+      }
+    }
+  },
   "6d143ea5f09c2a964db4235118483d2b9e945a0bea7515c6f6e36e3bda56ff1e": {
     "agent_cpu_s": 8.02,
     "agent_ms": 261300.0,
@@ -5568,6 +7074,100 @@
         "errors": 0,
         "ms": 4.0,
         "timed": 1
+      }
+    }
+  },
+  "6e66061a75750e1263e2f105e33b2fb281c7a46c49e2cac0e266e587d0ca2634": {
+    "agent_cpu_s": 85.7,
+    "agent_ms": 378100.0,
+    "agent_rss_max": 3233140736,
+    "cache": 1243520,
+    "cost": 0.2808,
+    "input": 1287857,
+    "output": 6782,
+    "phases": [
+      {
+        "end": 1796542005688.7769,
+        "name": "environment_setup",
+        "start": 1796541988645.7332
+      },
+      {
+        "end": 1796542405434.594,
+        "name": "agent_setup",
+        "start": 1796542005690.72
+      },
+      {
+        "end": 1796542783506.674,
+        "name": "agent_execution",
+        "start": 1796542405453.871
+      },
+      {
+        "end": 1796543117095.668,
+        "name": "verifier",
+        "start": 1796542810102.7588
+      }
+    ],
+    "provider_calls": 53,
+    "provider_errors": 0,
+    "provider_ms": 275835,
+    "provider_timed": 53,
+    "reward": 1.0,
+    "run_ms": 1132800.0,
+    "seconds_sampled": 367.8,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T07:26:24.288589Z",
+    "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
+    "tool_calls": 53,
+    "tool_errors": 3,
+    "tool_ms": 3344.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 244.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 5,
+        "errors": 0,
+        "ms": 276.0,
+        "timed": 5
+      },
+      "plan": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 85.0,
+        "timed": 3
+      },
+      "read_file": {
+        "calls": 15,
+        "errors": 0,
+        "ms": 210.0,
+        "timed": 15
+      },
+      "shell": {
+        "calls": 11,
+        "errors": 3,
+        "ms": 1980.0,
+        "timed": 11
+      },
+      "task": {
+        "calls": 14,
+        "errors": 0,
+        "ms": 368.0,
+        "timed": 14
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 9.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 172.0,
+        "timed": 3
       }
     }
   },
@@ -5994,6 +7594,112 @@
         "errors": 0,
         "ms": 20.0,
         "timed": 8
+      }
+    }
+  },
+  "7249a783b5123c448c2057111aa36ca262ba5ce0e8162c1197c8b901a8df1a22": {
+    "agent_cpu_s": 49.54,
+    "agent_ms": 476700.0,
+    "agent_rss_max": 2338775040,
+    "cache": 578304,
+    "cost": 0.295,
+    "input": 618606,
+    "output": 15654,
+    "phases": [
+      {
+        "end": 1796526913879.507,
+        "name": "environment_setup",
+        "start": 1796526884265.369
+      },
+      {
+        "end": 1796527126414.0789,
+        "name": "agent_setup",
+        "start": 1796526913879.769
+      },
+      {
+        "end": 1796527603071.887,
+        "name": "agent_execution",
+        "start": 1796527126414.829
+      },
+      {
+        "end": 1796528002416.562,
+        "name": "verifier",
+        "start": 1796527635768.529
+      }
+    ],
+    "provider_calls": 25,
+    "provider_errors": 0,
+    "provider_ms": 406809,
+    "provider_timed": 25,
+    "reward": 1.0,
+    "run_ms": 1120900.0,
+    "seconds_sampled": 464.1,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T03:14:41.509319Z",
+    "task_checksum": "fb99f45e4ca8253dd630be1201e6cd241250eade20f934a7df735b3ecad236db",
+    "tool_calls": 25,
+    "tool_errors": 0,
+    "tool_ms": 7317.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 96.0,
+        "timed": 1
+      },
+      "edit_clojure": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 40.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 8,
+        "errors": 0,
+        "ms": 600.0,
+        "timed": 8
+      },
+      "patch": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 333.0,
+        "timed": 2
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 66.0,
+        "timed": 1
+      },
+      "read_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 257.0,
+        "timed": 2
+      },
+      "shell": {
+        "calls": 5,
+        "errors": 0,
+        "ms": 5626.0,
+        "timed": 5
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 153.0,
+        "timed": 2
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 4.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 142.0,
+        "timed": 2
       }
     }
   },
@@ -7865,6 +9571,224 @@
       }
     }
   },
+  "91579425e98d40f2ddf1e5c1f749fc952c981bf4a76d7073765f90f7a5d0e3f2": {
+    "agent_cpu_s": 131.73,
+    "agent_ms": 884900.0,
+    "agent_rss_max": 5991604224,
+    "cache": 2073088,
+    "cost": 0.5176,
+    "input": 2136893,
+    "output": 18270,
+    "phases": [
+      {
+        "end": 1796561902182.26,
+        "name": "environment_setup",
+        "start": 1796561729269.0671
+      },
+      {
+        "end": 1796561987691.74,
+        "name": "agent_setup",
+        "start": 1796561902187.313
+      },
+      {
+        "end": 1796562872600.3062,
+        "name": "agent_execution",
+        "start": 1796561987698.073
+      },
+      {
+        "end": 1796563057957.334,
+        "name": "verifier",
+        "start": 1796562885955.133
+      }
+    ],
+    "provider_calls": 74,
+    "provider_errors": 0,
+    "provider_ms": 616300,
+    "provider_timed": 74,
+    "reward": 1.0,
+    "run_ms": 1333300.0,
+    "seconds_sampled": 881.6,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T12:55:24.664426Z",
+    "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
+    "tool_calls": 74,
+    "tool_errors": 3,
+    "tool_ms": 159644.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 49.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 18,
+        "errors": 0,
+        "ms": 718.0,
+        "timed": 18
+      },
+      "fetch_turn": {
+        "calls": 4,
+        "errors": 0,
+        "ms": 35.0,
+        "timed": 4
+      },
+      "jobs": {
+        "calls": 10,
+        "errors": 0,
+        "ms": 120592.0,
+        "timed": 10
+      },
+      "plan": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 40.0,
+        "timed": 2
+      },
+      "read_file": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 19.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 23,
+        "errors": 3,
+        "ms": 37322.0,
+        "timed": 23
+      },
+      "task": {
+        "calls": 9,
+        "errors": 0,
+        "ms": 146.0,
+        "timed": 9
+      },
+      "write_file": {
+        "calls": 6,
+        "errors": 0,
+        "ms": 723.0,
+        "timed": 6
+      }
+    }
+  },
+  "91fa449f63aa8b9fc778474b487a8c49986d0dec6d44bfab6612ab101a86cb8e": {
+    "agent_cpu_s": 75.21,
+    "agent_ms": 562100.0,
+    "agent_rss_max": 2561060864,
+    "cache": 1417728,
+    "cost": 0.4045,
+    "input": 1476177,
+    "output": 14578,
+    "phases": [
+      {
+        "end": 1796515547408.51,
+        "name": "environment_setup",
+        "start": 1796515480535.485
+      },
+      {
+        "end": 1796515747985.441,
+        "name": "agent_setup",
+        "start": 1796515547409.158
+      },
+      {
+        "end": 1796516310093.925,
+        "name": "agent_execution",
+        "start": 1796515747986.6792
+      },
+      {
+        "end": 1796516758471.243,
+        "name": "verifier",
+        "start": 1796516394779.9421
+      }
+    ],
+    "provider_calls": 46,
+    "provider_errors": 0,
+    "provider_ms": 448804,
+    "provider_timed": 46,
+    "reward": 1.0,
+    "run_ms": 1279300.0,
+    "seconds_sampled": 554.1,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T00:04:39.150893Z",
+    "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
+    "tool_calls": 46,
+    "tool_errors": 0,
+    "tool_ms": 48932.0,
+    "tools": {
+      "done": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 130.0,
+        "timed": 2
+      },
+      "edit_file": {
+        "calls": 5,
+        "errors": 0,
+        "ms": 274.0,
+        "timed": 5
+      },
+      "fetch_turn": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 19.0,
+        "timed": 1
+      },
+      "introspect": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 51.0,
+        "timed": 1
+      },
+      "jobs": {
+        "calls": 12,
+        "errors": 0,
+        "ms": 30888.0,
+        "timed": 12
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 48.0,
+        "timed": 1
+      },
+      "read_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 109.0,
+        "timed": 2
+      },
+      "shell": {
+        "calls": 15,
+        "errors": 0,
+        "ms": 17185.0,
+        "timed": 15
+      },
+      "skill": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 20.0,
+        "timed": 1
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 57.0,
+        "timed": 2
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 9.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 142.0,
+        "timed": 3
+      }
+    }
+  },
   "92116368346a281128cd9153a51815580c4fdb51ae1c3aa8097afe3ea24def07": {
     "agent_cpu_s": 92.55,
     "agent_ms": 584700.0,
@@ -8029,6 +9953,106 @@
       }
     }
   },
+  "9354ae7970f749885f148b6fa1f205e07e76b3f2ae0329fbaf6211c7eca2d1af": {
+    "agent_cpu_s": 88.67,
+    "agent_ms": 348000.0,
+    "agent_rss_max": 2739089408,
+    "cache": 1199744,
+    "cost": 0.2626,
+    "input": 1239122,
+    "output": 6383,
+    "phases": [
+      {
+        "end": 1796524163679.533,
+        "name": "environment_setup",
+        "start": 1796524131726.2002
+      },
+      {
+        "end": 1796524488566.053,
+        "name": "agent_setup",
+        "start": 1796524163679.94
+      },
+      {
+        "end": 1796524836614.606,
+        "name": "agent_execution",
+        "start": 1796524488574.385
+      },
+      {
+        "end": 1796525027946.456,
+        "name": "verifier",
+        "start": 1796524869042.728
+      }
+    ],
+    "provider_calls": 53,
+    "provider_errors": 0,
+    "provider_ms": 234131,
+    "provider_timed": 53,
+    "reward": 1.0,
+    "run_ms": 898100.0,
+    "seconds_sampled": 335.9,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T02:28:49.888656Z",
+    "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
+    "tool_calls": 53,
+    "tool_errors": 2,
+    "tool_ms": 5967.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 372.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 8,
+        "errors": 0,
+        "ms": 593.0,
+        "timed": 8
+      },
+      "fetch_turn": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 104.0,
+        "timed": 2
+      },
+      "glob": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 56.0,
+        "timed": 2
+      },
+      "plan": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 153.0,
+        "timed": 3
+      },
+      "read_file": {
+        "calls": 11,
+        "errors": 0,
+        "ms": 663.0,
+        "timed": 11
+      },
+      "shell": {
+        "calls": 11,
+        "errors": 2,
+        "ms": 3116.0,
+        "timed": 11
+      },
+      "task": {
+        "calls": 12,
+        "errors": 0,
+        "ms": 718.0,
+        "timed": 12
+      },
+      "write_file": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 192.0,
+        "timed": 3
+      }
+    }
+  },
   "93c82dc92c097629daad1239022536f3792152ad0465c022303af76e9c99043d": {
     "agent_cpu_s": 5.56,
     "agent_ms": 113600.0,
@@ -8096,6 +10120,112 @@
         "errors": 0,
         "ms": 24977.0,
         "timed": 4
+      }
+    }
+  },
+  "94a7be8b3104610c1fcc9c98e1f9c744b48080a75d38775413f2897e49027dcf": {
+    "agent_cpu_s": 88.48,
+    "agent_ms": 911400.0,
+    "agent_rss_max": 2279645184,
+    "cache": 687360,
+    "cost": 0.3479,
+    "input": 733419,
+    "output": 18707,
+    "phases": [
+      {
+        "end": 1796507911987.297,
+        "name": "environment_setup",
+        "start": 1796507906368.0962
+      },
+      {
+        "end": 1796507978845.143,
+        "name": "agent_setup",
+        "start": 1796507911987.567
+      },
+      {
+        "end": 1796508890280.4001,
+        "name": "agent_execution",
+        "start": 1796507978847.895
+      },
+      {
+        "end": 1796509024909.8909,
+        "name": "verifier",
+        "start": 1796508907408.55
+      }
+    ],
+    "provider_calls": 28,
+    "provider_errors": 0,
+    "provider_ms": 449513,
+    "provider_timed": 28,
+    "reward": 1.0,
+    "run_ms": 1118700.0,
+    "seconds_sampled": 909.5,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-05T21:58:26.235735Z",
+    "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
+    "tool_calls": 28,
+    "tool_errors": 6,
+    "tool_ms": 430959.0,
+    "tools": {
+      "done": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 324.0,
+        "timed": 2
+      },
+      "eval": {
+        "calls": 8,
+        "errors": 2,
+        "ms": 11512.0,
+        "timed": 8
+      },
+      "fetch_turn": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 95.0,
+        "timed": 1
+      },
+      "introspect": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 120.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 37.0,
+        "timed": 1
+      },
+      "read_file": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 58.0,
+        "timed": 3
+      },
+      "remember": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 294.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 8,
+        "errors": 4,
+        "ms": 350966.0,
+        "timed": 8
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 67543.0,
+        "timed": 2
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 10.0,
+        "timed": 1
       }
     }
   },
@@ -8218,6 +10348,112 @@
         "errors": 1,
         "ms": 39900.0,
         "timed": 39
+      }
+    }
+  },
+  "9714e71bc94f743fc1a15584eb17dffc35e082bb5145ad9011d88773e3ef1e42": {
+    "agent_cpu_s": 38.3,
+    "agent_ms": 263800.0,
+    "agent_rss_max": 2553610240,
+    "cache": 1050240,
+    "cost": 0.3234,
+    "input": 1131845,
+    "output": 5521,
+    "phases": [
+      {
+        "end": 1796569693350.2969,
+        "name": "environment_setup",
+        "start": 1796569678005.377
+      },
+      {
+        "end": 1796569882892.7979,
+        "name": "agent_setup",
+        "start": 1796569715271.944
+      },
+      {
+        "end": 1796570146693.227,
+        "name": "agent_execution",
+        "start": 1796569882897.195
+      },
+      {
+        "end": 1796570231732.231,
+        "name": "verifier",
+        "start": 1796570180134.474
+      }
+    ],
+    "provider_calls": 39,
+    "provider_errors": 0,
+    "provider_ms": 261559,
+    "provider_timed": 38,
+    "reward": 0.0,
+    "run_ms": 553900.0,
+    "seconds_sampled": 245.8,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T15:07:57.858702Z",
+    "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
+    "tool_calls": 39,
+    "tool_errors": 2,
+    "tool_ms": 4096.0,
+    "tools": {
+      "__provider_error__": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 0.0,
+        "timed": 0
+      },
+      "done": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 256.0,
+        "timed": 2
+      },
+      "fetch_turn": {
+        "calls": 4,
+        "errors": 0,
+        "ms": 121.0,
+        "timed": 4
+      },
+      "intervene": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 161.0,
+        "timed": 1
+      },
+      "introspect": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 55.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 12.0,
+        "timed": 1
+      },
+      "remember": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 143.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 24,
+        "errors": 2,
+        "ms": 2972.0,
+        "timed": 24
+      },
+      "task": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 127.0,
+        "timed": 3
+      },
+      "write_file": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 249.0,
+        "timed": 1
       }
     }
   },
@@ -9783,6 +12019,118 @@
       }
     }
   },
+  "adb31aacb339d947086853b3734b4313c9f8557edb96bb0b876c8da506260896": {
+    "agent_cpu_s": 62.38,
+    "agent_ms": 357000.0,
+    "agent_rss_max": 2774290432,
+    "cache": 1284224,
+    "cost": 0.3031,
+    "input": 1328336,
+    "output": 8648,
+    "phases": [
+      {
+        "end": 1796540914718.508,
+        "name": "environment_setup",
+        "start": 1796540892207.268
+      },
+      {
+        "end": 1796541112134.42,
+        "name": "agent_setup",
+        "start": 1796540914718.957
+      },
+      {
+        "end": 1796541469114.465,
+        "name": "agent_execution",
+        "start": 1796541112162.3298
+      },
+      {
+        "end": 1796541893435.39,
+        "name": "verifier",
+        "start": 1796541492259.4521
+      }
+    ],
+    "provider_calls": 47,
+    "provider_errors": 0,
+    "provider_ms": 289091,
+    "provider_timed": 47,
+    "reward": 1.0,
+    "run_ms": 1006200.0,
+    "seconds_sampled": 347.6,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T07:08:07.261951Z",
+    "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
+    "tool_calls": 47,
+    "tool_errors": 1,
+    "tool_ms": 11783.0,
+    "tools": {
+      "done": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 217.0,
+        "timed": 2
+      },
+      "edit_file": {
+        "calls": 13,
+        "errors": 0,
+        "ms": 530.0,
+        "timed": 13
+      },
+      "fetch_turn": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 22.0,
+        "timed": 1
+      },
+      "introspect": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 16.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 64.0,
+        "timed": 2
+      },
+      "read_file": {
+        "calls": 6,
+        "errors": 0,
+        "ms": 90.0,
+        "timed": 6
+      },
+      "shell": {
+        "calls": 8,
+        "errors": 1,
+        "ms": 10391.0,
+        "timed": 8
+      },
+      "split": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 51.0,
+        "timed": 2
+      },
+      "task": {
+        "calls": 9,
+        "errors": 0,
+        "ms": 282.0,
+        "timed": 9
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 6.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 114.0,
+        "timed": 2
+      }
+    }
+  },
   "ae4093cf8dcde9a36ad95ee4be6253ed397d5f545f761b9186e242e0cdd38a22": {
     "agent_cpu_s": 6.77,
     "agent_ms": 368200.0,
@@ -10291,6 +12639,100 @@
       }
     }
   },
+  "ba5820066d3522755bbb417b24f8261b9d271db891bfe77701ee7106ebc3229e": {
+    "agent_cpu_s": 94.66,
+    "agent_ms": 548100.0,
+    "agent_rss_max": 2362970112,
+    "cache": 815872,
+    "cost": 0.2317,
+    "input": 836426,
+    "output": 10902,
+    "phases": [
+      {
+        "end": 1796533049993.5132,
+        "name": "environment_setup",
+        "start": 1796533002812.227
+      },
+      {
+        "end": 1796533371859.165,
+        "name": "agent_setup",
+        "start": 1796533049994.121
+      },
+      {
+        "end": 1796533919986.413,
+        "name": "agent_execution",
+        "start": 1796533371862.275
+      },
+      {
+        "end": 1796534499463.902,
+        "name": "verifier",
+        "start": 1796534076360.8179
+      }
+    ],
+    "provider_calls": 30,
+    "provider_errors": 0,
+    "provider_ms": 314916,
+    "provider_timed": 30,
+    "reward": 1.0,
+    "run_ms": 1498700.0,
+    "seconds_sampled": 544.0,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T04:56:40.786805Z",
+    "task_checksum": "8a91e238d66f0501111e190ca64f7da683f2082b9ebf67111d9e814bdd5f6cd9",
+    "tool_calls": 30,
+    "tool_errors": 2,
+    "tool_ms": 153207.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 353.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 6,
+        "errors": 0,
+        "ms": 606.0,
+        "timed": 6
+      },
+      "plan": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 164.0,
+        "timed": 2
+      },
+      "read_file": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 100.0,
+        "timed": 3
+      },
+      "shell": {
+        "calls": 12,
+        "errors": 2,
+        "ms": 151341.0,
+        "timed": 12
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 195.0,
+        "timed": 2
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 15.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 433.0,
+        "timed": 3
+      }
+    }
+  },
   "ba66582d29a3715f04f43f54bf6dfd169751d6a370db8434f2a5d2357b03be0a": {
     "agent_cpu_s": 27.22,
     "agent_ms": 480000.0,
@@ -10474,6 +12916,218 @@
         "errors": 0,
         "ms": 20.0,
         "timed": 7
+      }
+    }
+  },
+  "bd0380c328d980de235cfe3dd4ee97df74cd59ec5a33685322b38fba8568fb60": {
+    "agent_cpu_s": 263.74,
+    "agent_ms": 1799100.0,
+    "agent_rss_max": 3269541888,
+    "cache": 2321280,
+    "cost": 0.5901,
+    "input": 2398575,
+    "output": 20334,
+    "phases": [
+      {
+        "end": 1796517782115.8198,
+        "name": "environment_setup",
+        "start": 1796517656948.646
+      },
+      {
+        "end": 1796517970504.54,
+        "name": "agent_setup",
+        "start": 1796517782117.6218
+      },
+      {
+        "end": 1796519769567.7021,
+        "name": "agent_execution",
+        "start": 1796517970507.3162
+      },
+      {
+        "end": 1796520239047.23,
+        "name": "verifier",
+        "start": 1796519801299.149
+      }
+    ],
+    "provider_calls": 82,
+    "provider_errors": 0,
+    "provider_ms": 648612,
+    "provider_timed": 82,
+    "reward": 0.0,
+    "run_ms": 2582300.0,
+    "seconds_sampled": 1787.5,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T00:40:56.739878Z",
+    "task_checksum": "6a29a9f05f3717dbdf5b8631f0d7e337e940370f7debabf9babffbb3fe20ee59",
+    "tool_calls": 82,
+    "tool_errors": 2,
+    "tool_ms": 942588.0,
+    "tools": {
+      "done": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 708.0,
+        "timed": 2
+      },
+      "edit_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 110.0,
+        "timed": 2
+      },
+      "eval": {
+        "calls": 8,
+        "errors": 0,
+        "ms": 23623.0,
+        "timed": 8
+      },
+      "fetch_turn": {
+        "calls": 6,
+        "errors": 0,
+        "ms": 154.0,
+        "timed": 6
+      },
+      "introspect": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 37.0,
+        "timed": 1
+      },
+      "jobs": {
+        "calls": 16,
+        "errors": 0,
+        "ms": 861362.0,
+        "timed": 16
+      },
+      "plan": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 257.0,
+        "timed": 3
+      },
+      "read_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 70.0,
+        "timed": 2
+      },
+      "run_check": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 48.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 24,
+        "errors": 2,
+        "ms": 55234.0,
+        "timed": 24
+      },
+      "task": {
+        "calls": 9,
+        "errors": 0,
+        "ms": 424.0,
+        "timed": 9
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 13.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 7,
+        "errors": 0,
+        "ms": 548.0,
+        "timed": 7
+      }
+    }
+  },
+  "be3a55f5e7d9855b52c3222c0e3cb96e9a7b6f5614e7949b1e67985fb2c6a826": {
+    "agent_cpu_s": 51.05,
+    "agent_ms": 287700.0,
+    "agent_rss_max": 2225967104,
+    "cache": 698240,
+    "cost": 0.165,
+    "input": 723236,
+    "output": 4521,
+    "phases": [
+      {
+        "end": 1796560412214.5269,
+        "name": "environment_setup",
+        "start": 1796560361914.1282
+      },
+      {
+        "end": 1796560616459.0608,
+        "name": "agent_setup",
+        "start": 1796560412230.799
+      },
+      {
+        "end": 1796560904152.621,
+        "name": "agent_execution",
+        "start": 1796560616462.056
+      },
+      {
+        "end": 1796561620088.846,
+        "name": "verifier",
+        "start": 1796560970869.8809
+      }
+    ],
+    "provider_calls": 29,
+    "provider_errors": 0,
+    "provider_ms": 180910,
+    "provider_timed": 29,
+    "reward": 1.0,
+    "run_ms": 1259800.0,
+    "seconds_sampled": 277.7,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T12:32:40.267624Z",
+    "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
+    "tool_calls": 29,
+    "tool_errors": 2,
+    "tool_ms": 33859.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 97.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 10,
+        "errors": 0,
+        "ms": 447.0,
+        "timed": 10
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 16.0,
+        "timed": 1
+      },
+      "read_file": {
+        "calls": 8,
+        "errors": 0,
+        "ms": 81.0,
+        "timed": 8
+      },
+      "shell": {
+        "calls": 6,
+        "errors": 2,
+        "ms": 33063.0,
+        "timed": 6
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 144.0,
+        "timed": 2
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 11.0,
+        "timed": 1
       }
     }
   },
@@ -11211,6 +13865,282 @@
       }
     }
   },
+  "cee8f390b2475fb7a0361e2999776ad3e7bc2062b0b15c48d0d214a35cb3eb3b": {
+    "agent_cpu_s": 76.21,
+    "agent_ms": 463400.0,
+    "agent_rss_max": 2295496704,
+    "cache": 812800,
+    "cost": 0.3038,
+    "input": 858132,
+    "output": 13185,
+    "phases": [
+      {
+        "end": 1796511466398.8071,
+        "name": "environment_setup",
+        "start": 1796511449404.0488
+      },
+      {
+        "end": 1796511905197.31,
+        "name": "agent_setup",
+        "start": 1796511466399.2468
+      },
+      {
+        "end": 1796512368608.799,
+        "name": "agent_execution",
+        "start": 1796511905232.377
+      },
+      {
+        "end": 1796512535944.705,
+        "name": "verifier",
+        "start": 1796512389496.5972
+      }
+    ],
+    "provider_calls": 28,
+    "provider_errors": 0,
+    "provider_ms": 342725,
+    "provider_timed": 28,
+    "reward": 1.0,
+    "run_ms": 1089100.0,
+    "seconds_sampled": 452.9,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-05T22:57:26.868668Z",
+    "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
+    "tool_calls": 28,
+    "tool_errors": 2,
+    "tool_ms": 38637.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 139.0,
+        "timed": 1
+      },
+      "edit_clojure": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 284.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 675.0,
+        "timed": 2
+      },
+      "eval": {
+        "calls": 7,
+        "errors": 1,
+        "ms": 15647.0,
+        "timed": 7
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 88.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 8,
+        "errors": 1,
+        "ms": 20230.0,
+        "timed": 8
+      },
+      "skill": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 336.0,
+        "timed": 2
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 202.0,
+        "timed": 2
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 19.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 1017.0,
+        "timed": 3
+      }
+    }
+  },
+  "cf09bfab5a467cbea394efa5d0ef8b2ad64de42b75f8708b0ea57e1f9f57653f": {
+    "agent_cpu_s": 81.81,
+    "agent_ms": 666500.0,
+    "agent_rss_max": 2124595200,
+    "cache": 486016,
+    "cost": 0.3425,
+    "input": 532850,
+    "output": 20021,
+    "phases": [
+      {
+        "end": 1796528117281.409,
+        "name": "environment_setup",
+        "start": 1796528078530.666
+      },
+      {
+        "end": 1796528196994.549,
+        "name": "agent_setup",
+        "start": 1796528117284.338
+      },
+      {
+        "end": 1796528863539.719,
+        "name": "agent_execution",
+        "start": 1796528197059.997
+      },
+      {
+        "end": 1796529202086.138,
+        "name": "verifier",
+        "start": 1796528897849.607
+      }
+    ],
+    "provider_calls": 19,
+    "provider_errors": 0,
+    "provider_ms": 453649,
+    "provider_timed": 19,
+    "reward": 1.0,
+    "run_ms": 1126100.0,
+    "seconds_sampled": 657.7,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T03:34:35.955814Z",
+    "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
+    "tool_calls": 19,
+    "tool_errors": 3,
+    "tool_ms": 143560.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 209.0,
+        "timed": 1
+      },
+      "eval": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 13881.0,
+        "timed": 3
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 73.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 10,
+        "errors": 3,
+        "ms": 128642.0,
+        "timed": 10
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 221.0,
+        "timed": 2
+      },
+      "write_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 534.0,
+        "timed": 2
+      }
+    }
+  },
+  "d19e62b5f74259913ca88d5a65bf29c1a26ef05be5c44465dbf1fd79dbc58b1b": {
+    "agent_cpu_s": 57.67,
+    "agent_ms": 415200.0,
+    "agent_rss_max": 2145910784,
+    "cache": 644992,
+    "cost": 0.2613,
+    "input": 674354,
+    "output": 13804,
+    "phases": [
+      {
+        "end": 1796512711407.355,
+        "name": "environment_setup",
+        "start": 1796512670830.028
+      },
+      {
+        "end": 1796512970339.8782,
+        "name": "agent_setup",
+        "start": 1796512711412.28
+      },
+      {
+        "end": 1796513385570.415,
+        "name": "agent_execution",
+        "start": 1796512970344.261
+      },
+      {
+        "end": 1796513655494.377,
+        "name": "verifier",
+        "start": 1796513425619.695
+      }
+    ],
+    "provider_calls": 25,
+    "provider_errors": 0,
+    "provider_ms": 331099,
+    "provider_timed": 25,
+    "reward": 1.0,
+    "run_ms": 987000.0,
+    "seconds_sampled": 403.3,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-05T23:17:48.461865Z",
+    "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
+    "tool_calls": 25,
+    "tool_errors": 1,
+    "tool_ms": 6510.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 136.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 8,
+        "errors": 0,
+        "ms": 674.0,
+        "timed": 8
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 161.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 9,
+        "errors": 1,
+        "ms": 4664.0,
+        "timed": 9
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 191.0,
+        "timed": 2
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 341.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 343.0,
+        "timed": 3
+      }
+    }
+  },
   "d30b9dd1df6796323469002aef931f69e895065624f1206013b6ecd12645839d": {
     "agent_cpu_s": 17.37,
     "agent_ms": 870100.0,
@@ -11939,6 +14869,212 @@
       }
     }
   },
+  "dae3d4b72997e847cfb208306c17e7f0102e679afa6c39a742120c38b7c5b0d9": {
+    "agent_cpu_s": 33.27,
+    "agent_ms": 232000.0,
+    "agent_rss_max": 2134753280,
+    "cache": 751744,
+    "cost": 0.1667,
+    "input": 774812,
+    "output": 4542,
+    "phases": [
+      {
+        "end": 1796516847565.332,
+        "name": "environment_setup",
+        "start": 1796516810325.827
+      },
+      {
+        "end": 1796516919636.792,
+        "name": "agent_setup",
+        "start": 1796516847566.6658
+      },
+      {
+        "end": 1796517151688.346,
+        "name": "agent_execution",
+        "start": 1796516919639.342
+      },
+      {
+        "end": 1796517529086.6711,
+        "name": "verifier",
+        "start": 1796517169445.875
+      }
+    ],
+    "provider_calls": 32,
+    "provider_errors": 0,
+    "provider_ms": 165837,
+    "provider_timed": 31,
+    "reward": 1.0,
+    "run_ms": 720800.0,
+    "seconds_sampled": 229.4,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T00:26:48.335804Z",
+    "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
+    "tool_calls": 32,
+    "tool_errors": 2,
+    "tool_ms": 26497.0,
+    "tools": {
+      "__provider_error__": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 0.0,
+        "timed": 0
+      },
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 36.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 10,
+        "errors": 0,
+        "ms": 269.0,
+        "timed": 10
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 9.0,
+        "timed": 1
+      },
+      "read_file": {
+        "calls": 9,
+        "errors": 0,
+        "ms": 88.0,
+        "timed": 9
+      },
+      "shell": {
+        "calls": 7,
+        "errors": 2,
+        "ms": 26047.0,
+        "timed": 7
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 40.0,
+        "timed": 2
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 8.0,
+        "timed": 1
+      }
+    }
+  },
+  "dba81de493eb9630c3a0028069f76dbafac427ad7b257ad8edd91d0b48ba8082": {
+    "agent_cpu_s": 76.55,
+    "agent_ms": 479400.0,
+    "agent_rss_max": 2671247360,
+    "cache": 1106176,
+    "cost": 0.3479,
+    "input": 1151854,
+    "output": 14596,
+    "phases": [
+      {
+        "end": 1796529363872.7761,
+        "name": "environment_setup",
+        "start": 1796529342924.27
+      },
+      {
+        "end": 1796529680618.023,
+        "name": "agent_setup",
+        "start": 1796529363890.1812
+      },
+      {
+        "end": 1796530160007.115,
+        "name": "agent_execution",
+        "start": 1796529680621.073
+      },
+      {
+        "end": 1796530345010.357,
+        "name": "verifier",
+        "start": 1796530190416.552
+      }
+    ],
+    "provider_calls": 37,
+    "provider_errors": 0,
+    "provider_ms": 391078,
+    "provider_timed": 37,
+    "reward": 1.0,
+    "run_ms": 1005000.0,
+    "seconds_sampled": 469.9,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T03:55:39.998003Z",
+    "task_checksum": "fc86677e0832d3c5468bd787a904bfbd1a291cc07dda5515e12cb393a9952795",
+    "tool_calls": 37,
+    "tool_errors": 4,
+    "tool_ms": 29945.0,
+    "tools": {
+      "done": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 234.0,
+        "timed": 2
+      },
+      "edit_file": {
+        "calls": 9,
+        "errors": 0,
+        "ms": 578.0,
+        "timed": 9
+      },
+      "fetch_turn": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 20.0,
+        "timed": 1
+      },
+      "intervene": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 540.0,
+        "timed": 1
+      },
+      "introspect": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 42.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 183.0,
+        "timed": 1
+      },
+      "run_check": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 68.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 15,
+        "errors": 4,
+        "ms": 27548.0,
+        "timed": 15
+      },
+      "task": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 164.0,
+        "timed": 3
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 38.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 530.0,
+        "timed": 2
+      }
+    }
+  },
   "dbe7f5454f4faa67a0a7637c52b5e15ba5a158659af77e5016c48afab1a92a74": {
     "agent_cpu_s": 9.54,
     "agent_ms": 894900.0,
@@ -11988,6 +15124,100 @@
         "errors": 0,
         "ms": 4100.0,
         "timed": 26
+      }
+    }
+  },
+  "dd629c456f2f1de924ec56fbee3e0749691a026d4add72249fd17312f2f6da65": {
+    "agent_cpu_s": 97.77,
+    "agent_ms": 566600.0,
+    "agent_rss_max": 2546429952,
+    "cache": 978304,
+    "cost": 0.3457,
+    "input": 1017580,
+    "output": 16935,
+    "phases": [
+      {
+        "end": 1796555887629.164,
+        "name": "environment_setup",
+        "start": 1796555857964.018
+      },
+      {
+        "end": 1796556205308.785,
+        "name": "agent_setup",
+        "start": 1796555887629.6958
+      },
+      {
+        "end": 1796556771952.941,
+        "name": "agent_execution",
+        "start": 1796556205364.275
+      },
+      {
+        "end": 1796556969004.529,
+        "name": "verifier",
+        "start": 1796556802181.7168
+      }
+    ],
+    "provider_calls": 34,
+    "provider_errors": 0,
+    "provider_ms": 468273,
+    "provider_timed": 34,
+    "reward": 1.0,
+    "run_ms": 1113000.0,
+    "seconds_sampled": 558.2,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T11:17:35.987591Z",
+    "task_checksum": "05efafbda6b7aabe3195a492c6b24e3b345bb7ae822b9ea63c2ee6138606195d",
+    "tool_calls": 34,
+    "tool_errors": 2,
+    "tool_ms": 8814.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 98.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 14,
+        "errors": 0,
+        "ms": 1277.0,
+        "timed": 14
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 14.0,
+        "timed": 1
+      },
+      "run_check": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 34.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 11,
+        "errors": 2,
+        "ms": 7184.0,
+        "timed": 11
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 72.0,
+        "timed": 2
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 8.0,
+        "timed": 1
+      },
+      "write_file": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 127.0,
+        "timed": 3
       }
     }
   },
@@ -12335,6 +15565,106 @@
       }
     }
   },
+  "e39a688244405ad5dcada92a9f7e11353d6496a6db958b7d29a146da73a394da": {
+    "agent_cpu_s": 1178.11,
+    "agent_ms": 1177800.0,
+    "agent_rss_max": 2706190336,
+    "cache": 205952,
+    "cost": 0.0974,
+    "input": 234584,
+    "output": 1951,
+    "phases": [
+      {
+        "end": 1796531287629.508,
+        "name": "environment_setup",
+        "start": 1796531275760.479
+      },
+      {
+        "end": 1796531459244.541,
+        "name": "agent_setup",
+        "start": 1796531287629.801
+      },
+      {
+        "end": 1796532637076.761,
+        "name": "agent_execution",
+        "start": 1796531459246.408
+      },
+      {
+        "end": 1796532932085.45,
+        "name": "verifier",
+        "start": 1796532676099.195
+      }
+    ],
+    "provider_calls": 13,
+    "provider_errors": 0,
+    "provider_ms": 69517,
+    "provider_timed": 13,
+    "reward": 0.0,
+    "run_ms": 1656800.0,
+    "seconds_sampled": 1165.5,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T04:27:55.319995Z",
+    "task_checksum": "d50b6945a8f6ceb91c161002c29146c7b85e4edbc9b9b565497b0d793910f26a",
+    "tool_calls": 13,
+    "tool_errors": 0,
+    "tool_ms": 10138.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 231.0,
+        "timed": 1
+      },
+      "eval": {
+        "calls": 5,
+        "errors": 0,
+        "ms": 9385.0,
+        "timed": 5
+      },
+      "fetch_turn": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 67.0,
+        "timed": 1
+      },
+      "intervene": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 143.0,
+        "timed": 1
+      },
+      "introspect": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 93.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 34.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 121.0,
+        "timed": 1
+      },
+      "task": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 50.0,
+        "timed": 1
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 14.0,
+        "timed": 1
+      }
+    }
+  },
   "e4384c6cbf0e970174f453e49bdbb8dc5ba78ab91fd4ce1ea6690b52f0d1784e": {
     "agent_cpu_s": 3.52,
     "agent_ms": 554700.0,
@@ -12448,6 +15778,100 @@
         "errors": 0,
         "ms": 100510.0,
         "timed": 23
+      }
+    }
+  },
+  "e5608069191b8018e873a3ae95a3deb4bd244045d9f90ce194e305eeeb909643": {
+    "agent_cpu_s": 87.82,
+    "agent_ms": 364700.0,
+    "agent_rss_max": 2982080512,
+    "cache": 810368,
+    "cost": 0.1782,
+    "input": 836616,
+    "output": 4462,
+    "phases": [
+      {
+        "end": 1796534638157.304,
+        "name": "environment_setup",
+        "start": 1796534612894.174
+      },
+      {
+        "end": 1796535009143.116,
+        "name": "agent_setup",
+        "start": 1796534638159.1948
+      },
+      {
+        "end": 1796535373890.1729,
+        "name": "agent_execution",
+        "start": 1796535009151.3901
+      },
+      {
+        "end": 1796536221031.242,
+        "name": "verifier",
+        "start": 1796535469636.507
+      }
+    ],
+    "provider_calls": 34,
+    "provider_errors": 0,
+    "provider_ms": 193405,
+    "provider_timed": 33,
+    "reward": 1.0,
+    "run_ms": 1610900.0,
+    "seconds_sampled": 352.3,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T05:23:30.143353Z",
+    "task_checksum": "3c241856fb1ff35a308abe96c8e5239cae6319d16afce1be0a258f96b14e03bd",
+    "tool_calls": 34,
+    "tool_errors": 1,
+    "tool_ms": 56231.0,
+    "tools": {
+      "__provider_error__": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 0.0,
+        "timed": 0
+      },
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 243.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 11,
+        "errors": 0,
+        "ms": 1076.0,
+        "timed": 11
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 54.0,
+        "timed": 1
+      },
+      "read_file": {
+        "calls": 9,
+        "errors": 0,
+        "ms": 655.0,
+        "timed": 9
+      },
+      "shell": {
+        "calls": 8,
+        "errors": 1,
+        "ms": 53903.0,
+        "timed": 8
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 288.0,
+        "timed": 2
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 12.0,
+        "timed": 1
       }
     }
   },
@@ -12576,6 +16000,100 @@
         "errors": 0,
         "ms": 300.0,
         "timed": 4
+      }
+    }
+  },
+  "e900e98a278314aadf10f20d9c35d7691cbda8808659932fb94f86c693261fc5": {
+    "agent_cpu_s": 247.26,
+    "agent_ms": 628100.0,
+    "agent_rss_max": 2740502528,
+    "cache": 1168768,
+    "cost": 0.315,
+    "input": 1224298,
+    "output": 8703,
+    "phases": [
+      {
+        "end": 1796522439956.466,
+        "name": "environment_setup",
+        "start": 1796522410251.6511
+      },
+      {
+        "end": 1796522827213.398,
+        "name": "agent_setup",
+        "start": 1796522439959.517
+      },
+      {
+        "end": 1796523455394.356,
+        "name": "agent_execution",
+        "start": 1796522827296.531
+      },
+      {
+        "end": 1796524049662.863,
+        "name": "verifier",
+        "start": 1796523508727.962
+      }
+    ],
+    "provider_calls": 49,
+    "provider_errors": 0,
+    "provider_ms": 308616,
+    "provider_timed": 49,
+    "reward": 1.0,
+    "run_ms": 1644900.0,
+    "seconds_sampled": 606.0,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T02:00:04.714056Z",
+    "task_checksum": "47c722f203920bc2cf1d6f0456c85069e9837d2f413699eb0bba7a8a1f5a5fbf",
+    "tool_calls": 49,
+    "tool_errors": 0,
+    "tool_ms": 37837.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 473.0,
+        "timed": 1
+      },
+      "edit_file": {
+        "calls": 9,
+        "errors": 0,
+        "ms": 1251.0,
+        "timed": 9
+      },
+      "plan": {
+        "calls": 3,
+        "errors": 0,
+        "ms": 349.0,
+        "timed": 3
+      },
+      "read_file": {
+        "calls": 11,
+        "errors": 0,
+        "ms": 3225.0,
+        "timed": 11
+      },
+      "run_check": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 60.0,
+        "timed": 1
+      },
+      "shell": {
+        "calls": 13,
+        "errors": 0,
+        "ms": 28568.0,
+        "timed": 13
+      },
+      "task": {
+        "calls": 9,
+        "errors": 0,
+        "ms": 3146.0,
+        "timed": 9
+      },
+      "write_file": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 765.0,
+        "timed": 2
       }
     }
   },
@@ -13030,6 +16548,100 @@
         "errors": 1,
         "ms": 27500.0,
         "timed": 31
+      }
+    }
+  },
+  "ef8f111c98337dd94fae19c65ab11bc42f86590bbd7db87f0a344200083bf7f6": {
+    "agent_cpu_s": 92.84,
+    "agent_ms": 888500.0,
+    "agent_rss_max": 2236375040,
+    "cache": 619264,
+    "cost": 0.3318,
+    "input": 653865,
+    "output": 20065,
+    "phases": [
+      {
+        "end": 1796546460666.475,
+        "name": "environment_setup",
+        "start": 1796546440032.4211
+      },
+      {
+        "end": 1796546812169.525,
+        "name": "agent_setup",
+        "start": 1796546460667.6062
+      },
+      {
+        "end": 1796547700725.832,
+        "name": "agent_execution",
+        "start": 1796546812191.064
+      },
+      {
+        "end": 1796547980459.9421,
+        "name": "verifier",
+        "start": 1796547731861.022
+      }
+    ],
+    "provider_calls": 24,
+    "provider_errors": 0,
+    "provider_ms": 485426,
+    "provider_timed": 24,
+    "reward": 1.0,
+    "run_ms": 1544200.0,
+    "seconds_sampled": 875.2,
+    "setup": "8b2fb7c238105edbeba85548868cc82f03faf0555ebfd378ed03cfb574623695",
+    "started_at": "2026-12-06T08:40:36.247876Z",
+    "task_checksum": "6a96c666bc1c5eebd0ed31002665e40b6d59dadcf7caee3a42e3fb02fdf58aba",
+    "tool_calls": 24,
+    "tool_errors": 1,
+    "tool_ms": 327258.0,
+    "tools": {
+      "done": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 157.0,
+        "timed": 1
+      },
+      "eval": {
+        "calls": 7,
+        "errors": 0,
+        "ms": 74550.0,
+        "timed": 7
+      },
+      "jobs": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 48.0,
+        "timed": 1
+      },
+      "plan": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 36.0,
+        "timed": 1
+      },
+      "read_file": {
+        "calls": 4,
+        "errors": 0,
+        "ms": 172.0,
+        "timed": 4
+      },
+      "shell": {
+        "calls": 7,
+        "errors": 1,
+        "ms": 252159.0,
+        "timed": 7
+      },
+      "task": {
+        "calls": 2,
+        "errors": 0,
+        "ms": 122.0,
+        "timed": 2
+      },
+      "thesis": {
+        "calls": 1,
+        "errors": 0,
+        "ms": 14.0,
+        "timed": 1
       }
     }
   },
