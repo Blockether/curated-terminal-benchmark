@@ -1,0 +1,211 @@
+{
+  "round": "samizdat-retry-856fa47/r1",
+  "sealed_at": "2026-12-06T18:14:29Z",
+  "runs": [
+    {
+      "started_at": "2026-12-06T14:59:49Z",
+      "commit": "856fa4733fbaa9056e5f05070657b037c7f7e56f",
+      "dirty": false,
+      "pins": {
+        "python_toolkit": {
+          "cpython": "3.14.7+20260825",
+          "requirements_sha256": "35c9f83cb83b95faa101e05f24163d2b5a7300ff645261faab9f757309e382d5",
+          "setup_note_sha256": "151ac2d2977186178456ed690b2f827311001fd654d61f27634166f5ccb6757c",
+          "inventory_schema": 1
+        },
+        "kmet": "ab7340a72a0d5420a94053e874c9dde4a48763fd",
+        "samizdat": "b9a0ca0e9850e30b542614d89bab551423e4f7c3",
+        "jolt": "v0.8.32",
+        "wisp": "e6e20f05b2e4fb20f3defd93d62d6da89fbdd418",
+        "harbor": "0.24.0",
+        "harnesses": {
+          "codex": "0.172.0",
+          "opencode": "2.4.3",
+          "pi": "1.7.0",
+          "xi": "0.6.0"
+        },
+        "models": {
+          "openai": "openai/gpt-6.2-sol"
+        },
+        "effort": "medium",
+        "task_fixes": [
+          "bun-sourcemap-leak/instruction.md",
+          "html-js-filter/instruction.md",
+          "html-js-filter/tests/Dockerfile",
+          "html-js-filter/tests/test_outputs.py",
+          "interleaved-vigenere/environment/Dockerfile",
+          "interleaved-vigenere/instruction.md",
+          "interleaved-vigenere/task.toml",
+          "interleaved-vigenere/tests/Dockerfile",
+          "interleaved-vigenere/tests/data/english_bigrams.json",
+          "interleaved-vigenere/tests/data/english_unigrams.json",
+          "interleaved-vigenere/tests/data/sample_ciphertext.txt",
+          "interleaved-vigenere/tests/data/sample_plaintext.txt",
+          "interleaved-vigenere/tests/data/words.txt",
+          "interleaved-vigenere/tests/test.sh",
+          "kv-live-surgery/instruction.md",
+          "kv-live-surgery/tests/test.sh",
+          "kv-live-surgery/tests/test_score.py",
+          "music-harmony/instruction.md",
+          "music-harmony/task.toml",
+          "music-harmony/tests/verify_harmony.py",
+          "mvcc-lsm-compaction/instruction.md",
+          "payments-pipeline-fix/instruction.md",
+          "photonic-waveguide-routing/instruction.md",
+          "photonic-waveguide-routing/tests/test.sh",
+          "react-lead-form/instruction.md",
+          "react-lead-form/tests/test_outputs.mjs",
+          "session-window-debug/instruction.md",
+          "vf2-speedup-networkx/instruction.md",
+          "vf2-speedup-networkx/tests/test.sh",
+          "vf2-speedup-networkx/tests/test_outputs.py",
+          "wal-recovery-ordering/instruction.md",
+          "wal-recovery-ordering/tests/_hidden_outputs.py"
+        ]
+      },
+      "artifacts": {
+        "cpython-3.14.7+20260825-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz": "7f0b801b0ba2c74531cd2e66ee898569cdf1f323a24383576f2a6761001e01f1",
+        "ctb-python-3.14.7-arm64-35c9f83cb83b.tar.gz": "a7bdcecf1730a7725c6939565c78e8ff46605c8c19b113795d3d00416924894d",
+        "dirge-45377633-tools-v4-x86_64-unknown-linux-musl.tar.gz": "31d1b8e1e6f62d64b8f45b3b75093444e9e7da4adaf34808abab1783129f30ef",
+        "dirge-45377633-usage-v3-x86_64-unknown-linux-musl.tar.gz": "7942a1cb39fd3250d287bfc2d59f3dc8db83ff0429438adb9358a81a63f2d8ee",
+        "kmet-ab7340a7-linux-aarch64.tar.gz": "b5bfa8c6aa5fb41d766d8d312ea944e7fca7d583587cceb85d44360db083958c",
+        "samizdat-b9a0ca0e-aarch64-linux.tar.gz": "e745078db4ef513085b5e592fa20134aee8b6678045c5527eca5339136f639e7",
+        "wisp-13e25529-18f3f123.tar.gz": "33e17d0ff0c4afd62758e271b0a1b359b9c44f5adb5c108038070faf4f5bce73",
+        "wisp-9cddabcd-18f3f123.tar.gz": "a2e27bc72b113373df0f042f41a44ffae5520909fdb79639f1cbc1ed390b4fdd",
+        "wisp-e0d468f7-18f3f123.tar.gz": "8aa0e1b3cdb8f983dbaa7e434f913edfd7893358e8665ddcb0a212cd2b0078db",
+        "wisp-e6e20f05-0099ea04.tar.gz": "6c52a3c57bf6fd6224c5bd77806d97ee7dded6cd6fbcc15cf1c1a41fd4b2dd8a",
+        "xi-0.6.0-0d8f4020.tar.gz": "652ff4ef565c54c70da9327b21e00675210f01999c74b2aa2e06e8c4fbe09265",
+        "xi-0.6.0-f072211f.tar.gz": "94b70428f990fd679a00bc21d5d03a12c91a79f508a6771f264400be35402645"
+      },
+      "agents": "samizdat",
+      "models": "openai",
+      "tasks": "session-window-debug",
+      "parallel": 1,
+      "timeout_multiplier": 0.25,
+      "engine": {
+        "arch": "arm64",
+        "emulated": false
+      }
+    },
+    {
+      "started_at": "2026-12-06T15:07:55Z",
+      "commit": "856fa4733fbaa9056e5f05070657b037c7f7e56f",
+      "dirty": false,
+      "pins": {
+        "python_toolkit": {
+          "cpython": "3.14.7+20260825",
+          "requirements_sha256": "35c9f83cb83b95faa101e05f24163d2b5a7300ff645261faab9f757309e382d5",
+          "setup_note_sha256": "151ac2d2977186178456ed690b2f827311001fd654d61f27634166f5ccb6757c",
+          "inventory_schema": 1
+        },
+        "kmet": "ab7340a72a0d5420a94053e874c9dde4a48763fd",
+        "samizdat": "b9a0ca0e9850e30b542614d89bab551423e4f7c3",
+        "jolt": "v0.8.32",
+        "wisp": "e6e20f05b2e4fb20f3defd93d62d6da89fbdd418",
+        "harbor": "0.24.0",
+        "harnesses": {
+          "codex": "0.172.0",
+          "opencode": "2.4.3",
+          "pi": "1.7.0",
+          "xi": "0.6.0"
+        },
+        "models": {
+          "openai": "openai/gpt-6.2-sol"
+        },
+        "effort": "medium",
+        "task_fixes": [
+          "bun-sourcemap-leak/instruction.md",
+          "html-js-filter/instruction.md",
+          "html-js-filter/tests/Dockerfile",
+          "html-js-filter/tests/test_outputs.py",
+          "interleaved-vigenere/environment/Dockerfile",
+          "interleaved-vigenere/instruction.md",
+          "interleaved-vigenere/task.toml",
+          "interleaved-vigenere/tests/Dockerfile",
+          "interleaved-vigenere/tests/data/english_bigrams.json",
+          "interleaved-vigenere/tests/data/english_unigrams.json",
+          "interleaved-vigenere/tests/data/sample_ciphertext.txt",
+          "interleaved-vigenere/tests/data/sample_plaintext.txt",
+          "interleaved-vigenere/tests/data/words.txt",
+          "interleaved-vigenere/tests/test.sh",
+          "kv-live-surgery/instruction.md",
+          "kv-live-surgery/tests/test.sh",
+          "kv-live-surgery/tests/test_score.py",
+          "music-harmony/instruction.md",
+          "music-harmony/task.toml",
+          "music-harmony/tests/verify_harmony.py",
+          "mvcc-lsm-compaction/instruction.md",
+          "payments-pipeline-fix/instruction.md",
+          "photonic-waveguide-routing/instruction.md",
+          "photonic-waveguide-routing/tests/test.sh",
+          "react-lead-form/instruction.md",
+          "react-lead-form/tests/test_outputs.mjs",
+          "session-window-debug/instruction.md",
+          "vf2-speedup-networkx/instruction.md",
+          "vf2-speedup-networkx/tests/test.sh",
+          "vf2-speedup-networkx/tests/test_outputs.py",
+          "wal-recovery-ordering/instruction.md",
+          "wal-recovery-ordering/tests/_hidden_outputs.py"
+        ]
+      },
+      "artifacts": {
+        "cpython-3.14.7+20260825-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz": "7f0b801b0ba2c74531cd2e66ee898569cdf1f323a24383576f2a6761001e01f1",
+        "ctb-python-3.14.7-arm64-35c9f83cb83b.tar.gz": "a7bdcecf1730a7725c6939565c78e8ff46605c8c19b113795d3d00416924894d",
+        "dirge-45377633-tools-v4-x86_64-unknown-linux-musl.tar.gz": "31d1b8e1e6f62d64b8f45b3b75093444e9e7da4adaf34808abab1783129f30ef",
+        "dirge-45377633-usage-v3-x86_64-unknown-linux-musl.tar.gz": "7942a1cb39fd3250d287bfc2d59f3dc8db83ff0429438adb9358a81a63f2d8ee",
+        "kmet-ab7340a7-linux-aarch64.tar.gz": "b5bfa8c6aa5fb41d766d8d312ea944e7fca7d583587cceb85d44360db083958c",
+        "samizdat-b9a0ca0e-aarch64-linux.tar.gz": "e745078db4ef513085b5e592fa20134aee8b6678045c5527eca5339136f639e7",
+        "wisp-13e25529-18f3f123.tar.gz": "33e17d0ff0c4afd62758e271b0a1b359b9c44f5adb5c108038070faf4f5bce73",
+        "wisp-9cddabcd-18f3f123.tar.gz": "a2e27bc72b113373df0f042f41a44ffae5520909fdb79639f1cbc1ed390b4fdd",
+        "wisp-e0d468f7-18f3f123.tar.gz": "8aa0e1b3cdb8f983dbaa7e434f913edfd7893358e8665ddcb0a212cd2b0078db",
+        "wisp-e6e20f05-0099ea04.tar.gz": "6c52a3c57bf6fd6224c5bd77806d97ee7dded6cd6fbcc15cf1c1a41fd4b2dd8a",
+        "xi-0.6.0-0d8f4020.tar.gz": "652ff4ef565c54c70da9327b21e00675210f01999c74b2aa2e06e8c4fbe09265",
+        "xi-0.6.0-f072211f.tar.gz": "94b70428f990fd679a00bc21d5d03a12c91a79f508a6771f264400be35402645"
+      },
+      "agents": "samizdat",
+      "models": "openai",
+      "tasks": "kv-live-surgery",
+      "parallel": 1,
+      "timeout_multiplier": 0.25,
+      "engine": {
+        "arch": "arm64",
+        "emulated": false
+      }
+    }
+  ],
+  "rows": [
+    {
+      "agent": "samizdat",
+      "model": "openai/gpt-6.2-sol",
+      "task": "terminal-bench/kv-live-surgery",
+      "reward": 0.0,
+      "error": null,
+      "input": 1131845,
+      "cache": 1050240,
+      "output": 5521,
+      "agent_version": "b9a0ca0e",
+      "task_checksum": "c49b90a2e934e2ab3f12f6a2ce6c4f61632a2ef597b7b52ccec11b0094450d0a",
+      "started_at": "2026-12-06T15:07:57.858702Z",
+      "finished_at": "2026-12-06T15:17:11.732333Z",
+      "result": "jobs/samizdat-retry-856fa47/r1/samizdat__openai__kv-live-surgery/kv-live-surgery__2V6PVv8/result.json",
+      "result_sha256": "9714e71bc94f743fc1a15584eb17dffc35e082bb5145ad9011d88773e3ef1e42"
+    },
+    {
+      "agent": "samizdat",
+      "model": "openai/gpt-6.2-sol",
+      "task": "terminal-bench/session-window-debug",
+      "reward": 1.0,
+      "error": null,
+      "input": 1245368,
+      "cache": 1188352,
+      "output": 6462,
+      "agent_version": "b9a0ca0e",
+      "task_checksum": "e0991d99aea9a000b82c6636c176edb49616077f676af8d64e6860c102b243ad",
+      "started_at": "2026-12-06T14:59:51.608098Z",
+      "finished_at": "2026-12-06T15:06:26.311754Z",
+      "result": "jobs/samizdat-retry-856fa47/r1/samizdat__openai__session-window-debug/session-window-debug__8cqneB8/result.json",
+      "result_sha256": "4dce816eccd3818664a950fa1935369779effac2dd921632c729c19c2732c59f"
+    }
+  ],
+  "digest": "d332ec1ddfaa29fca9e8e03a9e53bdebee99126b8b22aa9c0b3f6e0f8af46f7e"
+}
