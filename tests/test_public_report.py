@@ -195,6 +195,22 @@ class PublicReportTests(unittest.TestCase):
         ):
             p.render(self.data, bad)
 
+    def test_agent_tables_show_the_peak_ram_and_cpu_of_each_agent(self):
+        self.metrics["c" * 64].update(
+            agent_rss_max=3 * 2**30, agent_cpu_s=90.0, seconds_sampled=600.0
+        )
+        agents = p.render(self.data, self.metrics).decode().split('id="agents"')[1]
+        for agent in p.SELECTION:
+            row = re.search(rf">{agent}</a></th>(.*?)</tr>", agents).group(1)
+            # Peak RAM, its maximum, 12 trials of 90 CPU seconds per round, 90 s / 600 s cores.
+            self.assertIn(">3.0 GiB</td>", row)
+            self.assertIn(">18 min 00 s ± 0 ms</td>", row)
+            self.assertIn(">0.15</td>", row)
+        bad = copy.deepcopy(self.metrics)
+        bad["c" * 64]["agent_rss_max"] = None
+        with self.assertRaisesRegex(p.MissingMetrics, "agent_rss_max"):
+            p.render(self.data, bad)
+
     def test_unknown_or_secret_values_fail(self):
         changes = [
             ("agent", "SECRET-canary"),

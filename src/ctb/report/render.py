@@ -135,6 +135,56 @@ def percent(part: int | None, whole: int) -> str | None:
     return "<1%" if 0 < part / whole < 0.01 else f"{100 * part / whole:.0f}%"
 
 
+def memory(size: float | None) -> str | None:
+    """A size in bytes for a person: 224 MiB or 2.4 GiB."""
+    if size is None:
+        return None
+    return f"{size / 2**30:.1f} GiB" if size >= 2**30 else f"{size / 2**20:,.0f} MiB"
+
+
+def resource(trial: dict, key: str) -> float | None:
+    """A sampled RAM or CPU value of the agent processes of a trial; None without samples."""
+    return (trial["harbor"].get("resources") or {}).get(key)
+
+
+def cpu_ms(trial: dict) -> float | None:
+    """The CPU time of the agent processes in milliseconds."""
+    cpu = resource(trial, "agent_cpu_s")
+    return None if cpu is None else cpu * 1000
+
+
+def cores(trials: list[dict]) -> float | None:
+    """CPU seconds of the agent processes over their sampled seconds: the mean number of busy cores."""
+    pairs = [
+        (resource(t, "agent_cpu_s"), resource(t, "seconds_sampled"))
+        for t in trials
+        if resource(t, "agent_cpu_s") is not None and resource(t, "seconds_sampled")
+    ]
+    span = sum(s for _, s in pairs)
+    return sum(c for c, _ in pairs) / span if span else None
+
+
+def ram_tds(group: list[dict]) -> str:
+    """The median and the largest peak RAM of the agent processes over the trials."""
+    peaks = [p for t in group if (p := resource(t, "agent_rss_max")) is not None]
+    median = statistics.median(peaks) if peaks else None
+    return td(memory(median), -1 if median is None else median) + td(
+        memory(max(peaks)) if peaks else None, max(peaks) if peaks else -1
+    )
+
+
+RESOURCE_HINT = (
+    '<p class="hint wide">Peak RAM: the largest total resident memory of the agent processes '
+    "in a trial. Memory that processes share counts once for each process. Tool commands are not "
+    "included. CPU cores: the CPU time of the agent processes divided by the sampled time.</p>"
+)
+
+
+def cores_td(group: list[dict]) -> str:
+    used = cores(group)
+    return td(None if used is None else f"{used:.2f}", -1 if used is None else used)
+
+
 def stamp(iso: str | None) -> str | None:
     """An ISO time as 2026-10-16 10:00 UTC."""
     if not iso:
@@ -561,9 +611,15 @@ def agent_view(trials: list[dict], prefix: str = "") -> str:
         th("Tool calls"),
         th("Tool errors"),
         th("Error rate"),
+        th("Median peak RAM"),
+        th("Max peak RAM"),
+        th("CPU time"),
+        th("CPU cores"),
     ]
-    general = agent_charts(trials) + table(
-        head, agent_rows(trials), cls="sortable", empty="No trials were found."
+    general = (
+        agent_charts(trials)
+        + table(head, agent_rows(trials), cls="sortable", empty="No trials were found.")
+        + RESOURCE_HINT
     )
     return normal_tabs(general, normalized_view(trials), prefix)
 
@@ -693,6 +749,10 @@ def mean_view(trials: list[dict], prefix: str = "") -> str:
         th("Tool calls per round"),
         th("Tool errors per round"),
         th("Error rate"),
+        th("Median peak RAM"),
+        th("Max peak RAM"),
+        th("CPU time per round"),
+        th("CPU cores"),
     ]
     rows = []
     for agent in agents:
@@ -724,6 +784,9 @@ def mean_view(trials: list[dict], prefix: str = "") -> str:
                 percent(tool_errors, marked_calls),
                 tool_errors / marked_calls if tool_errors is not None and marked_calls else -1,
             )
+            + ram_tds(group)
+            + spread_td(per_round(group, cpu_ms), duration)
+            + cores_td(group)
             + "</tr>"
         )
     task_rows = []
@@ -740,6 +803,7 @@ def mean_view(trials: list[dict], prefix: str = "") -> str:
     general = (
         agent_charts(trials, rounds=True)
         + table(head, rows, cls="sortable", empty="No trials were found.")
+        + RESOURCE_HINT
         + '<h3 class="view-heading">Passes per task</h3>'
         + table(
             [th("Task", "text"), *(th(agent) for agent in agents)],
@@ -901,6 +965,7 @@ def agent_rows(trials: list[dict]) -> list[str]:
         tool_calls = sum(t["summary"]["tool_calls"] for t in group)
         tool_errors, marked_calls = marked_errors(group)
         timed_calls = sum(t["summary"].get("provider_timed", 0) for t in group)
+        cpus = [c for t in group if (c := cpu_ms(t)) is not None]
         rows.append(
             "<tr>"
             f'<th scope="row" data-v="{esc(agent)}"><a href="?agent={esc(agent)}#trials">'
@@ -937,6 +1002,9 @@ def agent_rows(trials: list[dict]) -> list[str]:
                 percent(tool_errors, marked_calls),
                 tool_errors / marked_calls if tool_errors is not None and marked_calls else -1,
             )
+            + ram_tds(group)
+            + td(duration(sum(cpus)) if cpus else None, sum(cpus) if cpus else -1)
+            + cores_td(group)
             + "</tr>"
         )
     return rows
@@ -1049,6 +1117,8 @@ def pair_rows(trials: list[dict]) -> list[str]:
             + spread(lambda t: t["summary"]["provider_ms"], duration)
             + spread(lambda t: t["summary"]["tool_calls"], count)
             + spread(lambda t: t["summary"]["tool_errors"], count)
+            + spread(lambda t: resource(t, "agent_rss_max"), memory)
+            + spread(cpu_ms, duration)
             + spread(lambda t: t["reward"], lambda v: f"{v:.2f}")
             + f'<td class="mono" data-v="{esc(", ".join(models))}">'
             f"{esc(', '.join(short_model(m) for m in models)) or NONE}</td>"
@@ -1070,6 +1140,8 @@ def trials_block(trials: list[dict], kind: str, prefix: str) -> str:
             th("Recorded call time"),
             th("Tool calls"),
             th("Tool errors"),
+            th("Peak RAM"),
+            th("CPU time"),
             th("Reward"),
             th("Model", "text"),
         ]
@@ -1090,6 +1162,8 @@ def trials_block(trials: list[dict], kind: str, prefix: str) -> str:
         th("Recorded call time"),
         th("Tool calls"),
         th("Tool errors"),
+        th("Peak RAM"),
+        th("CPU time"),
         th("Reward"),
         th("Agent time"),
         th("Model", "text"),
@@ -1126,6 +1200,8 @@ def trial_rows(trials: list[dict]) -> list[str]:
                 -1 if s["tool_errors"] is None else s["tool_errors"],
                 cls="num bad" if s["tool_errors"] else "num",
             )
+            + td(memory(peak := resource(t, "agent_rss_max")), -1 if peak is None else peak)
+            + td(duration(cpu := cpu_ms(t)), -1 if cpu is None else cpu)
             + td(
                 None if t["reward"] is None else f"{t['reward']:g}",
                 -1 if t["reward"] is None else t["reward"],
@@ -1628,6 +1704,12 @@ def trial_page(trial: dict) -> str:
                 f"{duration(s['tool_ms'])} in tools" if s["tool_ms"] is not None else None,
             ),
             ("Tool errors", number(s["tool_errors"]), percent(s["tool_errors"], s["tool_calls"])),
+            ("Peak RAM", memory(resource(trial, "agent_rss_max")), "agent processes"),
+            (
+                "CPU time",
+                duration(cpu_ms(trial)),
+                None if (used := cores([trial])) is None else f"{used:.2f} cores on average",
+            ),
         ]
     )
     commands = (

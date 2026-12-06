@@ -438,8 +438,10 @@ METRIC_NUMBERS = (
     "input",
     "cache",
     "output",
+    *(RESOURCES := ("agent_rss_max", "agent_cpu_s", "seconds_sampled")),
 )
 COUNTS = {
+    "agent_rss_max",
     "provider_calls",
     "provider_timed",
     "tool_calls",
@@ -573,6 +575,7 @@ def collect_metrics(root):
                 "started_at": trial["started_at"],
                 "reward": trial["reward"],
                 **dict(zip(("input", "cache", "output"), layout.usage(trial))),
+                **{k: trial["harbor"]["resources"].get(k) for k in RESOURCES},
             }
     return validate_metrics(metrics, data)
 
@@ -613,7 +616,10 @@ def public_trials(data, metrics):
                 "events": [],
                 "verification": [],
                 "phases": m["phases"],
-                "harbor": {k: m[k] for k in ("input", "cache", "output")},
+                "harbor": {
+                    **{k: m[k] for k in ("input", "cache", "output")},
+                    "resources": {k: m[k] for k in RESOURCES},
+                },
                 "facts": {
                     **{k: m[k] for k in ("run_ms", "agent_ms", "cost")},
                     "outcome": "error" if r["error"] else "passed" if r["passed"] else "failed",
