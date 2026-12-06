@@ -18,7 +18,7 @@ MODEL = "openai/gpt-6.2-sol"
 #: Add a round here only after it is sealed.
 #: Each agent has its own run `<agent>-<harness commit>`. An agent joins when its rounds are sealed.
 RUNS = {"codex": "46f9b5b", "opencode": "46f9b5b", "pi": "46f9b5b", "samizdat": "856fa47"}
-ROUNDS = {"codex": 5, "opencode": 5, "pi": 5, "samizdat": 2}
+ROUNDS = {"codex": 5, "opencode": 5, "pi": 5, "samizdat": 5}
 SELECTION = {
     a: tuple(f"{a}-{RUNS[a]}/r{n}" for n in range(1, k + 1)) for a, k in ROUNDS.items()
 }
@@ -28,6 +28,8 @@ REPLACED = {
     ("codex", "codex-46f9b5b/r3", "mvcc-lsm-compaction"): "codex-retry-46f9b5b/r1",
     ("codex", "codex-46f9b5b/r3", "vf2-speedup-networkx"): "codex-retry-46f9b5b/r1",
     ("opencode", "opencode-46f9b5b/r5", "interleaved-vigenere"): "opencode-retry-46f9b5b/r1",
+    ("samizdat", "samizdat-856fa47/r5", "kv-live-surgery"): "samizdat-retry-856fa47/r1",
+    ("samizdat", "samizdat-856fa47/r5", "session-window-debug"): "samizdat-retry-856fa47/r1",
 }
 TASKS = (
     "bun-sourcemap-leak",
@@ -182,7 +184,8 @@ def round_trials(root, agent, name):
         # Only an interrupted trial is repeated, on the same task, agent and setup.
         # collect_metrics checks the local evidence of the interruption (interrupted).
         require(new["task_checksum"] == row["task_checksum"])
-        require(new["agent_version"] == row["agent_version"])
+        # A trial that stopped before its agent was installed has the version "unknown".
+        require(row["agent_version"] in (new["agent_version"], "unknown"))
         require(setup_id(trial_run(other, agent, new)) == setup_id(trial_run(seal, agent, row)))
         trials.append((other, new))
     return seal, trials
@@ -194,7 +197,7 @@ def from_seals(root):
         seal, trials = round_trials(root, agent, name)
         runs = agent_runs(seal, agent)
         require(bool(runs))
-        versions = {r["agent_version"] for r in seal["rows"] if r["agent"] == agent}
+        versions = {r["agent_version"] for _, r in trials}
         require(len(versions) == 1)
         repeats = [(s, r) for s, r in trials if s is not seal]
         data["sources"][agent].append(

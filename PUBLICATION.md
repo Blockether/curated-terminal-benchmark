@@ -71,7 +71,8 @@ The publication refuses a trial without one of them and names it. `public_report
 trial that infrastructure interrupted and its repeat round. The report accepts a repeat only for a
 trial with an error, or for a trial where a lost provider response left the usage of a call
 unrecorded (`public_report.interrupted`). The repeat must have the same task checksum, agent
-version and setup. Other trials are not substituted.
+version and setup. A trial that stopped before its agent was installed has no agent version; for it,
+the task checksum and the setup must match. Other trials are not substituted.
 
 A seal proves that recorded hashes did not change, not fairness or correctness. The rounds run in
 a Podman VM on an Apple Silicon Mac: a MacBook Pro with Apple M4 Max (14 cores, 36 GB) and a VM

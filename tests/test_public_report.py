@@ -69,7 +69,8 @@ class PublicReportTests(unittest.TestCase):
         task = row["task"].removeprefix("terminal-bench/")
         repeat = {**copy.deepcopy(seal), "round": "repeat"}
         repeat["rows"] = [{**row, "result_sha256": "e" * 64}]
-        row["error"] = "RuntimeError"
+        # The environment stopped the trial before the agent was installed.
+        row.update(error="RuntimeError", agent_version="unknown")
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp)
             for body in (seal, repeat):
@@ -88,6 +89,9 @@ class PublicReportTests(unittest.TestCase):
         self.assertEqual(
             data["sources"]["codex"][0]["replaced"],
             [{"task": task, "round": "repeat", "seal_sha256": repeat["digest"]}],
+        )
+        self.assertEqual(
+            data["sources"]["codex"][0]["agent_version"], repeat["rows"][0]["agent_version"]
         )
 
     def test_only_an_error_or_unrecorded_usage_counts_as_interrupted(self):
