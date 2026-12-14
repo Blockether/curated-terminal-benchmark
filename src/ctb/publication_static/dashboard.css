@@ -88,7 +88,7 @@ select:focus-visible,
 }
 #reset:hover,
 .pager button:enabled:hover,
-details.panel summary:hover {
+.panel-toggle:hover {
   background-color: var(--color-accent-soft);
   text-decoration: none;
 }
@@ -153,14 +153,12 @@ details.panel summary:hover {
 }
 .switch button[aria-pressed="true"] {
   background: var(--color-accent);
-  outline: 1px solid var(--color-ink);
-  outline-offset: -1px;
 }
 .controls,
 label,
 .key,
 .note,
-.panel > .hint,
+.panel-body > .hint,
 .plain {
   font-size: 14px;
 }
@@ -169,13 +167,13 @@ label,
 }
 .key,
 .note,
-.panel > .hint {
+.panel-body > .hint {
   color: var(--color-muted);
 }
 .note {
   margin: 5px 0 14px;
 }
-.panel > .hint {
+.panel-body > .hint {
   max-width: none;
   margin: 10px 0 0;
 }
@@ -581,46 +579,52 @@ label,
   }
 }
 
-details.panel {
+.disclosure {
   --inset: clamp(10px, 3vw, 18px);
   border: 1px solid var(--color-rule-2);
-  padding-inline: var(--inset);
+  background: var(--color-paper-3);
   scroll-margin-top: 80px;
 }
-details.panel + details.panel {
+.disclosure + .disclosure {
   margin-top: 16px;
 }
-details.panel[open] {
-  padding-bottom: var(--inset);
-}
-details.panel summary {
-  list-style: none;
+.panel-toggle {
+  display: flex;
+  width: 100%;
+  align-items: center;
   justify-content: space-between;
-  margin-inline: calc(-1 * var(--inset));
+  text-align: left;
+  gap: 12px;
   min-height: 54px;
   padding: 12px var(--inset);
-}
-details.panel summary::-webkit-details-marker {
-  display: none;
-}
-details.panel summary h2 {
   font: 600 clamp(16px, 2vw, 20px)/1.35 var(--font-body);
 }
-details.panel summary::after {
-  content: "";
+.panel-toggle span {
+  display: grid;
+  place-items: center;
   flex: none;
-  width: 9px;
-  height: 9px;
-  border: solid currentColor;
-  border-width: 0 2px 2px 0;
-  transform: translate(-4px, -2px) rotate(45deg);
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--color-ink);
+  background: var(--color-accent);
 }
-details.panel[open] summary {
-  border-bottom: 1px solid var(--color-rule);
-  margin-bottom: var(--inset);
+.panel-toggle span::before,
+.panel-toggle[aria-expanded="false"] span::after {
+  content: "";
+  grid-area: 1/1;
+  width: 12px;
+  height: 2px;
+  background: var(--color-ink);
 }
-details.panel[open] summary::after {
-  transform: translate(-4px, 2px) rotate(225deg);
+.panel-toggle span::after {
+  transform: rotate(90deg);
+}
+.panel-body {
+  border-top: 1px solid var(--color-rule);
+  padding: var(--inset);
+}
+.panel-body > .hint:first-child {
+  margin-top: 0;
 }
 #resources,
 #log {
