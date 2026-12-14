@@ -204,6 +204,7 @@ function matrix() {
   );
   document.querySelectorAll("[data-t]").forEach((e) => {
     e.onclick = () => {
+      $("trials").open = true;
       filterTrials(e.dataset.a, e.dataset.t);
       $("trials").focus({ preventScroll: true });
       $("trials").scrollIntoView();

@@ -23,8 +23,83 @@ a:hover {
 button:focus-visible {
   outline-offset: -2px;
 }
-input {
-  accent-color: var(--color-ink);
+label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+}
+input[type="checkbox"] {
+  appearance: none;
+  margin: 0;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  border: 1.5px solid var(--color-ink);
+  background: var(--color-paper-2);
+  display: grid;
+  place-items: center;
+}
+input[type="checkbox"]:checked {
+  background: var(--color-accent);
+}
+input[type="checkbox"]:checked::after {
+  content: "";
+  width: 5px;
+  height: 10px;
+  border: solid var(--color-ink);
+  border-width: 0 2px 2px 0;
+  transform: translateY(-1px) rotate(45deg);
+}
+input:focus-visible,
+select:focus-visible,
+.pager button:focus-visible,
+#reset:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}
+.filter input,
+.filter select,
+#reset,
+.pager button {
+  min-height: 44px;
+  border: 1px solid var(--color-ink-2);
+  background-color: var(--color-paper-2);
+  padding: 8px 12px;
+  font-size: 15px;
+}
+.filter input {
+  flex: 1 1 200px;
+}
+.filter input::placeholder {
+  color: var(--color-muted);
+}
+.filter select {
+  appearance: none;
+  padding-right: 32px;
+  background-image:
+    linear-gradient(45deg, transparent 50%, currentColor 50%),
+    linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position:
+    right 16px center,
+    right 10px center;
+  background-size: 6px 6px;
+  background-repeat: no-repeat;
+}
+#reset:hover,
+.pager button:enabled:hover,
+details.panel summary:hover {
+  background-color: var(--color-accent-soft);
+  text-decoration: none;
+}
+@media (forced-colors: active) {
+  input[type="checkbox"],
+  .filter select {
+    appearance: auto;
+  }
+  input[type="checkbox"]:checked::after {
+    display: none;
+  }
 }
 .spread,
 .controls,
@@ -50,9 +125,7 @@ input {
   max-width: none;
 }
 .action,
-.switch button,
-.filter input,
-.filter select {
+.switch button {
   background: var(--color-paper-2);
   border: 1px solid var(--color-rule-2);
   padding: 8px 13px;
@@ -495,32 +568,82 @@ label,
     gap: 8px;
   }
   .filter input,
-  .filter small {
+  #reset {
     grid-column: 1/-1;
   }
   .filter select,
   .filter input {
     width: 100%;
     min-width: 0;
-    padding: 8px;
     font-size: 16px;
     min-height: 44px;
   }
 }
 
-.panel > h2 {
-  margin-bottom: 14px;
+details.panel {
+  --inset: clamp(10px, 3vw, 18px);
+  border: 1px solid var(--color-rule-2);
+  padding-inline: var(--inset);
+  scroll-margin-top: 80px;
+}
+details.panel + details.panel {
+  margin-top: 16px;
+}
+details.panel[open] {
+  padding-bottom: var(--inset);
+}
+details.panel summary {
+  list-style: none;
+  justify-content: space-between;
+  margin-inline: calc(-1 * var(--inset));
+  min-height: 54px;
+  padding: 12px var(--inset);
+}
+details.panel summary::-webkit-details-marker {
+  display: none;
+}
+details.panel summary h2 {
+  font: 600 clamp(16px, 2vw, 20px)/1.35 var(--font-body);
+}
+details.panel summary::after {
+  content: "";
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translate(-4px, -2px) rotate(45deg);
+}
+details.panel[open] summary {
+  border-bottom: 1px solid var(--color-rule);
+  margin-bottom: var(--inset);
+}
+details.panel[open] summary::after {
+  transform: translate(-4px, 2px) rotate(225deg);
+}
+#resources,
+#log {
+  border: 1px solid var(--color-rule-2);
+  background: var(--color-paper-2);
+}
+.pager {
+  gap: 4px;
+  margin-bottom: 12px;
+}
+@media (max-width: 410px) {
+  .filter select {
+    grid-column: 1/-1;
+  }
+  .pager button {
+    padding: 6px;
+    font-size: 13px;
+  }
+  #found {
+    font-size: 12px;
+  }
 }
 .panel p {
   text-align: left;
-}
-#trials {
-  scroll-margin-top: 80px;
-}
-.pager button,
-#reset {
-  min-height: 44px;
-  text-decoration: underline;
 }
 .pager button:disabled {
   opacity: 0.5;
@@ -551,15 +674,17 @@ label,
   #log tr {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px 16px;
-    padding: 14px 0;
+    gap: 0;
+  }
+  #resources tr + tr,
+  #log tr + tr {
     border-top: 1px solid var(--color-rule-2);
   }
   #resources td,
   #log td {
     position: static;
-    padding: 0;
-    border: none;
+    padding: 10px;
+    border-bottom: 1px solid var(--color-rule);
     background: none;
     text-align: left;
     white-space: normal;
@@ -567,9 +692,14 @@ label,
     font-size: 14px;
     box-shadow: none;
   }
+  #resources td:nth-child(even),
+  #log td:nth-child(even) {
+    border-right: 1px solid var(--color-rule);
+  }
   #resources td:first-child,
   #log td:first-child {
     grid-column: 1/-1;
+    background: var(--color-paper-3);
     font: 600 16px/1.4 var(--font-body);
   }
   .cell-label {
