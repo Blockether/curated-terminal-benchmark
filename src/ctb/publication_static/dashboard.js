@@ -55,12 +55,12 @@ const views = {
   },
   resources: {
     xTitle: "CPU time · seconds",
-    yTitle: "Peak RAM · MiB",
+    yTitle: "Peak RSS · MiB",
     xFormat: (v) => `${fmt(v)} CPU s`,
     yFormat: (v) => `${fmt(v, 0)} MiB`,
     xBest: "Least CPU time",
-    yBest: "Lowest peak RAM",
-    note: "Both axes use logarithmic scales. Peak RAM is the maximum across trials, never divided by successes. Samizdat had a 6 GiB minimum allocation.",
+    yBest: "Lowest peak RSS",
+    note: "Both axes use logarithmic scales. Peak RSS is the maximum across trials, never divided by successes.",
   },
 };
 let view = views.economics;
@@ -366,7 +366,7 @@ $("next").onclick = () => log(offset + pageSize);
 $("reset").onclick = () => filterTrials();
 const resourceLabels = [
   "Harness",
-  "Peak RAM · MiB",
+  "Peak RSS · MiB",
   "CPU / round · s",
   "Input tokens · M",
   "Cache",
