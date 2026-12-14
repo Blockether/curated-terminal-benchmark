@@ -4,7 +4,6 @@ const icon = (path) =>
 const icons = {
   retry: "M3 4v6h6M3.5 10a9 9 0 1 1 2 8",
   next: "M4 12h16m-6-6 6 6-6 6",
-  up: "M6 15l6-6 6 6",
 };
 const $ = (id) => document.getElementById(id),
   { rows, names, transcripts } = JSON.parse($("records").textContent),
@@ -29,7 +28,15 @@ const tasks = [...new Set(rows.map((r) => r.task))],
 tasks.sort((a, b) => fails(b) - fails(a) || a.localeCompare(b));
 const table = (heads, body, cls = "") =>
   `<table class="data ${cls}"><thead><tr>${heads.map((h) => `<th scope="col">${h}</th>`).join("")}</tr></thead><tbody>${body.join("")}</tbody></table>`;
-const tr = (arr) => "<tr>" + arr.map((c) => `<td>${c}</td>`).join("") + "</tr>";
+const tr = (arr, labels = []) =>
+  "<tr>" +
+  arr
+    .map(
+      (c, i) =>
+        `<td>${i && labels[i] ? `<span class="cell-label">${labels[i]}</span>` : ""}${c}</td>`,
+    )
+    .join("") +
+  "</tr>";
 let success = false,
   stats = [];
 
@@ -181,7 +188,6 @@ function draw() {
   }
 }
 function matrix() {
-  clearInline();
   const ts = tasks.filter((t) => !$("hard").checked || fails(t));
   $("matrix").innerHTML = table(
     ["Task", ...Object.values(names)],
@@ -196,60 +202,37 @@ function matrix() {
     ),
     "heat",
   );
-  document
-    .querySelectorAll("[data-t]")
-    .forEach(
-      (e) =>
-        (e.onclick = () => expand(e, trials(group(e.dataset.a, e.dataset.t)))),
-    );
+  document.querySelectorAll("[data-t]").forEach((e) => {
+    e.onclick = () => {
+      filterTrials(e.dataset.a, e.dataset.t);
+      $("trials").focus({ preventScroll: true });
+      $("trials").scrollIntoView();
+    };
+  });
 }
 function trials(g) {
   return table(
     ["Task", "Harness", "Round", "Result", "USD", "Agent time", "Evidence"],
     g.map((r) =>
-      tr([
-        r.task,
-        names[r.agent],
-        r.run +
-          (r.retry
-            ? ` ${icon(icons.retry)}<span class="visually-hidden">Retry</span>`
-            : ""),
-        `<span class="${r.passed ? "ok" : "fail"}">${r.passed ? "Passed" : "Failed"}</span>`,
-        usd(r.cost, 3),
-        time(r.agent_ms / 60000),
-        transcripts
-          ? `<a href="trial/${r.result_sha256}.html?show=all#transcript">Transcript ${icon(icons.next)}</a>`
-          : "—",
-      ]),
+      tr(
+        [
+          r.task,
+          names[r.agent],
+          r.run +
+            (r.retry
+              ? ` ${icon(icons.retry)}<span class="visually-hidden">Retry</span>`
+              : ""),
+          `<span class="${r.passed ? "ok" : "fail"}">${r.passed ? "Passed" : "Failed"}</span>`,
+          usd(r.cost, 3),
+          time(r.agent_ms / 60000),
+          transcripts
+            ? `<a href="trial/${r.result_sha256}.html?show=all#transcript">Transcript ${icon(icons.next)}</a>`
+            : "—",
+        ],
+        ["", "", "Round", "", "", "Agent time"],
+      ),
     ),
   );
-}
-let active = null;
-function clearInline() {
-  if (!active) return;
-  active.el.setAttribute("aria-expanded", "false");
-  active.mount.remove();
-  active = null;
-}
-function expand(el, contents) {
-  const same = active?.el === el;
-  clearInline();
-  if (same) return;
-  const row = el.closest("tr"),
-    mount = document.createElement("tr");
-  mount.className = "expand";
-  const td = mount.insertCell();
-  td.colSpan = row.cells.length;
-  td.innerHTML = `<div class="drawer"><div class="spread"><b>${names[el.dataset.a]} · ${el.dataset.t}</b><button>Collapse ${icon(icons.up)}</button></div>${contents}</div>`;
-  row.after(mount);
-  active = { el, mount };
-  el.setAttribute("aria-expanded", "true");
-  td.querySelector("button").onclick = () => {
-    clearInline();
-    el.focus({ preventScroll: true });
-  };
-  if (mount.getBoundingClientRect().bottom > innerHeight)
-    mount.scrollIntoView({ block: "nearest" });
 }
 function selectAgent(a) {
   const q = stats.find((s) => s.a === a);
@@ -264,50 +247,70 @@ function selectAgent(a) {
 }
 $("taskNote").textContent =
   `Every agent passed ${tasks.filter((t) => !fails(t)).length} of ${tasks.length} tasks on every attempt. Select a cell to inspect the trials.`;
-function log() {
+const pageSize = 10;
+let offset = 0;
+function filterTrials(agent = "", task = "") {
+  $("who").value = agent;
+  $("search").value = task;
+  $("which").value = "";
+  log();
+}
+function log(start = 0) {
+  offset = start;
   const g = rows.filter(
     (r) =>
       (!$("who").value || $("who").value === r.agent) &&
       (!$("which").value || $("which").value === String(+r.passed)) &&
       r.task.includes($("search").value.toLowerCase().trim()),
   );
-  $("found").innerHTML =
-    `${g.length} of ${rows.length} · ${icon(icons.retry)} infrastructure retry`;
+  const end = Math.min(offset + pageSize, g.length);
+  $("prev").disabled = offset === 0;
+  $("next").disabled = end === g.length;
+  $("found").textContent = g.length
+    ? `${offset + 1}–${end} of ${g.length}`
+    : "0 trials";
   $("log").innerHTML = g.length
-    ? trials(g)
+    ? trials(g.slice(offset, end))
     : '<p class="pad">No matching trials.</p>';
 }
+$("prev").onclick = () => log(offset - pageSize);
+$("next").onclick = () => log(offset + pageSize);
+$("reset").onclick = () => filterTrials();
+const resourceLabels = [
+  "Harness",
+  "Peak RAM · MiB",
+  "CPU / round · s",
+  "Input tokens · M",
+  "Cache",
+  "Output tokens · k",
+  "Model calls",
+  "Tool calls",
+  "Tool errors",
+];
 $("resources").innerHTML = table(
-  [
-    "Harness",
-    "RAM max · MiB",
-    "CPU · s",
-    "Input · M",
-    "Cache",
-    "Output · k",
-    "Model calls",
-    "Tool calls",
-    "Tool errors",
-  ],
+  resourceLabels,
   agents.map((a) => {
     const g = group(a);
-    return tr([
-      names[a],
-      fmt(Math.max(...g.map((r) => r.agent_rss_max)) / 1048576, 0),
-      fmt(sum(g, "agent_cpu_s") / runs(a).length),
-      fmt(sum(g, "input") / runs(a).length / 1e6, 2),
-      fmt((100 * sum(g, "cache")) / sum(g, "input")) + "%",
-      fmt(sum(g, "output") / runs(a).length / 1000),
-      ...["provider_calls", "tool_calls", "tool_errors"].map((k) =>
-        fmt(sum(g, k) / runs(a).length),
-      ),
-    ]);
+    return tr(
+      [
+        names[a],
+        fmt(Math.max(...g.map((r) => r.agent_rss_max)) / 1048576, 0),
+        fmt(sum(g, "agent_cpu_s") / runs(a).length),
+        fmt(sum(g, "input") / runs(a).length / 1e6, 2),
+        fmt((100 * sum(g, "cache")) / sum(g, "input")) + "%",
+        fmt(sum(g, "output") / runs(a).length / 1000),
+        ...["provider_calls", "tool_calls", "tool_errors"].map((k) =>
+          fmt(sum(g, k) / runs(a).length),
+        ),
+      ],
+      resourceLabels,
+    );
   }),
 );
 $("who").innerHTML += agents
   .map((a) => `<option value="${a}">${names[a]}</option>`)
   .join("");
-$("who").onchange = $("which").onchange = $("search").oninput = log;
+$("who").onchange = $("which").onchange = $("search").oninput = () => log();
 $("round").onclick = () => {
   success = false;
   render();
@@ -318,19 +321,7 @@ $("success").onclick = () => {
 };
 $("ranges").onchange = draw;
 $("hard").onchange = matrix;
-function openSection() {
-  const d = document.getElementById(location.hash.slice(1));
-  if (d?.tagName === "DETAILS") d.open = true;
-}
-window.addEventListener("hashchange", openSection);
-document.querySelectorAll("nav a").forEach(
-  (e) =>
-    (e.onclick = () => {
-      const d = document.querySelector(e.hash);
-      if (d.tagName === "DETAILS") d.open = true;
-    }),
-);
-openSection();
+
 render();
 matrix();
 log();

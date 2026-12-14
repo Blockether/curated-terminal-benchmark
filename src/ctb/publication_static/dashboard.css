@@ -1,5 +1,4 @@
 button,
-summary,
 select,
 label {
   cursor: pointer;
@@ -87,7 +86,6 @@ label,
 .key,
 .note,
 .panel > .hint,
-.drawer,
 .plain {
   font-size: 14px;
 }
@@ -240,7 +238,7 @@ label,
 .heat td button {
   text-align: center;
 }
-.heat > tbody > tr:not(.expand) > td:not(:first-child) {
+.heat > tbody > tr > td:not(:first-child) {
   position: relative;
 }
 .heat td button[data-t] {
@@ -251,8 +249,7 @@ label,
   min-width: 76px;
   padding: 9px 16px;
 }
-.heat td button[data-t]:hover,
-.heat td button[aria-expanded="true"] {
+.heat td button[data-t]:hover {
   outline: 2px solid var(--color-ink);
   outline-offset: -2px;
 }
@@ -272,35 +269,6 @@ label,
   background: var(--color-bad-soft);
   color: var(--color-bad);
 }
-.data tr.expand > td {
-  padding: 0;
-  position: static;
-  background: var(--color-paper-3);
-  white-space: normal;
-}
-.drawer {
-  border-left: 4px solid var(--color-accent);
-  background: var(--color-paper-3);
-  padding: 14px;
-  margin-top: 12px;
-  min-width: 0;
-}
-.expand .drawer {
-  margin: 0;
-}
-.drawer .spread {
-  margin-bottom: 10px;
-}
-.drawer h3 {
-  max-width: none;
-}
-.drawer .data td {
-  font-size: 13px;
-}
-.drawer .scroll {
-  max-height: 430px;
-}
-.drawer button,
 .data .plain {
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -310,32 +278,6 @@ label,
 }
 .filter > * {
   max-width: 100%;
-}
-#log {
-  max-height: 550px;
-}
-#log thead {
-  position: sticky;
-  top: 0;
-  z-index: 3;
-}
-details.panel {
-  margin: 0;
-  border-bottom: 1px solid var(--color-rule-2);
-}
-details.panel:first-of-type {
-  margin-top: 42px;
-  border-top: 1px solid var(--color-rule-2);
-}
-details.panel summary {
-  padding: 16px;
-  justify-content: space-between;
-  list-style: none;
-  font-weight: 600;
-  font-size: 17px;
-}
-details[open].panel {
-  padding-bottom: 16px;
 }
 .method {
   max-width: 850px;
@@ -358,12 +300,6 @@ details[open].panel {
   font-weight: 600;
 }
 .data .plain[aria-expanded="true"] {
-  background: var(--color-accent-soft);
-}
-.data tr.expand .data td:first-child {
-  position: static;
-}
-.data .expand .data tr:hover td {
   background: var(--color-accent-soft);
 }
 @media (max-width: 720px) {
@@ -420,20 +356,8 @@ details[open].panel {
   .axis.spread {
     gap: 6px;
   }
-  .expand .drawer {
-    width: calc(100vw - 40px);
-  }
-  .data tr.expand > td {
-    max-width: none;
-  }
   .data td:first-child {
     font-size: 12px;
-  }
-  #log .data td:first-child {
-    position: static;
-  }
-  .drawer .data td {
-    position: static;
   }
   .header-actions {
     gap: 4px;
@@ -467,12 +391,6 @@ details[open].panel {
 .plotbox .take {
   max-width: none;
 }
-.data .expand > td {
-  text-align: left;
-}
-.data .drawer {
-  white-space: normal;
-}
 .point:hover,
 .point:focus-visible {
   z-index: 5;
@@ -482,13 +400,6 @@ details[open].panel {
 }
 .point:focus span {
   outline: 1px solid var(--color-rule-2);
-}
-.data tr.expand > td {
-  position: static;
-  white-space: normal;
-}
-.data tr.expand .drawer table {
-  white-space: nowrap;
 }
 @media (max-width: 640px) {
   .controls {
@@ -509,12 +420,6 @@ details[open].panel {
   .plotbox {
     padding-inline: 6px;
   }
-  #matrix .data.heat tr.expand > td {
-    max-width: none;
-  }
-  .data tr.expand .drawer {
-    overflow: auto;
-  }
 }
 
 .ui-icon {
@@ -529,26 +434,10 @@ details[open].panel {
   stroke-linejoin: round;
   flex: none;
 }
-summary::-webkit-details-marker {
-  display: none;
-}
-summary .ui-icon {
-  width: 20px;
-  height: 20px;
-}
-details[open] > summary .ui-icon {
-  transform: rotate(180deg);
-}
-details.panel + details.panel {
-  border-top: none;
-}
-details.panel > :not(summary) {
-  margin-inline: 16px;
-}
 .mobile-agent {
   display: none;
 }
-.heat > tbody > tr:not(.expand) > td:first-child {
+.heat > tbody > tr > td:first-child {
   padding-block: 12px;
   vertical-align: middle;
 }
@@ -579,10 +468,10 @@ details.panel > :not(summary) {
     font-weight: 600;
     line-height: 1.4;
   }
-  .heat > tbody > tr:not(.expand) > td:first-child {
+  .heat > tbody > tr > td:first-child {
     padding: 9px 12px;
   }
-  .heat > tbody > tr:not(.expand) > td:not(:first-child) {
+  .heat > tbody > tr > td:not(:first-child) {
     height: 56px;
   }
   .heat td button[data-t] {
@@ -600,33 +489,6 @@ details.panel > :not(summary) {
     color: var(--color-ink-2);
     font: 500 clamp(10px, 2.9vw, 12px)/1.3 var(--font-body);
   }
-  .heat tr.expand .drawer {
-    width: 100%;
-    max-width: 100%;
-    padding: 12px;
-  }
-  .heat .drawer .scroll {
-    overflow: auto;
-  }
-  .heat .drawer .data td {
-    white-space: nowrap;
-    position: static;
-  }
-  .drawer .spread b {
-    overflow-wrap: anywhere;
-  }
-  details.panel:first-of-type {
-    margin-top: 24px;
-  }
-  details.panel summary {
-    padding: 14px;
-    font-size: 15px;
-    line-height: 1.4;
-    min-height: 52px;
-  }
-  details.panel > :not(summary) {
-    margin-inline: 14px;
-  }
   .filter {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -642,6 +504,89 @@ details.panel > :not(summary) {
     min-width: 0;
     padding: 8px;
     font-size: 16px;
+    min-height: 44px;
+  }
+}
+
+.panel > h2 {
+  margin-bottom: 14px;
+}
+.panel p {
+  text-align: left;
+}
+#trials {
+  scroll-margin-top: 80px;
+}
+.pager button,
+#reset {
+  min-height: 44px;
+  text-decoration: underline;
+}
+.pager button:disabled {
+  opacity: 0.5;
+  cursor: default;
+  text-decoration: none;
+}
+#resources {
+  margin-top: 16px;
+}
+.cell-label {
+  display: none;
+}
+@media (max-width: 1150px) {
+  #resources table,
+  #log table,
+  #resources tbody,
+  #log tbody {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    border: none;
+  }
+  #resources thead,
+  #log thead {
+    display: none;
+  }
+  #resources tr,
+  #log tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 16px;
+    padding: 14px 0;
+    border-top: 1px solid var(--color-rule-2);
+  }
+  #resources td,
+  #log td {
+    position: static;
+    padding: 0;
+    border: none;
+    background: none;
+    text-align: left;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    font-size: 14px;
+    box-shadow: none;
+  }
+  #resources td:first-child,
+  #log td:first-child {
+    grid-column: 1/-1;
+    font: 600 16px/1.4 var(--font-body);
+  }
+  .cell-label {
+    display: block;
+    color: var(--color-ink-2);
+    font: 400 13px/1.5 var(--font-body);
+  }
+  #log td:nth-child(3) .cell-label {
+    display: inline;
+    margin-right: 4px;
+  }
+  #log td:nth-child(odd):not(:first-child) {
+    text-align: right;
+  }
+  #log a {
+    display: inline-flex;
+    align-items: center;
     min-height: 44px;
   }
 }
