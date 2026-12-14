@@ -148,9 +148,11 @@ details.panel summary:hover {
 .switch button + button {
   border-left: none;
 }
+.switch button {
+  font-weight: 600;
+}
 .switch button[aria-pressed="true"] {
   background: var(--color-accent);
-  font-weight: 600;
   outline: 1px solid var(--color-ink);
   outline-offset: -1px;
 }
@@ -353,7 +355,6 @@ label,
   max-width: 100%;
 }
 .method {
-  max-width: 850px;
   font-size: 14px;
 }
 .method p {
