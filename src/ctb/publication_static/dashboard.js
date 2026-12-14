@@ -5,9 +5,6 @@ const icons = {
   retry: "M3 4v6h6M3.5 10a9 9 0 1 1 2 8",
   next: "M4 12h16m-6-6 6 6-6 6",
   up: "M6 15l6-6 6 6",
-  asc: "M12 20V4m-6 6 6-6 6 6",
-  desc: "M12 4v16m-6-6 6 6 6-6",
-  sort: "M8 20V4L4 8m12-4v16l4-4",
 };
 const $ = (id) => document.getElementById(id),
   { rows, names, transcripts } = JSON.parse($("records").textContent),
@@ -34,8 +31,6 @@ const table = (heads, body, cls = "") =>
   `<table class="data ${cls}"><thead><tr>${heads.map((h) => `<th scope="col">${h}</th>`).join("")}</tr></thead><tbody>${body.join("")}</tbody></table>`;
 const tr = (arr) => "<tr>" + arr.map((c) => `<td>${c}</td>`).join("") + "</tr>";
 let success = false,
-  sort = "cost",
-  dir = 1,
   stats = [];
 
 const price = (v) => usd(v, success ? 3 : 2),
@@ -56,12 +51,6 @@ function metric(a, n = 0) {
     rate: wins / g.length,
     cost: cost / d,
     min: min / d,
-    rc: cost / count,
-    rt: min / count,
-    cp: cost / wins,
-    tp: min / wins,
-    perfect: tasks.filter((t) => pass(group(a, t)) === count).length,
-    version: g[0].version,
   };
 }
 function extent(g, k) {
@@ -76,6 +65,7 @@ function dominates(a, b) {
     (a.cost < b.cost || a.min < b.min || a.rate > b.rate)
   );
 }
+let overview, selected;
 function render() {
   stats = agents.map((a) => metric(a));
   stats.forEach((b) => (b.front = !stats.some((a) => dominates(a, b))));
@@ -93,7 +83,8 @@ function render() {
   $("insight").innerHTML =
     `Lowest cost: <b>${names[cheap.a]}</b> (${price(cheap.cost)} ${unit()}). Fastest: <b>${names[fast.a]}</b> (${time(fast.min)} ${unit()}). Highest pass rate: <b>${names[best.a]}</b> (${fmt(best.rate * 100)}%).`;
   draw();
-  ranking();
+  overview = $("insight").innerHTML;
+  selected = null;
 }
 function draw() {
   const area = $("plot"),
@@ -189,63 +180,8 @@ function draw() {
     blocks.push([best.left, best.top, sw, sh]);
   }
 }
-function ranking() {
-  clearInline("ranking");
-  const cols = [
-    ["a", "Harness"],
-    ["rate", "Pass rate"],
-    ["wins", "Passes"],
-    ["cost", "USD / round"],
-    ["min", "Min / round"],
-    ["cp", "USD / success"],
-    ["tp", "Min / success"],
-    ["perfect", "Always passed"],
-  ];
-  const g = stats.map((s) => ({ ...s, cost: s.rc, min: s.rt }));
-  g.sort(
-    (a, b) =>
-      dir *
-      (sort === "a" ? names[a.a].localeCompare(names[b.a]) : a[sort] - b[sort]),
-  );
-  const cell = (s, k, v) =>
-    `<span class="${s[k] === (["rate", "wins", "perfect"].includes(k) ? Math.max : Math.min)(...g.map((r) => r[k])) ? "best" : ""}">${v}</span>`;
-  $("ranking").innerHTML = table(
-    cols.map(
-      ([k, label]) =>
-        `<button data-sort="${k}">${label} ${icon(sort === k ? (dir === 1 ? icons.asc : icons.desc) : icons.sort)}</button>`,
-    ),
-    g.map((s) =>
-      tr([
-        `<button class="plain" data-agent="${s.a}"><i class="dot ${s.front ? "good" : ""}"></i><b>${names[s.a]}</b></button> <small>${s.version}</small>`,
-        cell(s, "rate", `${fmt(100 * s.rate)}%`),
-        cell(s, "wins", s.wins + "/" + s.total),
-        cell(s, "cost", usd(s.cost)),
-        cell(s, "min", fmt(s.min)),
-        cell(s, "cp", usd(s.cp, 3)),
-        cell(s, "tp", fmt(s.tp, 2)),
-        cell(s, "perfect", s.perfect + "/" + tasks.length),
-      ]),
-    ),
-  );
-  document.querySelectorAll("[data-sort]").forEach(
-    (e) =>
-      (e.onclick = () => {
-        const k = e.dataset.sort;
-        dir =
-          k === sort ? -dir : ["rate", "wins", "perfect"].includes(k) ? -1 : 1;
-        sort = k;
-        ranking();
-        document
-          .querySelector(`[data-sort="${k}"]`)
-          .focus({ preventScroll: true });
-      }),
-  );
-  document
-    .querySelectorAll("[data-agent]")
-    .forEach((e) => (e.onclick = () => selectAgent(e.dataset.agent)));
-}
 function matrix() {
-  clearInline("matrix");
+  clearInline();
   const ts = tasks.filter((t) => !$("hard").checked || fails(t));
   $("matrix").innerHTML = table(
     ["Task", ...Object.values(names)],
@@ -289,8 +225,8 @@ function trials(g) {
   );
 }
 let active = null;
-function clearInline(scope) {
-  if (!active || (scope && active.scope !== scope)) return;
+function clearInline() {
+  if (!active) return;
   active.el.setAttribute("aria-expanded", "false");
   active.mount.remove();
   active = null;
@@ -304,9 +240,9 @@ function expand(el, contents) {
   mount.className = "expand";
   const td = mount.insertCell();
   td.colSpan = row.cells.length;
-  td.innerHTML = `<div class="drawer"><div class="spread"><b>${names[el.dataset.a || el.dataset.agent]} · ${el.dataset.t || unit()}</b><button>Collapse ${icon(icons.up)}</button></div>${contents}</div>`;
+  td.innerHTML = `<div class="drawer"><div class="spread"><b>${names[el.dataset.a]} · ${el.dataset.t}</b><button>Collapse ${icon(icons.up)}</button></div>${contents}</div>`;
   row.after(mount);
-  active = { el, mount, scope: el.dataset.a ? "matrix" : "ranking" };
+  active = { el, mount };
   el.setAttribute("aria-expanded", "true");
   td.querySelector("button").onclick = () => {
     clearInline();
@@ -321,12 +257,10 @@ function selectAgent(a) {
     extent(q.samples, field)
       .map((v) => f(v))
       .join(" – ");
-  expand(
-    document.querySelector(`[data-agent="${a}"]`),
-    q.samples.length
-      ? `Cost: ${range("cost", price)} · Agent time: ${range("min", time)} · ${q.samples.length} rounds`
-      : "No successful attempts.",
-  );
+  selected = selected === a ? null : a;
+  $("insight").innerHTML = selected
+    ? `<b>${names[a]}</b> · ${price(q.cost)} · ${time(q.min)} ${unit()}. Range: ${range("cost", price)} and ${range("min", time)}.`
+    : overview;
 }
 $("taskNote").textContent =
   `Every agent passed ${tasks.filter((t) => !fails(t)).length} of ${tasks.length} tasks on every attempt. Select a cell to inspect the trials.`;
@@ -384,20 +318,6 @@ $("success").onclick = () => {
 };
 $("ranges").onchange = draw;
 $("hard").onchange = matrix;
-$("csv").onclick = () => {
-  const cols = Object.keys(rows[0]),
-    csv = [
-      cols.join(","),
-      ...rows.map((r) => cols.map((k) => r[k] ?? "").join(",")),
-    ].join("\r\n");
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(
-    new Blob([csv], { type: "text/csv;charset=utf-8" }),
-  );
-  a.download = "terminal-bench.csv";
-  a.click();
-  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-};
 function openSection() {
   const d = document.getElementById(location.hash.slice(1));
   if (d?.tagName === "DETAILS") d.open = true;

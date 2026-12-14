@@ -1,3 +1,4 @@
+<noscript>$fallback</noscript>
 <section id="compare" aria-labelledby="cost-heading">
   <div class="spread">
     <h2 id="cost-heading">Cost and time</h2>
@@ -17,11 +18,6 @@
   </div>
   <p class="hint wide">Lower is cheaper. Further left is faster. Labels show passes out of all attempts. <span id="rangeNote">Whiskers show the lowest and highest values across rounds, not confidence intervals.</span> Agent time excludes setup and verification.</p>
 </section>
-<section class="panel" id="agents"><div class="spread"><h2>Agent results</h2><button class="action" id="csv">Download CSV <svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button></div>
-  <p class="note">Select a column to sort. Select an agent to see its cost and time ranges.</p>
-  <div class="scroll" id="ranking">$fallback</div>
-  <p class="hint wide">Costs use API list prices, not subscription fees. Failed attempts count toward cost and time. “Always passed” counts tasks solved in every round.</p>
-</section>
 <section class="panel" id="tasks"><div class="spread"><h2>Task reliability</h2><label><input type="checkbox" id="hard"> Only tasks with failures</label></div>
   <p class="note" id="taskNote"></p><div class="scroll" id="matrix"></div></section>
 <details class="panel"><summary>Resources, tokens and tools<svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary><div id="resources" class="scroll"></div><p class="hint">Per-round totals, except for peak memory across all trials and the share of input tokens served from cache.</p></details>
@@ -29,7 +25,7 @@
 <div class="flex filter"><input type="search" id="search" placeholder="Search tasks" aria-label="Search tasks"><select id="who" aria-label="Agent"><option value="">All agents</option></select><select id="which" aria-label="Result"><option value="">All outcomes</option><option value="1">Passed</option><option value="0">Failed</option></select><small id="found"></small></div><div class="scroll" id="log"></div></details>
 <details class="panel" id="method"><summary>Methodology and limitations<svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary><div class="method">
 <h3>What counts as a trial?</h3><p>Each agent attempts each task once per round. Each attempt counts equally. The retry icon <svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4v6h6M3.5 10a9 9 0 1 1 2 8"/></svg> marks a replacement after an infrastructure interruption. Only the replacement contributes to the comparison. The original evidence remains sealed.</p>
-<h3>Cost and time</h3><p>We add the cost and agent execution time of all attempts, including failures. We divide each total by the number of rounds or by the number of successful attempts. Time includes waiting for the model but excludes environment setup, agent installation and verification. It is the sum of execution times, not the elapsed time of the queue.</p>
+<h3>Cost and time</h3><p>Costs use API list prices, not subscription fees. We add the cost and agent execution time of all attempts, including failures. We divide each total by the number of rounds or by the number of successful attempts. Time includes waiting for the model but excludes environment setup, agent installation and verification. It is the sum of execution times, not the elapsed time of the queue.</p>
 <h3>Reading the chart</h3><p>Amber points form the Pareto frontier. No other agent matches or improves on their cost, time and pass rate while doing strictly better on at least one of the three. Horizontal whiskers show the time range; vertical whiskers show the cost range. In the per-success view, each endpoint uses a single round’s cost or time divided by its successes. Rounds without a success have no such ratio.</p>
 <h3>Limits of the comparison</h3><p>Repeating a task measures consistency, not performance on new tasks. Small differences in pass rate do not establish superiority. Codex, OpenCode and Pi ran on harness commit 46f9b5b. Samizdat ran on 856fa47 with a 6 GiB minimum memory allocation. These are not identical environments.</p>
 <a href="comparison.json">Comparison data</a> · <a href="report-metrics.json">Trial metrics</a></div></details>

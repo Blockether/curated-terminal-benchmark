@@ -167,6 +167,8 @@ class PublicReportTests(unittest.TestCase):
             self.assertEqual(row["agent_ms"], self.metrics[row["result_sha256"]]["agent_ms"])
             self.assertNotIn("run_ms", row)
         self.assertNotIn("<dialog", text)
+        self.assertNotIn("Agent results", text)
+        self.assertNotIn("Download CSV", text)
         self.assertNotIn("run_ms", p.assets()["dashboard.js"].decode())
 
     def test_one_round_for_each_agent_has_no_round_tabs(self):
