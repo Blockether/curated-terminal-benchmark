@@ -145,6 +145,17 @@ select:focus-visible,
   gap: 0;
   flex-wrap: nowrap;
 }
+@media (max-width: 720px) {
+  .views {
+    width: 100%;
+  }
+  .switch.views button {
+    flex: 1;
+    padding-inline: 3px;
+    font-size: clamp(12px, 3.5vw, 14px);
+    min-height: 44px;
+  }
+}
 .switch button + button {
   border-left: none;
 }
