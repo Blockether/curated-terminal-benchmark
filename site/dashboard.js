@@ -187,6 +187,20 @@ function draw() {
     blocks.push([best.left, best.top, sw, sh]);
   }
 }
+function setExpanded(button, expanded) {
+  button.setAttribute("aria-expanded", String(expanded));
+  $(button.getAttribute("aria-controls")).hidden = !expanded;
+}
+document.querySelectorAll(".panel-toggle").forEach((button) => {
+  button.onclick = () =>
+    setExpanded(button, button.getAttribute("aria-expanded") !== "true");
+});
+document.querySelectorAll('nav a[href^="#"]').forEach((link) => {
+  link.addEventListener("click", () => {
+    const button = $(link.hash.slice(1))?.querySelector(".panel-toggle");
+    if (button) setExpanded(button, true);
+  });
+});
 function matrix() {
   const ts = tasks.filter((t) => !$("hard").checked || fails(t));
   $("matrix").innerHTML = table(
@@ -204,9 +218,10 @@ function matrix() {
   );
   document.querySelectorAll("[data-t]").forEach((e) => {
     e.onclick = () => {
-      $("trials").open = true;
+      const toggle = $("trials").querySelector(".panel-toggle");
+      setExpanded(toggle, true);
       filterTrials(e.dataset.a, e.dataset.t);
-      $("trials").focus({ preventScroll: true });
+      toggle.focus({ preventScroll: true });
       $("trials").scrollIntoView();
     };
   });
