@@ -1,4 +1,14 @@
 "use strict";
+const icon = (path) =>
+  `<svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="${path}"/></svg>`;
+const icons = {
+  retry: "M3 4v6h6M3.5 10a9 9 0 1 1 2 8",
+  next: "M4 12h16m-6-6 6 6-6 6",
+  up: "M6 15l6-6 6 6",
+  asc: "M12 20V4m-6 6 6-6 6 6",
+  desc: "M12 4v16m-6-6 6 6 6-6",
+  sort: "M8 20V4L4 8m12-4v16l4-4",
+};
 const $ = (id) => document.getElementById(id),
   { rows, names, transcripts } = JSON.parse($("records").textContent),
   agents = Object.keys(names);
@@ -202,7 +212,7 @@ function ranking() {
   $("ranking").innerHTML = table(
     cols.map(
       ([k, label]) =>
-        `<button data-sort="${k}">${label} ${sort === k ? (dir === 1 ? "↑" : "↓") : "↕"}</button>`,
+        `<button data-sort="${k}">${label} ${icon(sort === k ? (dir === 1 ? icons.asc : icons.desc) : icons.sort)}</button>`,
     ),
     g.map((s) =>
       tr([
@@ -244,7 +254,7 @@ function matrix() {
         t,
         ...agents.map((a) => {
           const n = pass(group(a, t));
-          return `<button class="h${Math.round((n * 5) / runs(a).length)}" aria-label="${names[a]}, ${t}: ${n} of ${runs(a).length}" data-a="${a}" data-t="${t}">${n}/${runs(a).length}</button>`;
+          return `<button class="h${Math.round((n * 5) / runs(a).length)}" aria-label="${names[a]}, ${t}: ${n} of ${runs(a).length}" data-a="${a}" data-t="${t}"><span class="mobile-agent">${names[a]}</span>${n}/${runs(a).length}</button>`;
         }),
       ]),
     ),
@@ -264,12 +274,15 @@ function trials(g) {
       tr([
         r.task,
         names[r.agent],
-        r.run + (r.retry ? " ↻" : ""),
+        r.run +
+          (r.retry
+            ? ` ${icon(icons.retry)}<span class="visually-hidden">Retry</span>`
+            : ""),
         `<span class="${r.passed ? "ok" : "fail"}">${r.passed ? "Passed" : "Failed"}</span>`,
         usd(r.cost, 3),
         time(r.agent_ms / 60000),
         transcripts
-          ? `<a href="trial/${r.result_sha256}.html?show=all#transcript">Transcript →</a>`
+          ? `<a href="trial/${r.result_sha256}.html?show=all#transcript">Transcript ${icon(icons.next)}</a>`
           : "—",
       ]),
     ),
@@ -291,7 +304,7 @@ function expand(el, contents) {
   mount.className = "expand";
   const td = mount.insertCell();
   td.colSpan = row.cells.length;
-  td.innerHTML = `<div class="drawer"><div class="spread"><b>${names[el.dataset.a || el.dataset.agent]} · ${el.dataset.t || unit()}</b><button>Collapse ↑</button></div>${contents}</div>`;
+  td.innerHTML = `<div class="drawer"><div class="spread"><b>${names[el.dataset.a || el.dataset.agent]} · ${el.dataset.t || unit()}</b><button>Collapse ${icon(icons.up)}</button></div>${contents}</div>`;
   row.after(mount);
   active = { el, mount, scope: el.dataset.a ? "matrix" : "ranking" };
   el.setAttribute("aria-expanded", "true");
@@ -324,8 +337,8 @@ function log() {
       (!$("which").value || $("which").value === String(+r.passed)) &&
       r.task.includes($("search").value.toLowerCase().trim()),
   );
-  $("found").textContent =
-    `${g.length} of ${rows.length} · ↻ infrastructure retry`;
+  $("found").innerHTML =
+    `${g.length} of ${rows.length} · ${icon(icons.retry)} infrastructure retry`;
   $("log").innerHTML = g.length
     ? trials(g)
     : '<p class="pad">No matching trials.</p>';
