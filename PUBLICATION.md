@@ -108,17 +108,14 @@ log and exception evidence are still required, hashed and scanned. Incomplete au
 
 The workflow supports a manual run too. It does not automatically select new benchmark data.
 
-## Agent tabs
+## Public comparison
 
-The agent table has two tabs. **General** is the default. It includes every attempt of each
-agent, including failures and extra tasks, and shows attempts, passes, pass rate and totals.
-It does not intersect task sets. A total is unavailable if any attempt lacks that
-measurement; a partial sum is not a total.
-
-**Normalized** includes only the tasks that every agent passed, with one attempt each and the
-same model. A task with two attempts by one agent is excluded, not resolved by the best
-result. The tab lists those tasks. If no task was passed by every agent, it says so.
-The URL stores `tab=normalized`. Trial-list filters do not change these tabs.
+The cost/time chart always uses agent execution time, excluding setup and verification.
+Per round divides totals by rounds; per success divides the same totals (including
+failures) by passes. Whiskers span the minimum and maximum of the individual round
+values. A round with no successes has no cost or time per success. Pareto membership
+uses the displayed basis and overall pass rate, before rounding. Resource usage and
+individual trials are available inline. The raw evidence retains all phases.
 
 Equal task content does not make different harnesses, packages or limits equivalent. It also
 does not prove equal host load or provider conditions.

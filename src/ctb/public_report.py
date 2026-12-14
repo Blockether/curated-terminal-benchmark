@@ -744,7 +744,6 @@ def head_html(versions, tasks, model, note, rerun=()):
 
     rows = (
         ("Tested", "".join(agent(key) for key in AGENTS if key in versions)),
-        ("Paused", "".join(agent(key) for key, (_, paused, _) in AGENTS.items() if paused)),
         (
             "Sources",
             "".join(f'<li><a href="{url}">{label}{layout.ARROW}</a></li>' for label, url in LINKS),
@@ -908,6 +907,8 @@ def source_assets():
     result = {name: (layout.STATIC / name).read_bytes() for name in layout.ASSETS}
     static = Path(__file__).parent / "publication_static"
     for name in (
+        "dashboard.js",
+        "dashboard.css",
         "fonts.css",
         "inter-latin.woff2",
         "jetbrains-mono-latin.woff2",
@@ -945,16 +946,43 @@ def assets():
     }
 
 
-def render(data, metrics, *, transcripts=False):
-    text = layout.index(
-        public_trials(data, metrics),
-        "from sealed results",
-        head=head(data),
-        title=TITLE,
-        description=description(),
+def dashboard(data, metrics, transcripts):
+    """Project only validated, displayable fields; timing is always agent execution."""
+    trials = public_trials(data, metrics)
+    rows = []
+    fields = (
+        "agent_ms", "cost", "input", "cache", "output", "agent_rss_max", "agent_cpu_s",
+        "provider_calls", "tool_calls", "tool_errors",
     )
-    if not transcripts:
-        text = re.sub(r'<a href="trial/[0-9a-f]{64}\.html">([^<]+)</a>', r"\1", text)
+    for t in trials:
+        r = {k: t[k] for k in ("agent", "task", "run", "passed", "result_sha256", "version")}
+        r.update({k: metrics[t["id"]][k] for k in fields})
+        r["retry"] = t["round"] != data["sources"][t["agent"]][t["run"] - 1]["round"]
+        rows.append(r)
+    names = {a: AGENTS[agent_key(a)][0] for a in data["sources"]}
+    fallback = [('<table class="data"><thead><tr><th>Agent</th><th>Pass rate</th>'
+                '<th>USD / round</th><th>Agent min / round</th></tr></thead><tbody>')]
+    for agent, name in names.items():
+        group = [r for r in rows if r["agent"] == agent]
+        count = len(data["sources"][agent])
+        rate = sum(r["passed"] for r in group) / len(group)
+        cost = sum(r["cost"] for r in group) / count
+        minutes = sum(r["agent_ms"] for r in group) / count / 60000
+        fallback.append(
+            f"<tr><td>{layout.esc(name)}</td><td>{rate:.1%}</td>"
+            f"<td>{cost:.2f}</td><td>{minutes:.1f}</td></tr>"
+        )
+    fallback.append("</tbody></table>")
+    payload = json.dumps({"rows": rows, "names": names, "transcripts": transcripts}, separators=(",", ":"))
+    template = (Path(__file__).parent / "publication_static/dashboard.html").read_text()
+    return (template.replace("$fallback", "".join(fallback))
+            .replace("$count", str(len(rows))).replace("$records", payload.replace("<", r"\u003c")))
+
+
+def render(data, metrics, *, transcripts=False):
+    body = dashboard(data, metrics, transcripts)
+    text = layout.page(TITLE, head(data) + body, depth=0, description=description())
+    text = text.replace("</head>", '<link rel="stylesheet" href="dashboard.css">\n</head>')
     return public_page(text, "").encode()
 
 

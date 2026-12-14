@@ -119,7 +119,7 @@ class PublicReportTests(unittest.TestCase):
     def test_render_has_real_results_and_no_external_requests(self):
         text = p.render(self.data, self.metrics).decode()
         self.assertIn(f"{p.trial_count()} trials", text)
-        self.assertIn("100%", text)
+        self.assertIn("100.0%", text)
         self.assertIn("photonic-waveguide-routing", text)
         # A canonical link names the page address; the browser does not load it.
         loads = re.findall(
@@ -130,7 +130,7 @@ class PublicReportTests(unittest.TestCase):
         self.assertFalse([u for u in loads if "//" in u or ":" in u])
         self.assertIn('src="report.js?v=', text)
 
-    def test_repeated_rounds_show_the_mean_first_then_each_round(self):
+    def test_repeated_rounds_keep_all_attempts_for_the_range(self):
         rounds = ("gpt-bench-b2a4d4a", "second-round")
         single = {a: r[:1] for a, r in p.SELECTION.items()}
         with mock.patch.dict(p.SELECTION, {**single, "codex": rounds}):
@@ -146,16 +146,28 @@ class PublicReportTests(unittest.TestCase):
                     row.update(passed=False, result_sha256="d" * 64)
             self.metrics["d" * 64] = {**self.metrics["c" * 64], "reward": 0}
             text = p.render(data, self.metrics).decode()
-        views = re.findall(r'<option value="(mean|r\d+)"', text)
-        self.assertEqual(views, ["mean", "r1", "r2"])
-        # 12 and 6 passes: the mean and the sample standard deviation per round.
-        self.assertIn("9.0 ± 4.2", text)
-        last = p.TASKS[-1]
-        row = re.search(rf'title="{last}">[^<]*</th>(.*?)</tr>', text.split("Passes per task")[1])
-        self.assertIn(">1/2<", row.group(1))
-        round_2 = text.split('id="agents"')[1].split('data-view-block="r2" hidden>')[1]
-        self.assertIn('data-tab-panel="s2-general"', round_2)
-        self.assertNotIn(">kmet</a>", round_2.split('data-tab-panel="s2-normalized"')[0])
+        rows = self.records(text)["rows"]
+        codex = [r for r in rows if r["agent"] == "codex"]
+        self.assertEqual(len(codex), 24)
+        self.assertEqual(sum(r["passed"] for r in codex), 18)
+        self.assertEqual(sum(r["passed"] for r in codex if r["run"] == 2), 6)
+        self.assertNotIn('data-view-block', text)
+
+    def records(self, text):
+        return json.loads(text.split('id="records">')[1].split('</script>')[0])
+
+    def test_dashboard_only_compares_execution_time(self):
+        text = p.render(self.data, self.metrics, transcripts=True).decode()
+        for label in ("Per round", "Per success", "Show range", "Pareto frontier"):
+            self.assertIn(label, text)
+        payload = self.records(text)
+        self.assertTrue(payload["transcripts"])
+        self.assertEqual(len(payload["rows"]), p.trial_count())
+        for row in payload["rows"]:
+            self.assertEqual(row["agent_ms"], self.metrics[row["result_sha256"]]["agent_ms"])
+            self.assertNotIn("run_ms", row)
+        self.assertNotIn("<dialog", text)
+        self.assertNotIn("run_ms", p.assets()["dashboard.js"].decode())
 
     def test_one_round_for_each_agent_has_no_round_tabs(self):
         with mock.patch.dict(p.SELECTION, {a: r[:1] for a, r in p.SELECTION.items()}):
@@ -203,13 +215,10 @@ class PublicReportTests(unittest.TestCase):
         self.metrics["c" * 64].update(
             agent_rss_max=3 * 2**30, agent_cpu_s=90.0, seconds_sampled=600.0
         )
-        agents = p.render(self.data, self.metrics).decode().split('id="agents"')[1]
-        for agent in p.SELECTION:
-            row = re.search(rf">{agent}</a></th>(.*?)</tr>", agents).group(1)
-            # Peak RAM, its maximum, 12 trials of 90 CPU seconds per round, 90 s / 600 s cores.
-            self.assertIn(">3.0 GiB</td>", row)
-            self.assertIn(">18 min 00 s ± 0 ms</td>", row)
-            self.assertIn(">0.15</td>", row)
+        records = self.records(p.render(self.data, self.metrics).decode())
+        for row in records["rows"]:
+            self.assertEqual(row["agent_rss_max"], 3 * 2**30)
+            self.assertEqual(row["agent_cpu_s"], 90.0)
         bad = copy.deepcopy(self.metrics)
         bad["c" * 64]["agent_rss_max"] = None
         with self.assertRaisesRegex(p.MissingMetrics, "agent_rss_max"):
