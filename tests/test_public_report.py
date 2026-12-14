@@ -158,7 +158,10 @@ class PublicReportTests(unittest.TestCase):
 
     def test_dashboard_only_compares_execution_time(self):
         text = p.render(self.data, self.metrics, transcripts=True).decode()
-        for label in ("Per round", "Per success", "Show range", "Pareto frontier"):
+        for label in (
+            "Per round", "Per success", "Show range", "Pareto frontier",
+            "Economics", "Resources", "Interactions",
+        ):
             self.assertIn(label, text)
         payload = self.records(text)
         self.assertTrue(payload["transcripts"])

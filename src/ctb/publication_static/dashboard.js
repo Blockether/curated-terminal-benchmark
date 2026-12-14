@@ -43,22 +43,59 @@ let success = false,
 const price = (v) => usd(v, success ? 3 : 2),
   unit = () => (success ? "per success" : "per round");
 const runs = (a) => [...new Set(group(a).map((r) => r.run))];
+const views = {
+  economics: {
+    xTitle: "Agent time · minutes",
+    yTitle: "API cost · USD",
+    xFormat: time,
+    yFormat: price,
+    xBest: "Fastest",
+    yBest: "Lowest cost",
+    note: "Agent time excludes setup and verification.",
+  },
+  resources: {
+    xTitle: "CPU time · seconds",
+    yTitle: "Peak RAM · MiB",
+    xFormat: (v) => `${fmt(v)} CPU s`,
+    yFormat: (v) => `${fmt(v, 0)} MiB`,
+    xBest: "Least CPU time",
+    yBest: "Lowest peak RAM",
+    note: "Both axes use logarithmic scales. Peak RAM is the maximum across trials, never divided by successes. Samizdat had a 6 GiB minimum allocation.",
+  },
+  interactions: {
+    xTitle: "Model calls",
+    yTitle: "Tool calls",
+    xFormat: (v) => `${fmt(v)} model`,
+    yFormat: (v) => `${fmt(v)} tool`,
+    xBest: "Fewest model calls",
+    yBest: "Fewest tool calls",
+    note: "Calls include failed attempts. Fewer calls do not necessarily mean lower cost.",
+  },
+};
+let view = views.economics;
+const viewButtons = document.querySelectorAll("[data-view]");
+viewButtons.forEach(
+  (button) =>
+    (button.onclick = () => {
+      view = views[button.dataset.view];
+      render();
+    }),
+);
 function metric(a, n = 0) {
   const g = group(a, "", n),
     wins = pass(g),
-    count = n ? 1 : runs(a).length,
-    d = success ? wins : count,
-    cost = sum(g, "cost"),
-    min = sum(g, "agent_ms") / 60000;
-  return {
-    a,
-    wins,
-    total: g.length,
-    count,
-    rate: wins / g.length,
-    cost: cost / d,
-    min: min / d,
-  };
+    d = success ? wins : n ? 1 : runs(a).length;
+  const avg = (key) => sum(g, key) / d;
+  const [x, y] =
+    view === views.resources
+      ? [
+          avg("agent_cpu_s"),
+          Math.max(...g.map((r) => r.agent_rss_max)) / 1048576,
+        ]
+      : view === views.interactions
+        ? [avg("provider_calls"), avg("tool_calls")]
+        : [avg("agent_ms") / 60000, avg("cost")];
+  return { a, wins, total: g.length, rate: wins / g.length, x, y };
 }
 function extent(g, k) {
   const v = g.map((p) => p[k]).filter(Number.isFinite);
@@ -66,10 +103,10 @@ function extent(g, k) {
 }
 function dominates(a, b) {
   return (
-    a.cost <= b.cost &&
-    a.min <= b.min &&
+    a.y <= b.y &&
+    a.x <= b.x &&
     a.rate >= b.rate &&
-    (a.cost < b.cost || a.min < b.min || a.rate > b.rate)
+    (a.y < b.y || a.x < b.x || a.rate > b.rate)
   );
 }
 let overview, selected;
@@ -83,12 +120,23 @@ function render() {
     q.samples = runs(q.a)
       .map((n) => metric(q.a, n))
       .filter((s) => !success || s.wins);
+  viewButtons.forEach((button) =>
+    button.setAttribute("aria-pressed", views[button.dataset.view] === view),
+  );
+  $("xtitle").textContent = `${view.xTitle} ${unit()}`;
+  $("ytitle").textContent =
+    view.yTitle + (view === views.resources ? "" : ` ${unit()}`);
+  $("viewNote").textContent = view.note;
+  $("plot").setAttribute(
+    "aria-label",
+    `${view.xTitle} and ${view.yTitle}. Select an agent to see its range.`,
+  );
   const low = (k) => stats.reduce((a, b) => (a[k] < b[k] ? a : b)),
-    cheap = low("cost"),
-    fast = low("min"),
+    x = low("x"),
+    y = low("y"),
     best = stats.reduce((a, b) => (a.rate > b.rate ? a : b));
   $("insight").innerHTML =
-    `Lowest cost: <b>${names[cheap.a]}</b> (${price(cheap.cost)} ${unit()}). Fastest: <b>${names[fast.a]}</b> (${time(fast.min)} ${unit()}). Highest pass rate: <b>${names[best.a]}</b> (${fmt(best.rate * 100)}%).`;
+    `${view.xBest}: <b>${names[x.a]}</b> (${view.xFormat(x.x)}). ${view.yBest}: <b>${names[y.a]}</b> (${view.yFormat(y.y)}). Highest pass rate: <b>${names[best.a]}</b> (${fmt(best.rate * 100)}%).`;
   draw();
   overview = $("insight").innerHTML;
   selected = null;
@@ -98,19 +146,36 @@ function draw() {
     w = area.clientWidth,
     h = area.clientHeight;
   if (!w || !stats.length) return;
-  $("ytitle").textContent = "API cost · USD " + unit();
-  $("xtitle").textContent = "Agent time · minutes " + unit();
   const show = $("ranges").checked;
   $("rangeNote").hidden = !show;
   const points = stats.filter(
-    (q) => Number.isFinite(q.cost) && Number.isFinite(q.min),
+    (q) => Number.isFinite(q.y) && Number.isFinite(q.x),
   );
   const all = show ? points.flatMap((q) => [q, ...q.samples]) : points;
   if (!all.length) {
     area.textContent = "No successful attempts.";
     return;
   }
-  function range(k, count) {
+  const logScale =
+    view === views.resources && all.every((q) => q.x > 0 && q.y > 0);
+  function scale(k, count) {
+    if (logScale) {
+      const [low, high] = extent(all, k);
+      const ticks = [];
+      for (
+        let exponent = Math.floor(Math.log10(low)) - 1;
+        exponent <= Math.ceil(Math.log10(high)) + 1;
+        exponent++
+      )
+        for (const multiple of [1, 2, 5]) ticks.push(multiple * 10 ** exponent);
+      const start = ticks.findLastIndex((v) => v < low / 1.05),
+        end = ticks.findIndex((v) => v > high * 1.05);
+      return {
+        ticks: ticks.slice(start, end + 1),
+        fraction: (v) =>
+          Math.log(v / ticks[start]) / Math.log(ticks[end] / ticks[start]),
+      };
+    }
     const ns = all.map((p) => p[k]),
       lo = Math.min(...ns),
       hi = Math.max(...ns),
@@ -118,54 +183,73 @@ function draw() {
       pow = 10 ** Math.floor(Math.log10(raw)),
       step =
         pow * [1, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10].find((v) => v * pow >= raw);
-    return [
-      Math.floor(lo / step - 0.17) * step,
-      Math.ceil(hi / step + 0.17) * step,
-      step,
-    ];
+    const start = Math.floor(lo / step - 0.17) * step,
+      end = Math.ceil(hi / step + 0.17) * step;
+    return {
+      ticks: Array.from(
+        { length: Math.round((end - start) / step) + 1 },
+        (_, i) => start + i * step,
+      ),
+      fraction: (v) => (v - start) / (end - start),
+    };
   }
-  const [l, r, dx] = range("min", w < 500 ? 4 : 7),
-    [b, t, dy] = range("cost", 5),
-    X = (v) => 43 + ((w - 62) * (v - l)) / (r - l),
-    Y = (v) => h - 31 - ((h - 58) * (v - b)) / (t - b);
+  const horizontal = scale("x", w < 500 ? 4 : 7),
+    vertical = scale("y", 5),
+    X = (v) => 43 + (w - 64) * horizontal.fraction(v),
+    Y = (v) => h - 31 - (h - 58) * vertical.fraction(v);
+  const tick = (v) => fmt(v, Math.abs(v - Math.round(v)) < 0.0001 ? 0 : 1);
   let svg = `<svg aria-hidden="true" font-size="11" fill="#5f5f5f">`;
-  for (let x = l; x <= r + 0.001; x += dx)
-    svg += `<path d="M${X(x)} 22 V${h - 31}" stroke="#e9dfd4"/><text x="${X(x)}" y="${h - 10}" text-anchor="middle">${fmt(x, Math.abs(x - Math.round(x)) < 0.0001 ? 0 : 1)}</text>`;
-  for (let y = b; y <= t + 0.0001; y += dy)
-    svg += `<path d="M43 ${Y(y)} H${w - 19}" stroke="#e1d6ca"/><text x="36" y="${Y(y) + 4}" text-anchor="end">${fmt(y, success ? 3 : 2)}</text>`;
+  for (const x of horizontal.ticks)
+    svg += `<path d="M${X(x)} 22 V${h - 31}" stroke="#e9dfd4"/><text x="${X(x)}" y="${h - 10}" text-anchor="middle">${tick(x)}</text>`;
+  for (const y of vertical.ticks)
+    svg += `<path d="M43 ${Y(y)} H${w - 21}" stroke="#e1d6ca"/><text x="36" y="${Y(y) + 4}" text-anchor="end">${view === views.economics ? fmt(y, success ? 3 : 2) : tick(y)}</text>`;
 
   const lines = [];
   if (show)
     for (const q of points) {
-      const x = X(q.min),
-        y = Y(q.cost),
-        [l, r] = extent(q.samples, "min").map(X),
-        [b, t] = extent(q.samples, "cost").map(Y);
+      const x = X(q.x),
+        y = Y(q.y),
+        [l, r] = extent(q.samples, "x").map(X),
+        [b, t] = extent(q.samples, "y").map(Y);
       lines.push([l, y - 3, r - l, 6], [x - 3, t, 6, b - t]);
       svg += `<path class="whisker" data-range="${q.a}" d="M${l} ${y}H${r} M${l} ${y - 5}v10 M${r} ${y - 5}v10 M${x} ${t}V${b} M${x - 5} ${t}h10 M${x - 5} ${b}h10" stroke="${q.front ? "#aa7500" : "#766d64"}" fill="none" stroke-width="1.5"/>`;
     }
   area.innerHTML = svg + "</svg>";
   const blocks = [];
-  for (const q of points) {
+  // Place the least flexible labels (nearest vertical edges) first.
+  const edge = (q) => Math.min(Y(q.y), h - Y(q.y));
+  for (const q of points.sort((a, b) => edge(a) - edge(b))) {
     const p = document.createElement("button"),
-      x = X(q.min),
-      y = Y(q.cost),
+      x = X(q.x),
+      y = Y(q.y),
       good = q.front;
     p.className = "point";
     p.style.cssText = `left:${x}px;top:${y}px;--p:${good ? "#ffc420" : "#fdf9f4"};--halo:${good ? "#ffc42045" : "#8a817820"}`;
     p.setAttribute(
       "aria-label",
-      `${names[q.a]} · ${q.wins}/${q.total} · ${price(q.cost)} · ${time(q.min)}`,
+      `${names[q.a]} · ${q.wins}/${q.total} · ${view.yFormat(q.y)} · ${view.xFormat(q.x)}`,
     );
     p.onclick = () => selectAgent(q.a);
     area.append(p);
-    p.innerHTML = `<span>${names[q.a]} &nbsp;${q.wins}/${q.total}<small>${price(q.cost)} · ${time(q.min)}</small></span>`;
+    p.innerHTML = `<span>${names[q.a]} &nbsp;${q.wins}/${q.total}<small>${view.yFormat(q.y)} · ${view.xFormat(q.x)}</small></span>`;
     const s = p.firstChild,
       sw = s.offsetWidth,
       sh = s.offsetHeight;
     let best;
     for (const side of x > w / 2 ? [-1, 1] : [1, -1])
-      for (const shift of [0, -sh, sh, -sh * 1.6, sh * 1.6]) {
+      for (const shift of [
+        0,
+        -sh,
+        sh,
+        -sh * 1.6,
+        sh * 1.6,
+        -2 * sh,
+        2 * sh,
+        -3 * sh,
+        3 * sh,
+        -4 * sh,
+        4 * sh,
+      ]) {
         const left = x + (side === 1 ? 17 : -17 - sw),
           top = y - sh / 2 + shift,
           over = (u, v, W, H) =>
@@ -174,9 +258,8 @@ function draw() {
           (left < 30 || left + sw > w || top < 0 || top + sh > h - 22
             ? 10000
             : 0) +
-          blocks.filter((d) => over(...d)).length * 500 +
-          points.filter((o) => over(X(o.min) - 9, Y(o.cost) - 9, 18, 18))
-            .length *
+          blocks.filter((d) => over(...d)).length * 1500 +
+          points.filter((o) => over(X(o.x) - 9, Y(o.y) - 9, 18, 18)).length *
             300 +
           lines.filter((o) => over(...o)).length * 32 +
           Math.abs(shift) * 0.4;
@@ -184,7 +267,7 @@ function draw() {
           best = { left, top, penalty, side };
       }
     s.style.cssText = `left:${best.left - x + 13}px;top:${best.top - y + 13}px;transform:none;text-align:${best.side === 1 ? "left" : "right"}`;
-    blocks.push([best.left, best.top, sw, sh]);
+    blocks.push([best.left - 2, best.top - 2, sw + 4, sh + 4]);
   }
 }
 function setExpanded(button, expanded) {
@@ -258,7 +341,7 @@ function selectAgent(a) {
       .join(" – ");
   selected = selected === a ? null : a;
   $("insight").innerHTML = selected
-    ? `<b>${names[a]}</b> · ${price(q.cost)} · ${time(q.min)} ${unit()}. Range: ${range("cost", price)} and ${range("min", time)}.`
+    ? `<b>${names[a]}</b> · ${view.xFormat(q.x)} ${unit()} · ${view.yFormat(q.y)}. Range: ${range("x", view.xFormat)} and ${range("y", view.yFormat)}.`
     : overview;
 }
 $("taskNote").textContent =
