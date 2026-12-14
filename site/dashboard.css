@@ -1,0 +1,523 @@
+button,
+summary,
+select,
+label {
+  cursor: pointer;
+}
+button,
+input,
+select {
+  color: inherit;
+  border-radius: 0;
+}
+button {
+  background: none;
+  border: none;
+  padding: 0;
+}
+button:hover,
+a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent-deep);
+  text-underline-offset: 4px;
+}
+button:focus-visible {
+  outline-offset: -2px;
+}
+input {
+  accent-color: var(--color-ink);
+}
+.spread,
+.controls,
+.flex,
+.switch,
+.key {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.spread {
+  justify-content: space-between;
+}
+.panel {
+  margin-top: 36px;
+}
+.panel h2 {
+  margin: 0;
+  max-width: none;
+}
+.head .lead {
+  max-width: none;
+}
+.action,
+.switch button,
+.filter input,
+.filter select {
+  background: var(--color-paper-2);
+  border: 1px solid var(--color-rule-2);
+  padding: 8px 13px;
+  font-size: 14px;
+  min-height: 40px;
+}
+.action {
+  font-weight: 600;
+  border-color: var(--color-ink);
+}
+.action:hover,
+.switch button:hover {
+  background: var(--color-accent-soft);
+  text-decoration: none;
+}
+.switch {
+  gap: 0;
+  flex-wrap: nowrap;
+}
+.switch button + button {
+  border-left: none;
+}
+.switch button[aria-pressed="true"] {
+  background: var(--color-accent);
+  font-weight: 600;
+  outline: 1px solid var(--color-ink);
+  outline-offset: -1px;
+}
+.controls,
+label,
+.key,
+.note,
+.panel > .hint,
+.drawer,
+.plain {
+  font-size: 14px;
+}
+.controls {
+  gap: 20px;
+}
+.key,
+.note,
+.panel > .hint {
+  color: var(--color-muted);
+}
+.note {
+  margin: 5px 0 14px;
+}
+.panel > .hint {
+  max-width: none;
+  margin: 10px 0 0;
+}
+.head-facts > div {
+  grid-template-columns: 6rem minmax(0, 1fr);
+}
+.head {
+  padding-block: 30px 20px;
+}
+.plotbox {
+  background: var(--color-paper-2);
+  border: 2px solid var(--color-ink);
+  box-shadow: var(--shadow-brand);
+  margin: 16px 6px 22px 0;
+  padding: 16px 22px 14px;
+}
+.axis,
+.point small,
+.data td,
+.data button[data-t],
+.dot + small,
+.data small {
+  font-family: var(--font-outlier);
+  font-variant-numeric: tabular-nums;
+}
+.axis {
+  font-size: 12px;
+  color: var(--color-muted);
+}
+.center {
+  text-align: center;
+}
+.point {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 26px;
+  height: 26px;
+  z-index: 2;
+  border-radius: 50%;
+}
+.point:before,
+.dot {
+  content: "";
+  border-radius: 50%;
+  border: 2px solid var(--color-ink);
+  background: var(--p, var(--color-paper-2));
+}
+.point:before {
+  position: absolute;
+  inset: 5px;
+  box-shadow: 0 0 0 5px var(--halo);
+}
+.point span {
+  position: absolute;
+  white-space: nowrap;
+  line-height: 1.45;
+  font-weight: 650;
+  font-size: 15px;
+  background: var(--color-paper-2);
+  padding: 3px 6px;
+}
+.point small {
+  display: block;
+  color: var(--color-muted);
+  font-size: 12px;
+  font-weight: 400;
+}
+.point:hover span,
+.point[aria-expanded="true"] span,
+.point:focus span {
+  background: var(--color-accent-soft);
+}
+.dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 6px;
+  vertical-align: -1px;
+}
+.dot.good {
+  background: var(--color-accent);
+}
+#plot {
+  height: clamp(310px, 38vh, 435px);
+  position: relative;
+  font-family: var(--font-outlier);
+}
+#plot svg {
+  width: 100%;
+  height: 100%;
+}
+.take {
+  border-top: 1px solid var(--color-rule);
+  margin-top: 16px;
+  padding-top: 12px;
+  font-size: 14px;
+  max-width: none;
+}
+.data th:not(:first-child),
+.data td:not(:first-child) {
+  text-align: right;
+}
+.data th button {
+  width: 100%;
+  padding: 11px 12px;
+  text-align: inherit;
+}
+.data td:first-child,
+.data td:nth-child(2) {
+  font-family: var(--font-body);
+}
+.data td:first-child {
+  position: sticky;
+  left: 0;
+  background: var(--color-paper-2);
+  z-index: 1;
+}
+.data small {
+  color: var(--color-muted);
+}
+.best {
+  box-shadow: inset 0 -6px var(--color-accent-soft);
+  font-weight: 650;
+}
+.ok {
+  color: var(--color-ok);
+}
+.fail {
+  color: var(--color-bad);
+}
+.heat td:not(:first-child) {
+  padding: 0;
+}
+.data.heat th:not(:first-child),
+.heat td button {
+  text-align: center;
+}
+.heat td button {
+  width: 100%;
+  min-width: 76px;
+  padding: 9px 16px;
+}
+.heat td button:hover,
+.heat td button[aria-expanded="true"] {
+  outline: 2px solid var(--color-ink);
+  outline-offset: -2px;
+}
+.h5 {
+  background: var(--color-ok-soft);
+  color: var(--color-ok);
+}
+.h4 {
+  background: var(--color-paper-2);
+}
+.h3 {
+  background: var(--color-accent-soft);
+}
+.h2,
+.h1,
+.h0 {
+  background: var(--color-bad-soft);
+  color: var(--color-bad);
+}
+.data tr.expand > td {
+  padding: 0;
+  position: static;
+  background: var(--color-paper-3);
+  white-space: normal;
+}
+.drawer {
+  border-left: 4px solid var(--color-accent);
+  background: var(--color-paper-3);
+  padding: 14px;
+  margin-top: 12px;
+  min-width: 0;
+}
+.expand .drawer {
+  margin: 0;
+}
+.drawer .spread {
+  margin-bottom: 10px;
+}
+.drawer h3 {
+  max-width: none;
+}
+.drawer .data td {
+  font-size: 13px;
+}
+.drawer .scroll {
+  max-height: 430px;
+}
+.drawer button,
+.data .plain {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.filter {
+  padding: 0 0 12px;
+}
+.filter > * {
+  max-width: 100%;
+}
+#log {
+  max-height: 550px;
+}
+#log thead {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+}
+details.panel {
+  margin: 0;
+  border-bottom: 1px solid var(--color-rule-2);
+}
+details.panel:first-of-type {
+  margin-top: 42px;
+  border-top: 1px solid var(--color-rule-2);
+}
+details.panel summary {
+  padding: 17px 0;
+  font-weight: 600;
+  font-size: 17px;
+}
+details[open].panel {
+  padding-bottom: 20px;
+}
+.method {
+  max-width: 850px;
+  font-size: 14px;
+}
+.method p {
+  margin: 6px 0 16px;
+  max-width: none;
+}
+.footer {
+  margin-top: 40px;
+  padding: 18px 0;
+  background: none;
+  font-size: 13px;
+}
+.panel .spread + .scroll {
+  margin-top: 14px;
+}
+.plain {
+  font-weight: 600;
+}
+.data .plain[aria-expanded="true"] {
+  background: var(--color-accent-soft);
+}
+.data tr.expand .data td:first-child {
+  position: static;
+}
+.data .expand .data tr:hover td {
+  background: var(--color-accent-soft);
+}
+@media (max-width: 720px) {
+  .plotbox {
+    padding: 12px 8px;
+  }
+  .point span {
+    font-size: 12px;
+    padding: 2px;
+  }
+  .point small,
+  .key .extra,
+  .data small {
+    display: none;
+  }
+  .key,
+  .axis {
+    font-size: 11px;
+  }
+  .controls {
+    gap: 10px;
+  }
+  .switch button {
+    padding: 7px 10px;
+  }
+  .panel {
+    margin-top: 27px;
+  }
+  .head-facts > div {
+    display: block;
+  }
+  .head-facts dt {
+    display: none;
+  }
+  .head .lead {
+    text-align: left;
+  }
+  .head {
+    padding-block: 22px 10px;
+  }
+  .brand {
+    font-size: 16px;
+  }
+  .topbar .action {
+    font-size: 12px;
+  }
+  .heat td button {
+    min-width: 49px;
+    padding: 10px 5px;
+  }
+  .data.heat td:first-child,
+  .data.heat thead th:first-child {
+    max-width: 120px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .data.heat th,
+  .data.heat td {
+    font-size: 12px;
+  }
+  .data.heat thead th:not(:has(button)) {
+    padding: 8px 5px;
+  }
+  .point {
+    font-size: 12px;
+  }
+  .axis.spread {
+    gap: 6px;
+  }
+  .expand .drawer {
+    width: calc(100vw - 40px);
+  }
+  .data tr.expand > td {
+    max-width: none;
+  }
+  .data td:first-child {
+    font-size: 12px;
+  }
+  #log .data td:first-child {
+    position: static;
+  }
+  .drawer .data td {
+    position: static;
+  }
+  .header-actions {
+    gap: 4px;
+  }
+}
+@media print {
+  .topbar {
+    position: static;
+  }
+  .controls,
+  .action,
+  .filter {
+    display: none;
+  }
+  .scroll {
+    overflow: visible;
+  }
+  .data td,
+  .data th button {
+    font-size: 10px;
+    padding: 5px;
+  }
+  * {
+    print-color-adjust: exact;
+  }
+}
+
+#compare h2 {
+  margin-bottom: 0;
+}
+.plotbox .take {
+  max-width: none;
+}
+.data .expand > td {
+  text-align: left;
+}
+.data .drawer {
+  white-space: normal;
+}
+.point:hover,
+.point:focus-visible {
+  z-index: 5;
+}
+#plot:has(.point:hover) .whisker {
+  opacity: 0.42;
+}
+.point:focus span {
+  outline: 1px solid var(--color-rule-2);
+}
+.data tr.expand > td {
+  position: static;
+  white-space: normal;
+}
+.data tr.expand .drawer table {
+  white-space: nowrap;
+}
+@media (max-width: 640px) {
+  .controls {
+    gap: 10px;
+  }
+  .controls label {
+    font-size: 12px;
+  }
+  .plotbox .axis {
+    font-size: 11px;
+  }
+  .plotbox .key {
+    gap: 8px;
+  }
+  .point span {
+    font-size: 11px;
+  }
+  .plotbox {
+    padding-inline: 6px;
+  }
+  #matrix .data.heat tr.expand > td {
+    max-width: none;
+  }
+  .data tr.expand .drawer {
+    overflow: auto;
+  }
+}
