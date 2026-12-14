@@ -160,7 +160,7 @@ class PublicReportTests(unittest.TestCase):
         text = p.render(self.data, self.metrics, transcripts=True).decode()
         for label in (
             "Per round", "Per success", "Show range", "Pareto frontier",
-            "Economics", "Resources", "Interactions",
+            "Economics", "Resources",
         ):
             self.assertIn(label, text)
         payload = self.records(text)
@@ -170,6 +170,7 @@ class PublicReportTests(unittest.TestCase):
             self.assertEqual(row["agent_ms"], self.metrics[row["result_sha256"]]["agent_ms"])
             self.assertNotIn("run_ms", row)
         self.assertNotIn("<dialog", text)
+        self.assertNotIn('data-view="interactions"', text)
         self.assertNotIn("Agent results", text)
         self.assertNotIn("Download CSV", text)
         self.assertNotIn("run_ms", p.assets()["dashboard.js"].decode())

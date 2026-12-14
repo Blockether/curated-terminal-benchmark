@@ -62,15 +62,6 @@ const views = {
     yBest: "Lowest peak RAM",
     note: "Both axes use logarithmic scales. Peak RAM is the maximum across trials, never divided by successes. Samizdat had a 6 GiB minimum allocation.",
   },
-  interactions: {
-    xTitle: "Model calls",
-    yTitle: "Tool calls",
-    xFormat: (v) => `${fmt(v)} model`,
-    yFormat: (v) => `${fmt(v)} tool`,
-    xBest: "Fewest model calls",
-    yBest: "Fewest tool calls",
-    note: "Calls include failed attempts. Fewer calls do not necessarily mean lower cost.",
-  },
 };
 let view = views.economics;
 const viewButtons = document.querySelectorAll("[data-view]");
@@ -92,9 +83,7 @@ function metric(a, n = 0) {
           avg("agent_cpu_s"),
           Math.max(...g.map((r) => r.agent_rss_max)) / 1048576,
         ]
-      : view === views.interactions
-        ? [avg("provider_calls"), avg("tool_calls")]
-        : [avg("agent_ms") / 60000, avg("cost")];
+      : [avg("agent_ms") / 60000, avg("cost")];
   return { a, wins, total: g.length, rate: wins / g.length, x, y };
 }
 function extent(g, k) {
