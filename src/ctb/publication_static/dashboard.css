@@ -304,6 +304,16 @@ label,
 .fail {
   color: var(--color-bad);
 }
+.heat {
+  table-layout: fixed;
+}
+.heat th:first-child {
+  width: 36%;
+}
+.heat td:first-child {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
 .heat td:not(:first-child) {
   padding: 0;
 }
