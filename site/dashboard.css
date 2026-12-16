@@ -243,8 +243,9 @@ label,
   line-height: 1.45;
   font-weight: 650;
   font-size: 15px;
-  background: var(--color-paper-2);
-  padding: 3px 6px;
+  background: transparent;
+  text-shadow: 0 0 2px var(--color-paper-2);
+  padding: 0 6px;
 }
 .point small {
   display: block;
