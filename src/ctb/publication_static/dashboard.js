@@ -235,7 +235,7 @@ function draw() {
     for (const start of positions) {
       const left = Math.max(40, Math.min(w - sw, start)),
         side = left + sw / 2 > x ? 1 : -1;
-      for (let top = 2; top + sh <= h - 24; top += 3) {
+      for (let top = 2; top + sh <= h - 35; top += 3) {
         const over = (u, v, W, H) =>
           left < u + W && left + sw > u && top < v + H && top + sh > v;
         const distance = (px, py) =>
