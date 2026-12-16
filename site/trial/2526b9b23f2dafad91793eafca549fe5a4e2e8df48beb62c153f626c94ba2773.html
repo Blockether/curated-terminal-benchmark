@@ -24,23 +24,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>bun-sourcemap-leak, pi | Curated Terminal-Bench 4.0</title>
 <meta name="description" content="The pi trial of bun-sourcemap-leak: times, costs, tool errors, the transcript and the verifier results.">
-<link rel="preload" href="../inter-latin.woff2?v=2f050e344a5c940ba3ca" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../jetbrains-mono-latin.woff2?v=2f050e344a5c940ba3ca" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../fonts.css?v=2f050e344a5c940ba3ca">
-<link rel="stylesheet" href="../tokens.css?v=2f050e344a5c940ba3ca">
-<link rel="stylesheet" href="../base.css?v=2f050e344a5c940ba3ca">
-<link rel="stylesheet" href="../report.css?v=2f050e344a5c940ba3ca">
+<link rel="preload" href="../inter-latin.woff2?v=32927df92ff00f060821" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../jetbrains-mono-latin.woff2?v=32927df92ff00f060821" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts.css?v=32927df92ff00f060821">
+<link rel="stylesheet" href="../tokens.css?v=32927df92ff00f060821">
+<link rel="stylesheet" href="../base.css?v=32927df92ff00f060821">
+<link rel="stylesheet" href="../report.css?v=32927df92ff00f060821">
 <noscript><style>.diagram { display: none; }</style></noscript>
 <link rel="preload" href="../transcripts.json" as="fetch" crossorigin>
 <link rel="preload" href="../transcripts/2526b9b23f2dafad91793eafca549fe5a4e2e8df48beb62c153f626c94ba2773.json.gz" as="fetch" crossorigin>
-<script src="../report.js?v=2f050e344a5c940ba3ca" defer></script>
-<script src="../viewer.js?v=2f050e344a5c940ba3ca" defer></script>
-<script src="../pele.global.js?v=2f050e344a5c940ba3ca" defer data-diagrams></script>
+<script src="../report.js?v=32927df92ff00f060821" defer></script>
+<script src="../viewer.js?v=32927df92ff00f060821" defer></script>
+<script src="../pele.global.js?v=32927df92ff00f060821" defer data-diagrams></script>
 </head>
 <body>
 <header class="topbar">
 <div class="container topbar-row">
-<a class="brand" href="../index.html"><img src="../logo.svg?v=2f050e344a5c940ba3ca" alt="" width="25" height="28">
+<a class="brand" href="../index.html"><img src="../logo.svg?v=32927df92ff00f060821" alt="" width="25" height="28">
 <span class="brand-word">BLOCKETHER<span class="brand-dot">.</span></span></a>
 </div>
 </header>
@@ -69,7 +69,7 @@
 </section>
 <section id="tools" class="block">
 <h2>Tools</h2>
-<div class="scroll"><table class="data sortable"><thead><tr><th scope="col" data-type="text"><button type="button" class="sort">Tool</button></th><th scope="col" class="num" data-type="num"><button type="button" class="sort">Calls</button></th><th scope="col" class="num" data-type="num"><button type="button" class="sort">Errors</button></th><th scope="col" class="num" data-type="num"><button type="button" class="sort">Total time</button></th><th scope="col" class="num" data-type="num"><button type="button" class="sort">Mean time</button></th></tr></thead><tbody><tr><th scope="row" class="mono" data-v="bash">bash</th><td class="num" data-v="24">24</td><td class="num bad" data-v="7">7</td><td class="num" data-v="2498.0">2.5 s</td><td class="num" data-v="104.08333333333333">104 ms</td></tr><tr><th scope="row" class="mono" data-v="read">read</th><td class="num" data-v="16">16</td><td class="num" data-v="0">0</td><td class="num" data-v="217.0">217 ms</td><td class="num" data-v="13.5625">14 ms</td></tr><tr><th scope="row" class="mono" data-v="edit">edit</th><td class="num" data-v="10">10</td><td class="num" data-v="0">0</td><td class="num" data-v="66.0">66 ms</td><td class="num" data-v="6.6">7 ms</td></tr><tr><th scope="row" class="mono" data-v="write">write</th><td class="num" data-v="4">4</td><td class="num" data-v="0">0</td><td class="num" data-v="18.0">18 ms</td><td class="num" data-v="4.5">4 ms</td></tr></tbody></table></div>
+<div class="scroll"><table class="data sortable"><thead><tr><th scope="col" data-type="text"><button type="button" class="sort">Tool</button></th><th scope="col" class="num" data-type="num"><button type="button" class="sort">Calls</button></th><th scope="col" class="num" data-type="num"><button type="button" class="sort">Errors</button></th><th scope="col" class="num" data-type="num"><button type="button" class="sort">Total time</button></th><th scope="col" class="num" data-type="num"><button type="button" class="sort">Mean time</button></th></tr></thead><tbody><tr><th scope="row" class="mono" data-v="bash">bash</th><td class="num" data-v="24">24</td><td class="num bad" data-v="7">7</td><td class="num" data-v="2498.0">2.5 s</td><td class="num" data-v="104.08333333333333">104 ms</td></tr><tr><th scope="row" class="mono" data-v="edit">edit</th><td class="num" data-v="10">10</td><td class="num" data-v="0">0</td><td class="num" data-v="66.0">66 ms</td><td class="num" data-v="6.6">7 ms</td></tr><tr><th scope="row" class="mono" data-v="read">read</th><td class="num" data-v="16">16</td><td class="num" data-v="0">0</td><td class="num" data-v="217.0">217 ms</td><td class="num" data-v="13.5625">14 ms</td></tr><tr><th scope="row" class="mono" data-v="write">write</th><td class="num" data-v="4">4</td><td class="num" data-v="0">0</td><td class="num" data-v="18.0">18 ms</td><td class="num" data-v="4.5">4 ms</td></tr></tbody></table></div>
 </section>
 
 <section id="errors" class="block">

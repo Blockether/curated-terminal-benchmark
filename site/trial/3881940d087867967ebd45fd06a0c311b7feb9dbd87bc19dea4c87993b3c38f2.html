@@ -24,23 +24,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>wal-recovery-ordering, samizdat | Curated Terminal-Bench 4.0</title>
 <meta name="description" content="The samizdat trial of wal-recovery-ordering: times, costs, tool errors, the transcript and the verifier results.">
-<link rel="preload" href="../inter-latin.woff2?v=2f050e344a5c940ba3ca" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../jetbrains-mono-latin.woff2?v=2f050e344a5c940ba3ca" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../fonts.css?v=2f050e344a5c940ba3ca">
-<link rel="stylesheet" href="../tokens.css?v=2f050e344a5c940ba3ca">
-<link rel="stylesheet" href="../base.css?v=2f050e344a5c940ba3ca">
-<link rel="stylesheet" href="../report.css?v=2f050e344a5c940ba3ca">
+<link rel="preload" href="../inter-latin.woff2?v=32927df92ff00f060821" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../jetbrains-mono-latin.woff2?v=32927df92ff00f060821" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts.css?v=32927df92ff00f060821">
+<link rel="stylesheet" href="../tokens.css?v=32927df92ff00f060821">
+<link rel="stylesheet" href="../base.css?v=32927df92ff00f060821">
+<link rel="stylesheet" href="../report.css?v=32927df92ff00f060821">
 <noscript><style>.diagram { display: none; }</style></noscript>
 <link rel="preload" href="../transcripts.json" as="fetch" crossorigin>
 <link rel="preload" href="../transcripts/3881940d087867967ebd45fd06a0c311b7feb9dbd87bc19dea4c87993b3c38f2.json.gz" as="fetch" crossorigin>
-<script src="../report.js?v=2f050e344a5c940ba3ca" defer></script>
-<script src="../viewer.js?v=2f050e344a5c940ba3ca" defer></script>
-<script src="../pele.global.js?v=2f050e344a5c940ba3ca" defer data-diagrams></script>
+<script src="../report.js?v=32927df92ff00f060821" defer></script>
+<script src="../viewer.js?v=32927df92ff00f060821" defer></script>
+<script src="../pele.global.js?v=32927df92ff00f060821" defer data-diagrams></script>
 </head>
 <body>
 <header class="topbar">
 <div class="container topbar-row">
-<a class="brand" href="../index.html"><img src="../logo.svg?v=2f050e344a5c940ba3ca" alt="" width="25" height="28">
+<a class="brand" href="../index.html"><img src="../logo.svg?v=32927df92ff00f060821" alt="" width="25" height="28">
 <span class="brand-word">BLOCKETHER<span class="brand-dot">.</span></span></a>
 </div>
 </header>
@@ -69,7 +69,7 @@
 </section>
 <section id="tools" class="block">
 <h2>Tools</h2>
-<div class="scroll"><table class="data sortable"><thead><tr><th scope="col" data-type="text"><button type="button" class="sort">Tool</button></th><th scope="col" class="num" data-type="num"><button type="button" class="sort">Calls</button></th><th scope="col" class="num" data-type="num"><button type="button" class="sort">Errors</button></th><th scope="col" class="num" data-type="num"><button type="button" class="sort">Total time</button></th><th scope="col" class="num" data-type="num"><button type="button" class="sort">Mean time</button></th></tr></thead><tbody><tr><th scope="row" class="mono" data-v="read_file">read_file</th><td class="num" data-v="18">18</td><td class="num" data-v="0">0</td><td class="num" data-v="156.0">156 ms</td><td class="num" data-v="8.666666666666666">9 ms</td></tr><tr><th scope="row" class="mono" data-v="edit_file">edit_file</th><td class="num" data-v="13">13</td><td class="num" data-v="0">0</td><td class="num" data-v="410.0">410 ms</td><td class="num" data-v="31.53846153846154">32 ms</td></tr><tr><th scope="row" class="mono" data-v="shell">shell</th><td class="num" data-v="12">12</td><td class="num bad" data-v="2">2</td><td class="num" data-v="8557.0">8.6 s</td><td class="num" data-v="713.0833333333334">713 ms</td></tr><tr><th scope="row" class="mono" data-v="task">task</th><td class="num" data-v="10">10</td><td class="num" data-v="0">0</td><td class="num" data-v="215.0">215 ms</td><td class="num" data-v="21.5">22 ms</td></tr><tr><th scope="row" class="mono" data-v="fetch_turn">fetch_turn</th><td class="num" data-v="2">2</td><td class="num" data-v="0">0</td><td class="num" data-v="10.0">10 ms</td><td class="num" data-v="5.0">5 ms</td></tr><tr><th scope="row" class="mono" data-v="plan">plan</th><td class="num" data-v="2">2</td><td class="num" data-v="0">0</td><td class="num" data-v="23.0">23 ms</td><td class="num" data-v="11.5">12 ms</td></tr><tr><th scope="row" class="mono" data-v="write_file">write_file</th><td class="num" data-v="2">2</td><td class="num" data-v="0">0</td><td class="num" data-v="44.0">44 ms</td><td class="num" data-v="22.0">22 ms</td></tr><tr><th scope="row" class="mono" data-v="done">done</th><td class="num" data-v="1">1</td><td class="num" data-v="0">0</td><td class="num" data-v="36.0">36 ms</td><td class="num" data-v="36.0">36 ms</td></tr><tr><th scope="row" class="mono" data-v="run_check">run_check</th><td class="num" data-v="1">1</td><td class="num" data-v="0">0</td><td class="num" data-v="22.0">22 ms</td><td class="num" data-v="22.0">22 ms</td></tr></tbody></table></div>
+<div class="scroll"><table class="data sortable"><thead><tr><th scope="col" data-type="text"><button type="button" class="sort">Tool</button></th><th scope="col" class="num" data-type="num"><button type="button" class="sort">Calls</button></th><th scope="col" class="num" data-type="num"><button type="button" class="sort">Errors</button></th><th scope="col" class="num" data-type="num"><button type="button" class="sort">Total time</button></th><th scope="col" class="num" data-type="num"><button type="button" class="sort">Mean time</button></th></tr></thead><tbody><tr><th scope="row" class="mono" data-v="done">done</th><td class="num" data-v="1">1</td><td class="num" data-v="0">0</td><td class="num" data-v="36.0">36 ms</td><td class="num" data-v="36.0">36 ms</td></tr><tr><th scope="row" class="mono" data-v="edit_file">edit_file</th><td class="num" data-v="13">13</td><td class="num" data-v="0">0</td><td class="num" data-v="410.0">410 ms</td><td class="num" data-v="31.53846153846154">32 ms</td></tr><tr><th scope="row" class="mono" data-v="fetch_turn">fetch_turn</th><td class="num" data-v="2">2</td><td class="num" data-v="0">0</td><td class="num" data-v="10.0">10 ms</td><td class="num" data-v="5.0">5 ms</td></tr><tr><th scope="row" class="mono" data-v="plan">plan</th><td class="num" data-v="2">2</td><td class="num" data-v="0">0</td><td class="num" data-v="23.0">23 ms</td><td class="num" data-v="11.5">12 ms</td></tr><tr><th scope="row" class="mono" data-v="read_file">read_file</th><td class="num" data-v="18">18</td><td class="num" data-v="0">0</td><td class="num" data-v="156.0">156 ms</td><td class="num" data-v="8.666666666666666">9 ms</td></tr><tr><th scope="row" class="mono" data-v="run_check">run_check</th><td class="num" data-v="1">1</td><td class="num" data-v="0">0</td><td class="num" data-v="22.0">22 ms</td><td class="num" data-v="22.0">22 ms</td></tr><tr><th scope="row" class="mono" data-v="shell">shell</th><td class="num" data-v="12">12</td><td class="num bad" data-v="2">2</td><td class="num" data-v="8557.0">8.6 s</td><td class="num" data-v="713.0833333333334">713 ms</td></tr><tr><th scope="row" class="mono" data-v="task">task</th><td class="num" data-v="10">10</td><td class="num" data-v="0">0</td><td class="num" data-v="215.0">215 ms</td><td class="num" data-v="21.5">22 ms</td></tr><tr><th scope="row" class="mono" data-v="write_file">write_file</th><td class="num" data-v="2">2</td><td class="num" data-v="0">0</td><td class="num" data-v="44.0">44 ms</td><td class="num" data-v="22.0">22 ms</td></tr></tbody></table></div>
 </section>
 
 <section id="errors" class="block">
