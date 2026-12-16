@@ -225,7 +225,7 @@ function draw() {
     );
     p.onclick = () => selectAgent(q.a);
     area.append(p);
-    p.innerHTML = `<span>${names[q.a]} &nbsp;${q.wins}/${q.total}<small>${view.yFormat(q.y)} · ${view.xFormat(q.x)}</small></span>`;
+    p.innerHTML = `<span>${names[q.a]} ${q.wins}/${q.total}<small>${view.yFormat(q.y)} · ${view.xFormat(q.x)}</small></span>`;
     const s = p.firstChild,
       sw = s.offsetWidth,
       sh = s.offsetHeight;
