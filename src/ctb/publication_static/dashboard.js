@@ -274,6 +274,7 @@ document.querySelectorAll('nav a[href^="#"]').forEach((link) => {
   });
 });
 function matrix() {
+  $("matrix").style.setProperty("--agents", agents.length);
   const ts = tasks.filter((t) => !$("hard").checked || fails(t));
   $("matrix").innerHTML = table(
     ["Task", ...Object.values(names)],

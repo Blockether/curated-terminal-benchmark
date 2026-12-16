@@ -118,6 +118,19 @@ def test_secret_patterns_fail_without_echoing_values(payload):
     assert payload.decode() not in str(error.value)
 
 
+def test_reviewed_fixture_only_matches_exact_log_and_assignment(monkeypatch):
+    sample = b"password='" + b"x" * 20 + b"'"
+    monkeypatch.setattr(guard, "FIXTURE_ASSIGNMENT", hashlib.sha256(sample).hexdigest())
+    reviewed = next(iter(guard.FIXTURE_LOGS))
+    guard.scan_stream(io.BytesIO(sample), set(), [0], evidence_hash=reviewed)
+    with pytest.raises(guard.UnsafeSeal):
+        guard.scan_stream(io.BytesIO(sample), set(), [0])
+    with pytest.raises(guard.UnsafeSeal):
+        guard.scan_stream(io.BytesIO(sample), {sample}, [0], evidence_hash=reviewed)
+    with pytest.raises(guard.UnsafeSeal):
+        guard.scan_stream(io.BytesIO(sample + b" " + sample.replace(b"x", b"y")), set(), [0], evidence_hash=reviewed)
+
+
 def test_known_secret_across_chunk_boundary():
     secret = b"unique-test-credential"
     payload = b" " * (1024 * 1024 - 5) + secret

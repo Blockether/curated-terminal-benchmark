@@ -17,14 +17,15 @@ MODEL = "openai/gpt-6.2-sol"
 #: The sealed rounds of each agent, in order: round 1 first. Each round has every task once.
 #: Add a round here only after it is sealed.
 #: Each agent has its own run `<agent>-<harness commit>`. An agent joins when its rounds are sealed.
-RUNS = {"codex": "46f9b5b", "opencode": "46f9b5b", "pi": "46f9b5b", "samizdat": "856fa47"}
-ROUNDS = {"codex": 5, "opencode": 5, "pi": 5, "samizdat": 5}
+RUNS = {"codex": "46f9b5b", "opencode": "46f9b5b", "pi": "46f9b5b", "samizdat": "856fa47", "kmet-eval-only": "856fa47"}
+ROUNDS = {"codex": 5, "opencode": 5, "pi": 5, "samizdat": 5, "kmet-eval-only": 5}
 SELECTION = {
     a: tuple(f"{a}-{RUNS[a]}/r{n}" for n in range(1, k + 1)) for a, k in ROUNDS.items()
 }
 #: Trials that infrastructure interrupted, repeated alone with the same harness commit:
 #: (agent, round, task) -> the round of the repeat. The repeat must have the same setup.
 REPLACED = {
+    ("kmet-eval-only", "kmet-eval-only-856fa47/r3", "bun-sourcemap-leak"): "kmet-eval-only-retry-856fa47/r1",
     ("codex", "codex-46f9b5b/r3", "mvcc-lsm-compaction"): "codex-retry-46f9b5b/r1",
     ("codex", "codex-46f9b5b/r3", "vf2-speedup-networkx"): "codex-retry-46f9b5b/r1",
     ("opencode", "opencode-46f9b5b/r5", "interleaved-vigenere"): "opencode-retry-46f9b5b/r1",
@@ -683,7 +684,7 @@ def agent_key(agent):
 
 def agent_names():
     """The display names of the selected programs, in the order of AGENTS."""
-    chosen = {name.split("-")[0] for name in SELECTION}
+    chosen = {agent_key(name) for name in SELECTION}
     return [label for key, (label, _, _) in AGENTS.items() if key in chosen]
 
 
