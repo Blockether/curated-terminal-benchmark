@@ -200,14 +200,19 @@ function draw() {
         y = Y(q.y),
         [l, r] = extent(q.samples, "x").map(X),
         [b, t] = extent(q.samples, "y").map(Y);
-      lines.push([l, y - 3, r - l, 6], [x - 3, t, 6, b - t]);
+      lines.push([l - 2, y - 7, r - l + 4, 14], [x - 7, t - 2, 14, b - t + 4]);
       svg += `<path class="whisker" data-range="${q.a}" d="M${l} ${y}H${r} M${l} ${y - 5}v10 M${r} ${y - 5}v10 M${x} ${t}V${b} M${x - 5} ${t}h10 M${x - 5} ${b}h10" stroke="${q.front ? "#aa7500" : "#766d64"}" fill="none" stroke-width="1.5"/>`;
     }
   area.innerHTML = svg + "</svg>";
   const blocks = [];
-  // Place the least flexible labels (nearest vertical edges) first.
-  const edge = (q) => Math.min(Y(q.y), h - Y(q.y));
-  for (const q of points.sort((a, b) => edge(a) - edge(b))) {
+  // Give tight clusters first choice of space on opposite sides.
+  const clearance = (q) =>
+    Math.min(
+      ...points
+        .filter((o) => o !== q)
+        .map((o) => Math.hypot(X(o.x) - X(q.x), Y(o.y) - Y(q.y))),
+    );
+  for (const q of points.sort((a, b) => clearance(a) - clearance(b))) {
     const p = document.createElement("button"),
       x = X(q.x),
       y = Y(q.y),
@@ -224,37 +229,46 @@ function draw() {
     const s = p.firstChild,
       sw = s.offsetWidth,
       sh = s.offsetHeight;
+    // Search near the dot first, including the gaps just between ranges.
     let best;
-    for (const side of x > w / 2 ? [-1, 1] : [1, -1])
-      for (const shift of [
-        0,
-        -sh,
-        sh,
-        -sh * 1.6,
-        sh * 1.6,
-        -2 * sh,
-        2 * sh,
-        -3 * sh,
-        3 * sh,
-        -4 * sh,
-        4 * sh,
-      ]) {
-        const left = x + (side === 1 ? 17 : -17 - sw),
-          top = y - sh / 2 + shift,
-          over = (u, v, W, H) =>
-            left < u + W && left + sw > u && top < v + H && top + sh > v;
+    const positions = [x + 17, x - 17 - sw, x - sw / 2, 40, w - sw];
+    for (const start of positions) {
+      const left = Math.max(40, Math.min(w - sw, start)),
+        side = left + sw / 2 > x ? 1 : -1;
+      for (let top = 2; top + sh <= h - 24; top += 3) {
+        const over = (u, v, W, H) =>
+          left < u + W && left + sw > u && top < v + H && top + sh > v;
+        const distance = (px, py) =>
+          Math.hypot(
+            Math.max(left - px, px - left - sw, 0),
+            Math.max(top - py, py - top - sh, 0),
+          );
+        const gap = distance(x, y);
+        // Don't let a neighbour's label look like it belongs to this dot.
+        const ambiguous = points.some(
+          (o) => o !== q && distance(X(o.x), Y(o.y)) < gap + 3,
+        );
         const penalty =
-          (left < 30 || left + sw > w || top < 0 || top + sh > h - 22
-            ? 10000
-            : 0) +
-          blocks.filter((d) => over(...d)).length * 1500 +
-          points.filter((o) => over(X(o.x) - 9, Y(o.y) - 9, 18, 18)).length *
-            300 +
-          lines.filter((o) => over(...o)).length * 32 +
-          Math.abs(shift) * 0.4;
+          blocks.filter((d) => over(...d)).length * 10000 +
+          points.filter((o) => distance(X(o.x), Y(o.y)) < 14).length * 2000 +
+          lines.filter((o) => over(...o)).length * 400 +
+          (ambiguous ? 60 : 0) +
+          gap +
+          Math.abs(top + sh / 2 - y) * 0.3;
         if (!best || penalty < best.penalty)
-          best = { left, top, penalty, side };
+          best = { left, top, penalty, side, gap };
       }
+    }
+    if (best.gap > 17) {
+      const endX = Math.max(best.left, Math.min(x, best.left + sw)),
+        endY = Math.max(best.top + 4, Math.min(y, best.top + sh - 4));
+      area
+        .querySelector("svg")
+        .insertAdjacentHTML(
+          "beforeend",
+          `<path d="M${x} ${y}L${endX} ${endY}" stroke="#766d64" stroke-dasharray="3 2"/>`,
+        );
+    }
     s.style.cssText = `left:${best.left - x + 13}px;top:${best.top - y + 13}px;transform:none;text-align:${best.side === 1 ? "left" : "right"}`;
     blocks.push([best.left - 2, best.top - 2, sw + 4, sh + 4]);
   }
