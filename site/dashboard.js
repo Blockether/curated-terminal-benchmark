@@ -134,7 +134,8 @@ function draw() {
   const area = $("plot"),
     w = area.clientWidth,
     h = area.clientHeight;
-  if (!w || !stats.length) return;
+  // ResizeObserver retries once the plot has room for both axes.
+  if (w <= 64 || h <= 58 || !stats.length) return;
   const show = $("ranges").checked;
   $("rangeNote").hidden = !show;
   const points = stats.filter(
@@ -259,6 +260,7 @@ function draw() {
           best = { left, top, penalty, side, gap };
       }
     }
+    if (!best) return; // A label cannot fit yet.
     if (best.gap > 17) {
       const endX = Math.max(best.left, Math.min(x, best.left + sw)),
         endY = Math.max(best.top + 4, Math.min(y, best.top + sh - 4));
