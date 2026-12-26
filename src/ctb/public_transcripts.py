@@ -28,6 +28,8 @@ REDACTED = "[REDACTED]"
 MAX_GZIP = 2 * 1024**2
 MAX_EXPANDED = 16 * 1024**2
 MAX_TOTAL = 128 * 1024**2
+# The viewer reads the whole manifest: about 260 bytes for each trial.
+MAX_MANIFEST = 1024**2
 # Free text is untrusted. These rules deliberately remove some benign examples too.
 RULES = tuple(
     re.compile(p)
@@ -157,6 +159,7 @@ def manifest_check(manifest, comparison):
         ):
             report.require(type(record[key]) is int and 0 < record[key] <= maximum)
     report.require(sum(r["expanded_bytes"] for r in manifest["transcripts"].values()) <= MAX_TOTAL)
+    report.require(len(report.encoded(manifest)) <= MAX_MANIFEST)
 
 
 def viewer_scripts(up, trial_id):

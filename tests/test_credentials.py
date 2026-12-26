@@ -103,3 +103,16 @@ def test_codex_never_uses_another_valid_codex_login(tmp_path):
 def test_jwt_expiry_is_read_and_opaque_tokens_give_none():
     assert credentials.jwt_exp_ms(jwt(100)) == 100_000
     assert credentials.jwt_exp_ms("opaque") is None
+
+
+def test_the_vis_login_is_the_one_account_file_of_the_provider(tmp_path):
+    # Vis moved its login from ~/.vis/openai-codex-auth.json to one file for each account.
+    folder = tmp_path / ".vis" / "auth" / "openai-codex"
+    assert credentials.vis_login(tmp_path) == folder
+    folder.mkdir(parents=True)
+    (folder / "account.json").write_text("{}")
+    (folder / "account.json.lock").write_text("")
+    assert credentials.vis_login(tmp_path) == folder / "account.json"
+    (folder / "other.json").write_text("{}")
+    with pytest.raises(credentials.CredentialError, match="2 accounts"):
+        credentials.codex_vis(60, credentials.vis_login(tmp_path))

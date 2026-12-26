@@ -1,4 +1,7 @@
+import re
 import unittest
+from pathlib import Path
+from unittest import mock
 
 from ctb import public_report as report
 from ctb import public_transcripts as pub
@@ -158,3 +161,28 @@ class TranscriptTests(unittest.TestCase):
     def test_duplicate_keys_rejected(self):
         with self.assertRaises(ValueError):
             pub.decode('{"schema":1,"schema":1}')
+
+    def test_the_viewer_accepts_the_published_manifest(self):
+        # Report: at 300 trials the manifest passed the 64 KiB limit of the viewer, and no
+        # transcript opened. Each other check had passed.
+        root = Path(__file__).resolve().parents[1]
+        viewer = (pub.STATIC / "viewer.js").read_text()
+        [limit] = re.findall(r"const MAX_MANIFEST = (\d+);", viewer)
+        self.assertEqual(int(limit), pub.MAX_MANIFEST)
+        size = len((root / "public/transcript-hashes.json").read_bytes())
+        self.assertLess(size, pub.MAX_MANIFEST)
+
+    def test_a_manifest_over_the_limit_of_the_viewer_is_refused(self):
+        row = {"sha256": "a" * 64, "bytes": 1, "expanded_bytes": 1, "events": 1, "checks": 1}
+        hashes = [f"{n:064x}" for n in range(3)]
+        comparison = {"rows": [{"result_sha256": h} for h in hashes]}
+        manifest = {"schema": pub.SCHEMA, "transcripts": dict.fromkeys(hashes, row)}
+        pub.manifest_check(manifest, comparison)
+        size = len(report.encoded(manifest))
+        with mock.patch.object(pub, "MAX_MANIFEST", size - 1), self.assertRaises(ValueError):
+            pub.manifest_check(manifest, comparison)
+
+    def test_the_viewer_tells_why_a_transcript_does_not_open(self):
+        viewer = (pub.STATIC / "viewer.js").read_text()
+        self.assertNotIn("catch (_)", viewer)
+        self.assertIn("error.message", viewer)

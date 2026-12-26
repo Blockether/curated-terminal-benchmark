@@ -33,8 +33,9 @@ unknown fields, missing or duplicate trials, extra files, hidden files, symlinks
 headers, trailing data and oversized expansion stop publication. The checker scans the decoded
 text again. It never needs benchmark credentials or access to raw local evidence.
 
-The browser downloads only the selected gzip file. It checks its hash and size before it
-expands it with `DecompressionStream`. All event content uses `textContent`, never HTML.
+The browser downloads the manifest and the selected gzip file. The viewer and the exporter have the
+same limit for the manifest (`MAX_MANIFEST`), so a manifest that no browser accepts is not published.
+It checks the hash and size of the gzip file before it expands it with `DecompressionStream`. All event content uses `textContent`, never HTML.
 There are no external assets or analytics. A current browser with gzip streaming support is required.
 
 The workflow uses SHA-pinned actions and no persisted checkout credentials. Its check job has

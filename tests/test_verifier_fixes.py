@@ -3,6 +3,7 @@
 import json
 import os
 import subprocess
+import sys
 from types import SimpleNamespace
 
 import pytest
@@ -411,3 +412,64 @@ def test_vf2_speed_gate_ignores_one_interrupted_measurement(tmp_path, monkeypatc
     monkeypatch.setattr(module, "fnx", solution(0.001))
     with pytest.raises(AssertionError, match="below the required"):
         gate.test_speed()
+
+
+# These verifiers run each test in a child process that has no rights.
+ISOLATED = ("session-window-debug", "vf2-speedup-networkx", "wal-recovery-ordering")
+
+CASES = """
+import os, signal
+def test_ok(): pass
+def test_assertion(): assert [1, 3, 2] == [1, 2, 3], "wrong order"
+def test_killed(): os.kill(os.getpid(), signal.SIGKILL)
+def test_exit(): os._exit(7)
+def test_long(): assert False, "x" * 200_000
+"""
+
+
+@pytest.mark.parametrize("name", ISOLATED)
+def test_a_failed_worker_names_its_reason(tmp_path, name):
+    # Report (issue 7): each failure was only "privilege-dropped worker did not report success".
+    source = (cli.TASK_FIXES / name / "tests" / "conftest.py").read_text()
+    for key, value in (("_NOBODY_UID", os.getuid()), ("_NOBODY_GID", os.getgid())):
+        source = source.replace(f"{key} = 65534", f"{key} = {value}")
+    (tmp_path / "conftest.py").write_text(source)
+    (tmp_path / "test_cases.py").write_text(CASES)
+    run = subprocess.run(
+        [sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider", "test_cases.py"],
+        cwd=tmp_path,
+        capture_output=True,
+        text=True,
+        timeout=30,
+        check=False,
+    )
+    assert "4 failed, 1 passed" in run.stdout
+    assert "wrong order" in run.stdout and "[1, 3, 2]" in run.stdout
+    assert "no result from the worker: signal 9" in run.stdout
+    assert "no result from the worker: exit code 7" in run.stdout
+    assert len(run.stdout) < 60_000
+
+
+@pytest.mark.parametrize(
+    ("file", "name", "wrong"),
+    [
+        (
+            "_hidden_outputs.py",
+            "test_p41_durable_suffix_storm_waits_for_prefix",
+            "for entry in [first] + rest] == list(range(1, 8))",
+        ),
+        ("_hidden_outputs.py", "test_scenario_14", "for key, value in updates:"),
+        ("_hidden_outputs.py", "test_scenario_15", "_m3_run_concurrent(engine2, updates)"),
+        (
+            "test_outputs.py",
+            "test_recovery_state_equals_last_value_per_key",
+            "for key, value in updates:",
+        ),
+    ],
+)
+def test_wal_tests_accept_each_order_of_concurrent_writers(file, name, wrong):
+    # Report (issue 7): these tests gave concurrent writers the order of their submission. A pause
+    # of a few milliseconds in one thread failed the reference solution too.
+    text = (cli.TASK_FIXES / "wal-recovery-ordering" / "tests" / file).read_text()
+    body = text.partition(f"def {name}(")[2].partition("    def test_")[0]
+    assert body and wrong not in body and "sorted(" in body

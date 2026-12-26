@@ -13,7 +13,20 @@ from dataclasses import dataclass
 from pathlib import Path
 
 HOME = Path.home()
-VIS_CODEX = HOME / ".vis" / "openai-codex-auth.json"
+
+
+def vis_login(home: Path) -> Path:
+    """The ChatGPT login of Vis: one JSON file for each account.
+
+    With no account or with more than one, this is the folder, and `_read` refuses it: a trial must
+    not guess which account pays.
+    """
+    folder = home / ".vis" / "auth" / "openai-codex"
+    accounts = sorted(folder.glob("*.json"))
+    return accounts[0] if len(accounts) == 1 else folder
+
+
+VIS_CODEX = vis_login(HOME)
 CODEX_CLI = HOME / ".codex" / "auth.json"
 #: Vis refreshes its 10-day ChatGPT token only in the last 5 minutes (REFRESH_MARGIN_MS).
 VIS_REFRESH_MARGIN_S = 240
@@ -90,7 +103,12 @@ def _require(access: Access, min_valid_s: int, source: Path, refresh_hint: str) 
 
 def _read(path: Path) -> dict:
     if not path.is_file():
-        raise CredentialError(f"Missing credential file: {path}")
+        accounts = len(list(path.glob("*.json"))) if path.is_dir() else 0
+        raise CredentialError(
+            f"{path} has {accounts} accounts; a trial needs one"
+            if accounts
+            else f"Missing credential file: {path}"
+        )
     return json.loads(path.read_text())
 
 
