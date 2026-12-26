@@ -1,4 +1,6 @@
 "use strict";
+// The exporter refuses a larger manifest (public_transcripts.MAX_MANIFEST).
+const MAX_MANIFEST = 1048576;
 (async () => {
   const status = document.getElementById("status");
   const root = new URL(".", document.currentScript.src);
@@ -19,7 +21,7 @@
     }
     const response = await fetch(new URL("transcripts.json", root), {credentials: "same-origin"});
     if (!response.ok) throw Error("Manifest unavailable");
-    const manifest = JSON.parse(new TextDecoder("utf-8", {fatal: true}).decode(await limited(response.body, 65536)));
+    const manifest = JSON.parse(new TextDecoder("utf-8", {fatal: true}).decode(await limited(response.body, MAX_MANIFEST)));
     const record = manifest.transcripts?.[id];
     const bounded = (n, max) => Number.isInteger(n) && n > 0 && n <= max;
     if (manifest.schema !== 3 || !record || !bounded(record.bytes, 2097152) ||
@@ -170,5 +172,9 @@
     document.getElementById("checks").replaceChildren(checks);
     document.dispatchEvent(new Event("ctb:transcript-loaded"));
     status.textContent = `${data.events.length} events · ${data.verification.length} checks · ${(compressed.length / 1024).toFixed(0)} KB downloaded`;
-  } catch (_) { status.textContent = "Transcript could not be verified or loaded. Use a current browser with gzip streaming support."; }
+  } catch (error) {
+    status.textContent = typeof DecompressionStream === "undefined"
+      ? "This browser cannot expand gzip streams. Use a current browser."
+      : `Transcript could not be verified or loaded: ${error.message}.`;
+  }
 })();
