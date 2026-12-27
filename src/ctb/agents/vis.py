@@ -10,6 +10,7 @@ import tarfile
 import tempfile
 import tomllib
 from pathlib import Path
+from typing import ClassVar
 
 from harbor.agents.installed.base import BaseInstalledAgent
 from harbor.environments.base import BaseEnvironment
@@ -126,7 +127,9 @@ def extensions_archive(build: dict) -> Path:
     The name digests EXTENSIONS, so a new extension pin builds a new archive.
     """
     pins = hashlib.sha256(json.dumps(EXTENSIONS, sort_keys=True).encode()).hexdigest()[:12]
-    return archive(build).with_name(build["asset"].replace("vis-agent", f"vis-extensions-{pins}", 1))
+    return archive(build).with_name(
+        build["asset"].replace("vis-agent", f"vis-extensions-{pins}", 1)
+    )
 
 
 def build_extensions(build: dict) -> Path:
@@ -158,7 +161,8 @@ def fetch(build: dict | None = None) -> Path:
             if build.get("release"):
                 command = ["gh", "release", "download", build["release"], "-p", build["asset"]]
             else:
-                command = ["gh", "run", "download", str(build["run_id"]), "-n", build["asset"]]
+                name = build.get("artifact", build["asset"])
+                command = ["gh", "run", "download", str(build["run_id"]), "-n", name]
             subprocess.run(command + ["-R", build["repo"], "-D", work], check=True)
             download = Path(work) / build["asset"]
             commit = stamp(download)[1]
@@ -169,7 +173,7 @@ def fetch(build: dict | None = None) -> Path:
             check(download, build)
             download.replace(target)
     check(target, build)
-    if not extensions_archive(build).is_file():
+    if "artifact" not in build and not extensions_archive(build).is_file():
         build_extensions(build)
     return target
 
@@ -388,8 +392,93 @@ class VisTeam(VisSolo):
         return "vis-team"
 
 
+class Vis(VisSolo):
+    """Vis 1.10 or later: one engine binary with the language tools and the runtimes in the bundle.
+
+    Its one-shot command has no --reasoning-effort and no JSON trace. The configuration sets the
+    effort, --json gives the totals of the run and --trajectory keeps its steps. The build pin of
+    the profile names the workflow `artifact` that holds the bundle.
+    """
+
+    PROFILE = "prompt-short"
+    ENGINE = "/installed-agent/vis-agent-native"
+    RESULT = f"{LOGS}/vis-result.json"
+    FOOTPRINT = files_footprint(package=(ENGINE,), runtime=("/installed-agent/runtimes",))
+    #: The thinking level of Vis that sends this effort to GPT.
+    LEVELS: ClassVar[dict[str, str]] = {"medium": "balanced"}
+
+    @staticmethod
+    def name() -> str:
+        return "vis"
+
+    def get_version_command(self) -> str:
+        return f"{self.ENGINE} --version"
+
+    async def install(self, environment: BaseEnvironment) -> None:
+        check(self.ARCHIVE, self.build)
+        await CuratedAgent.install(self, environment)
+
+    def command(self, instruction: str) -> str:
+        provider = PROVIDERS.get(self.family, self.family)
+        level = self.LEVELS[self.profile.get("effort", EFFORT)]
+        config = overlay(
+            {
+                "providers": [{"id": provider, "reasoning_level": level}],
+                "default_provider": provider,
+                "default_model": self.model,
+            },
+            self.profile.get("config", {}),
+        )
+        return (
+            f"mkdir -p $HOME/.vis && printf %s {shlex.quote(json.dumps(config))} "
+            f"> $HOME/.vis/config.yml && export VIS_HOME=$HOME/.vis && "
+            f"mkdir -m 700 -p {RUNTIME} && export VIS_RUNTIME_DIR={RUNTIME} && "
+            f"{self.ENGINE} -p --json --name {shlex.quote(self.profile_name)} "
+            f"--model {provider}/{self.model} --trajectory {TRAJECTORY} "
+            f"-- {shlex.quote(self.task_text(instruction))} "
+            f"> {self.RESULT} 2> {LOGS}/vis-stderr.log; status=$?; "
+            # The gateway outlives the command. Stop it, so it does not run beside the verifier.
+            f"{self.ENGINE} gateway stop > {LOGS}/vis-stop.log 2>&1; "
+            f"cp -R $HOME/.vis/logs {LOGS}/vis-logs 2>/dev/null; exit $status"
+        )
+
+    def populate_context_post_run(self, context: AgentContext) -> None:
+        path = self.logs_dir / "vis-result.json"
+        try:
+            result = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            return
+        tokens, cost = result.get("tokens") or {}, result.get("cost") or {}
+        context.n_input_tokens = count(tokens.get("input"))
+        context.n_cache_tokens = count(tokens.get("cached"))
+        context.n_output_tokens = count(tokens.get("output"))
+        # A subscription bills no price for each trial, so context.cost_usd stays None.
+        context.metadata = {
+            "vis": {
+                "model": self.model_name,
+                "profile": self.profile_name,
+                "build": {key: self.build[key] for key in ("run_id", "commit", "sha256")},
+                "status": result.get("status"),
+                "duration_ms": result.get("duration_ms"),
+                "iteration_count": result.get("iteration_count"),
+                "tokens": tokens,
+                "estimated_metered_api_cost_usd": cost.get("total_cost"),
+            }
+        }
+
+
+class VisPromptFull(Vis):
+    """The same Vis just before the short prompt."""
+
+    PROFILE = "prompt-full"
+
+    @staticmethod
+    def name() -> str:
+        return "vis-prompt-full"
+
+
 #: The default profile of each Vis agent of the matrix.
-AGENT_PROFILES = {cls.name(): cls.PROFILE for cls in (VisSolo, VisTeam)}
+AGENT_PROFILES = {cls.name(): cls.PROFILE for cls in (VisSolo, VisTeam, Vis, VisPromptFull)}
 
 
 def builds() -> list[dict]:

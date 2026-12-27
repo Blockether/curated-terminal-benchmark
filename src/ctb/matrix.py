@@ -34,6 +34,9 @@ AGENTS = {
     for spec in (
         AgentSpec("vis-solo", "ctb.agents.vis:VisSolo", ("openai",)),
         AgentSpec("vis-team", "ctb.agents.vis:VisTeam", ("openai",)),
+        # Vis with its short prompt, and the same Vis one commit earlier with the full prompt.
+        AgentSpec("vis", "ctb.agents.vis:Vis", ("openai",), experiment=True),
+        AgentSpec("vis-prompt-full", "ctb.agents.vis:VisPromptFull", ("openai",), experiment=True),
         AgentSpec(
             "codex",
             "ctb.agents.codex:Codex",

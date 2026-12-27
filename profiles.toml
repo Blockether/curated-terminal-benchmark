@@ -45,3 +45,15 @@ persist = true
 # Subagents of a one-shot run read the configuration, not --toggles: set both.
 config = { toggles = { council = true, subagents = true }, python = { environment = "project", dependency_sync = "never" } }
 path = ["/installed-agent"]
+
+# Vis 1.10 on two commits with only the prompt between them. The language tools and the runtimes
+# are in the bundle, so these profiles have no extensions. Council is always on in this Vis.
+[profiles.prompt-full]
+effort = "medium"
+config = { python = { environment = "project", dependency_sync = "never" } }
+build = { run_id = 52051904202, commit = "2ee297f36d0a73e9468d9670c902280a3c61f47d", artifact = "release-aarch64-unknown-linux-gnu", asset = "vis-1.10.0-aarch64-unknown-linux-gnu.tar.gz", sha256 = "4fda6d1a710fd66beee717b83f5c8106d1d2072973c6e2e1213fbafd480fbe12" }
+
+[profiles.prompt-short]
+effort = "medium"
+config = { python = { environment = "project", dependency_sync = "never" } }
+build = { run_id = 52051907264, commit = "5894b8b846bc6c1371dae118eaf93dd9e38fd51a", artifact = "release-aarch64-unknown-linux-gnu", asset = "vis-1.10.0-aarch64-unknown-linux-gnu.tar.gz", sha256 = "23add769b475308104f711178fb833543f2adc24a17ec963436eff540d94774e" }
