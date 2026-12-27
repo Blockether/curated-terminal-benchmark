@@ -536,8 +536,20 @@ class VisPromptFull(Vis):
         return "vis-prompt-full"
 
 
+class VisPromptCheck(VisPromptFull):
+    """The full prompt with one more sentence: check the real path, not a mock."""
+
+    PROFILE = "prompt-check"
+
+    @staticmethod
+    def name() -> str:
+        return "vis-prompt-check"
+
+
 #: The default profile of each Vis agent of the matrix.
-AGENT_PROFILES = {cls.name(): cls.PROFILE for cls in (VisSolo, VisTeam, Vis, VisPromptFull)}
+AGENT_PROFILES = {
+    cls.name(): cls.PROFILE for cls in (VisSolo, VisTeam, Vis, VisPromptFull, VisPromptCheck)
+}
 
 
 def builds() -> list[dict]:

@@ -53,6 +53,12 @@ effort = "medium"
 config = { python = { environment = "project", dependency_sync = "never" } }
 build = { run_id = 52051904202, commit = "2ee297f36d0a73e9468d9670c902280a3c61f47d", artifact = "release-aarch64-unknown-linux-gnu", asset = "vis-1.10.0-aarch64-unknown-linux-gnu.tar.gz", sha256 = "4fda6d1a710fd66beee717b83f5c8106d1d2072973c6e2e1213fbafd480fbe12" }
 
+# The full prompt with one more sentence. It asks for a check of the real path, not of a mock.
+[profiles.prompt-check]
+effort = "medium"
+config = { python = { environment = "project", dependency_sync = "never" } }
+build = { run_id = 52138806565, commit = "cf323c75ec5dc064ded9ca8bbc85f7acf09f5d97", artifact = "release-aarch64-unknown-linux-gnu", asset = "vis-1.10.0-aarch64-unknown-linux-gnu.tar.gz", sha256 = "d671ac9bc3dc91fbc59905ed8b5fd15372affb9acb1574f6933718b7cdc453b8" }
+
 [profiles.prompt-short]
 effort = "medium"
 config = { python = { environment = "project", dependency_sync = "never" } }

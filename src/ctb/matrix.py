@@ -37,6 +37,10 @@ AGENTS = {
         # Vis with its short prompt, and the same Vis one commit earlier with the full prompt.
         AgentSpec("vis", "ctb.agents.vis:Vis", ("openai",), experiment=True),
         AgentSpec("vis-prompt-full", "ctb.agents.vis:VisPromptFull", ("openai",), experiment=True),
+        # The full prompt and one sentence: check the real path under the conditions of the task.
+        AgentSpec(
+            "vis-prompt-check", "ctb.agents.vis:VisPromptCheck", ("openai",), experiment=True
+        ),
         AgentSpec(
             "codex",
             "ctb.agents.codex:Codex",

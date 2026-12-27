@@ -29,7 +29,7 @@ from ctb.agents.opencode import (
     watchdog_verdict,
 )
 from ctb.agents.pi import Pi, PiShellOnly, pi_auth_json
-from ctb.agents.vis import Vis, VisPromptFull, VisSolo, VisTeam
+from ctb.agents.vis import Vis, VisPromptCheck, VisPromptFull, VisSolo, VisTeam
 from ctb.agents.wisp import Wisp
 from ctb.cli import harbor_command
 from ctb.matrix import AGENTS, Trial
@@ -145,13 +145,14 @@ def test_vis_arms_use_the_task_python_and_keep_the_task_text():
     # Profiles without a note keep the task text as it is, after -p.
     assert "-p -- x >" in solo
     names = [AGENTS[name].harbor.rpartition(":")[2] for name in vis.AGENT_PROFILES]
-    assert names == ["VisSolo", "VisTeam", "Vis", "VisPromptFull"]
+    assert names == ["VisSolo", "VisTeam", "Vis", "VisPromptFull", "VisPromptCheck"]
     assert set(vis.AGENT_PROFILES.values()) <= set(vis.settings()["profiles"])
 
 
 def test_vis_of_today_sets_the_effort_in_its_configuration():
-    commands = [agent(cls, "openai/gpt-6.2-sol").command("do 'it'") for cls in (VisPromptFull, Vis)]
-    for name, command in zip(("prompt-full", "prompt-short"), commands, strict=True):
+    arms = {"prompt-full": VisPromptFull, "prompt-short": Vis, "prompt-check": VisPromptCheck}
+    commands = [agent(cls, "openai/gpt-6.2-sol").command("do 'it'") for cls in arms.values()]
+    for name, command in zip(arms, commands, strict=True):
         config = json.loads(command.split("printf %s ", 1)[1].split(" > ", 1)[0].strip("'"))
         # `balanced` is medium for GPT. This Vis refuses --reasoning-effort and the JSON trace.
         assert config["providers"] == [{"id": "openai-codex", "reasoning_level": "balanced"}]
@@ -162,7 +163,9 @@ def test_vis_of_today_sets_the_effort_in_its_configuration():
         # The status of the run is the status of the trial, not that of the gateway stop.
         assert command.index("status=$?") < command.index("gateway stop")
         assert command.endswith("exit $status")
+    # The arms differ only in the build, which has the prompt.
     assert commands[0].replace("prompt-full", "prompt-short") == commands[1]
+    assert commands[0].replace("prompt-full", "prompt-check") == commands[2]
 
 
 def test_vis_of_today_brings_its_c_library_for_an_older_image(monkeypatch, tmp_path):
