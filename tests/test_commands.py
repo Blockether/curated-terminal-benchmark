@@ -42,10 +42,7 @@ def agent(cls, model, logs=Path("/tmp/ctb-test-logs")):
 def test_vis_team_uses_the_gateway_path_with_council_on():
     team = agent(VisTeam, "openai/gpt-6.2-sol").command("do 'it'")
     solo = agent(VisSolo, "openai/gpt-6.2-sol").command("x")
-    assert (
-        "--name team --persist --toggles verbosity=low,council=true,subagents=true"
-        in team
-    )
+    assert "--name team --persist --toggles verbosity=low,council=true,subagents=true" in team
     assert "--db :memory" not in team
     assert "openai-codex/gpt-6.2-sol --reasoning-effort medium" in team
     assert "--name solo --db :memory --toggles verbosity=low,council=false" in solo
@@ -159,11 +156,50 @@ def test_vis_of_today_sets_the_effort_in_its_configuration():
         # `balanced` is medium for GPT. This Vis refuses --reasoning-effort and the JSON trace.
         assert config["providers"] == [{"id": "openai-codex", "reasoning_level": "balanced"}]
         assert "--reasoning-effort" not in command and "--full-trace" not in command
-        assert f"vis-agent-native -p --json --name {name} --model openai-codex/gpt-6.2-sol" in command
+        assert (
+            f"vis-agent-native -p --json --name {name} --model openai-codex/gpt-6.2-sol" in command
+        )
         # The status of the run is the status of the trial, not that of the gateway stop.
         assert command.index("status=$?") < command.index("gateway stop")
         assert command.endswith("exit $status")
     assert commands[0].replace("prompt-full", "prompt-short") == commands[1]
+
+
+def test_vis_of_today_brings_its_c_library_for_an_older_image(monkeypatch, tmp_path):
+    monkeypatch.setattr(vis, "check", lambda *_: None)
+    vis_agent = agent(Vis, "openai/gpt-6.2-sol", tmp_path)
+    vis_agent.build = {**vis_agent.build, "run_id": 7}
+    monkeypatch.setattr(vis, "ARTIFACTS", tmp_path)
+    vis_agent.ARCHIVE = vis.archive(vis_agent.build)
+    vis_agent.ARCHIVE.parent.mkdir(parents=True)
+    vis_agent.ARCHIVE.write_bytes(b"bundle")
+    vis_agent.exec_as_root = AsyncMock()
+    vis_agent._get_system_package_manager = AsyncMock(return_value="apt-get")
+    environment = AsyncMock()
+    with pytest.raises(FileNotFoundError, match="Missing Vis C library"):
+        asyncio.run(vis_agent.install(environment))
+    environment.upload_file.assert_not_awaited()
+    glibc = vis.glibc_archive(vis_agent.build)
+    assert glibc != vis_agent.ARCHIVE
+    glibc.write_bytes(b"glibc")
+    asyncio.run(vis_agent.install(environment))
+    uploads = [call.args for call in environment.upload_file.await_args_list]
+    assert uploads == [
+        (vis_agent.ARCHIVE, "/tmp/ctb-agent.tar.gz"),
+        (glibc, "/tmp/ctb-glibc.tar.gz"),
+    ]
+    # The bundle goes first, so the programs that load the new C library replace the old ones.
+    unpack = vis_agent.exec_as_root.await_args_list[-1].kwargs["command"]
+    assert unpack == vis.GLIBC_UNPACK
+
+
+@pytest.mark.parametrize(("have", "unpacks"), [("2.36", True), ("2.39", False), ("2.41", False)])
+def test_vis_replaces_the_c_library_only_when_it_is_too_old(have, unpacks):
+    stubs = f"getconf() {{ echo glibc {have}; }}; tar() {{ echo unpack; }}; chmod() {{ :; }}; rm() {{ :; }}; "
+    run = subprocess.run(
+        ["bash", "-c", stubs + vis.GLIBC_UNPACK], capture_output=True, text=True, check=True
+    )
+    assert run.stdout == ("unpack\n" if unpacks else "")
 
 
 def test_vis_of_today_reads_the_totals_of_its_result(tmp_path):
