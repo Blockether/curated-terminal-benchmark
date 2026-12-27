@@ -80,37 +80,6 @@ UNPACK = (
     f"{{ [ -f {UNPACKED} ] || {{ mkdir -p $HOME/.vis && "
     f"tar -xzf {EXTENSIONS_UPLOAD} -C $HOME/.vis && touch {UNPACKED}; }}; }}"
 )
-#: Vis 1.10 needs this glibc. An older task image gets the C library of GLIBC_IMAGE, for Vis only.
-GLIBC = "2.39"
-GLIBC_IMAGE = (
-    "docker.io/library/debian@"
-    "sha256:ce37a7687975666b0c8a9df65d81d466f03c8bc7296f4e1d36ecc5e4a592e0e7"
-)
-GLIBC_DIR = "/installed-agent/glibc"
-# Pack the C library and the two Vis programs that load it. The programs keep their code: only the
-# loader path and the library path in their headers change, so no child process sees the library.
-GLIBC_BUILD = """set -euo pipefail
-apt-get update -qq >/dev/null && apt-get install -y -qq patchelf libstdc++6 libgcc-s1 >/dev/null 2>&1
-mkdir -p /w/glibc /w/bundle && cd /w && tar -xzf "/x/$BUNDLE" -C bundle
-loader=$(basename "$(patchelf --print-interpreter bundle/vis-agent-native)")
-for lib in "$loader" libc.so.6 libm.so.6 libstdc++.so.6 libgcc_s.so.1 libdl.so.2 libpthread.so.0 \
-    librt.so.1 libresolv.so.2; do
-  cp -L "$(dirname "$(find /usr/lib -name libc.so.6 | head -n 1)")/$lib" glibc/
-done
-cd bundle
-programs=$(ls vis-agent-native runtimes/micropython/*/micropython)
-for program in $programs; do
-  patchelf --set-interpreter "$DIR/$loader" --set-rpath "$DIR" "$program"
-done
-tar -czf "/x/$OUT" $programs -C /w glibc
-"""
-#: Unpack that archive over the bundle, but only on an image with an older glibc.
-GLIBC_UNPACK = (
-    "have=$(getconf GNU_LIBC_VERSION | cut -d' ' -f2); "
-    f'if [ "$(printf \'%s\\n\' {GLIBC} "$have" | sort -V | head -n 1)" != {GLIBC} ]; then '
-    "tar -xzf /tmp/ctb-glibc.tar.gz -C /installed-agent && chmod -R a+rX /installed-agent; fi; "
-    "rm /tmp/ctb-glibc.tar.gz"
-)
 CHUNK = 1 << 20
 
 
@@ -179,26 +148,6 @@ def build_extensions(build: dict) -> Path:
     return target
 
 
-def glibc_archive(build: dict) -> Path:
-    """The local archive that lets this build run on an image with an older glibc."""
-    return archive(build).with_name(build["asset"].replace("vis-", "vis-glibc-", 1))
-
-
-def build_glibc(build: dict) -> Path:
-    """Pack the C library of GLIBC_IMAGE and the programs of the pinned bundle that load it."""
-    bundle, target = archive(build), glibc_archive(build)
-    partial = target.with_name(target.name + ".partial")
-    partial.unlink(missing_ok=True)
-    subprocess.run(
-        ["podman", "run", "--rm", "--platform", arch.PLATFORM, "-v", f"{bundle.parent}:/x"]
-        + ["-e", f"BUNDLE={bundle.name}", "-e", f"DIR={GLIBC_DIR}", "-e", f"OUT={partial.name}"]
-        + [GLIBC_IMAGE, "bash", "-c", GLIBC_BUILD],
-        check=True,
-    )
-    partial.replace(target)
-    return target
-
-
 def fetch(build: dict | None = None) -> Path:
     """Download the pinned release or workflow artifact, then check its commit and sha256.
 
@@ -224,10 +173,7 @@ def fetch(build: dict | None = None) -> Path:
             check(download, build)
             download.replace(target)
     check(target, build)
-    if "artifact" in build:
-        if not glibc_archive(build).is_file():
-            build_glibc(build)
-    elif not extensions_archive(build).is_file():
+    if "artifact" not in build and not extensions_archive(build).is_file():
         build_extensions(build)
     return target
 
@@ -470,12 +416,7 @@ class Vis(VisSolo):
 
     async def install(self, environment: BaseEnvironment) -> None:
         check(self.ARCHIVE, self.build)
-        glibc = glibc_archive(self.build)
-        if not glibc.is_file():
-            raise FileNotFoundError(f"Missing Vis C library {glibc}; run `uv run ctb fetch`.")
         await CuratedAgent.install(self, environment)
-        await environment.upload_file(glibc, "/tmp/ctb-glibc.tar.gz")
-        await self.exec_as_root(environment, command=GLIBC_UNPACK)
 
     def command(self, instruction: str) -> str:
         provider = PROVIDERS.get(self.family, self.family)
@@ -575,11 +516,6 @@ def run_record(agents: list[str]) -> dict:
             str(pin["run_id"]): file_sha256(extensions_archive(pin))
             for pin in builds()
             if extensions_archive(pin).is_file()
-        },
-        "glibc_sha256": {
-            str(pin["run_id"]): file_sha256(glibc_archive(pin))
-            for pin in builds()
-            if "artifact" in pin and glibc_archive(pin).is_file()
         },
         "profiles": {
             agent: {"name": AGENT_PROFILES[agent], **found["profiles"][AGENT_PROFILES[agent]]}
