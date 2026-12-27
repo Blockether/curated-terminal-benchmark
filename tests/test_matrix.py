@@ -55,7 +55,7 @@ def test_the_public_agent_list_names_every_harness_and_its_pause():
 
 def test_task_selectors():
     tasks = matrix.load_tasks()
-    assert len(matrix.select_tasks("easy", tasks)) == 6
+    assert len(matrix.select_tasks("easy", tasks)) == 5
     assert len(matrix.select_tasks("hard", tasks)) == 6
     assert matrix.select_tasks("music-harmony", tasks) == ["music-harmony"]
     with pytest.raises(ValueError, match="Unknown"):
