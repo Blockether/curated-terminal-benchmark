@@ -20,7 +20,7 @@ def test_staged_files_never_carry_a_refresh_token(tmp_path):
     )
     access = credentials.codex_vis(3600, path)
     staged = json.loads(credentials.vis_codex_file(access))
-    assert staged["access_token"] == "A" and staged["refresh_token"] == ""
+    assert staged["access_token"] == "A" and "R" not in staged["refresh_token"]
     assert '"R"' not in credentials.codex_auth_json(access)
     assert ':refresh ""' in credentials.kmet_auth_edn("openai-codex", access)
 

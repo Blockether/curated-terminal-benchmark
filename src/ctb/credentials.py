@@ -154,10 +154,11 @@ def codex_cli(min_valid_s: int, path: Path = CODEX_CLI, vis_path: Path = VIS_COD
 
 
 def vis_codex_file(access: Access) -> str:
+    """A Vis login that cannot rotate the host login. Vis refuses a file with an empty field."""
     return json.dumps(
         {
             "access_token": access.token,
-            "refresh_token": "",
+            "refresh_token": "not-in-the-benchmark",
             "expires_at_ms": access.expires_ms,
             "account_id": access.account_id,
             "saved_at": now_ms(),
