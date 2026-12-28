@@ -21,7 +21,7 @@ class PublicReportTests(unittest.TestCase):
 
     def comparison(self):
         return {
-            "schema": 2,
+            "schema": 3,
             "sources": {
                 a: [
                     {
@@ -44,6 +44,7 @@ class PublicReportTests(unittest.TestCase):
                     "passed": True,
                     "error": None,
                     "result_sha256": "c" * 64,
+                    "regraded": None,
                 }
                 for a, n, _ in p.selected()
                 for t in p.TASKS
@@ -72,7 +73,10 @@ class PublicReportTests(unittest.TestCase):
         # The environment stopped the trial before the agent was installed.
         row.update(error="RuntimeError", agent_version="unknown")
         with tempfile.TemporaryDirectory() as tmp:
-            out = Path(tmp)
+            # The temporary folder of macOS is behind a symbolic link, which `read` refuses.
+            out = Path(tmp).resolve()
+            (out / "public").mkdir()
+            (out / p.REGRADES).write_text('{"schema": 1, "rows": []}')
             for body in (seal, repeat):
                 body["digest"] = p.digest(body)
                 path = out / "results" / (body["round"] + ".json")
@@ -93,6 +97,74 @@ class PublicReportTests(unittest.TestCase):
         self.assertEqual(
             data["sources"]["codex"][0]["agent_version"], repeat["rows"][0]["agent_version"]
         )
+
+    def test_a_corrected_grade_is_a_pass_and_the_seal_keeps_the_first_grade(self):
+        root = Path(__file__).resolve().parents[1]
+        regrades = p.regrades(root)
+        rows = {r["result_sha256"]: r for r in p.from_seals(root)["rows"] if r["regraded"]}
+        self.assertEqual(set(rows), set(regrades))
+        sealed = {
+            row["result_sha256"]: row["reward"]
+            for agent, _, name in p.selected()
+            for _, row in p.round_trials(root, agent, name)[1]
+        }
+        for key, row in rows.items():
+            self.assertTrue(row["passed"])
+            self.assertEqual(sealed[key], 0)
+            self.assertEqual(row["regraded"]["test"], regrades[key]["test"])
+
+    def test_a_repeat_on_a_later_commit_needs_the_same_agent_side(self):
+        root = Path(__file__).resolve().parents[1]
+        [(old, new)] = p.VERIFIER_CHANGES
+        first = p.sealed(root, "kmet-856fa47/r1")["runs"][0]
+        again = p.sealed(root, "kmet-retry-856fa47/r1")["runs"][0]
+        self.assertEqual((first["commit"], again["commit"]), (old, new))
+        self.assertEqual(p.repeat_setup(first, first), p.repeat_setup(first, again))
+        self.assertIsNotNone(p.repeat_setup(first, again))
+        # Only the listed pair of commits, and only the verifier files can differ.
+        self.assertIsNone(p.repeat_setup(again, first))
+        self.assertIsNone(p.repeat_setup(first, {**again, "commit": "0" * 40}))
+        self.assertIsNone(p.repeat_setup(first, {**again, "timeout_multiplier": 1.0}))
+        pins = {**again["pins"], "effort": "high"}
+        self.assertIsNone(p.repeat_setup(first, {**again, "pins": pins}))
+
+    def test_a_corrected_grade_needs_its_evidence(self):
+        test = "test_release.py::test_wrong"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp).resolve()
+
+            def trial(name, reward, statuses):
+                folder = root / "jobs" / name / "t"
+                (folder / "verifier").mkdir(parents=True, exist_ok=True)
+                tests = [{"name": n, "status": s} for n, s in statuses.items()]
+                (folder / "verifier/ctrf.json").write_text(json.dumps({"results": {"tests": tests}}))
+                result = {
+                    "task_name": "terminal-bench/x",
+                    "exception_info": None,
+                    "verifier_result": {"rewards": {"reward": reward}},
+                }
+                raw = json.dumps(result).encode()
+                (folder / "result.json").write_bytes(raw)
+                return f"jobs/{name}/t/result.json", p.hashlib.sha256(raw).hexdigest()
+
+            first, _ = trial("r", 0, {test: "failed", "other": "passed"})
+            again, evidence = trial("regrade", 1, {test: "passed", "other": "passed"})
+            row = {"task": "terminal-bench/x", "error": None, "reward": 0, "result": first}
+            regrade = {"test": test, "evidence": again, "evidence_sha256": evidence}
+            p.check_regrade(root, row, regrade)
+            for wrong in ({"test": "other"}, {"evidence_sha256": "0" * 64}):
+                with self.assertRaises(ValueError):
+                    p.check_regrade(root, row, {**regrade, **wrong})
+            with self.assertRaises(ValueError):
+                p.check_regrade(root, {**row, "error": "RuntimeError"}, regrade)
+            # A second failed test is a real failure.
+            trial("r", 0, {test: "failed", "other": "failed"})
+            with self.assertRaises(ValueError):
+                p.check_regrade(root, row, regrade)
+            trial("r", 0, {test: "failed", "other": "passed"})
+            _, evidence = trial("regrade", 0, {test: "passed", "other": "failed"})
+            with self.assertRaises(ValueError):
+                p.check_regrade(root, row, {**regrade, "evidence_sha256": evidence})
 
     def test_only_an_error_or_unrecorded_usage_counts_as_interrupted(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -148,9 +220,9 @@ class PublicReportTests(unittest.TestCase):
             text = p.render(data, self.metrics).decode()
         rows = self.records(text)["rows"]
         codex = [r for r in rows if r["agent"] == "codex"]
-        self.assertEqual(len(codex), 24)
-        self.assertEqual(sum(r["passed"] for r in codex), 18)
-        self.assertEqual(sum(r["passed"] for r in codex if r["run"] == 2), 6)
+        self.assertEqual(len(codex), 2 * len(p.TASKS))
+        self.assertEqual(sum(r["passed"] for r in codex), len(p.TASKS) + half)
+        self.assertEqual(sum(r["passed"] for r in codex if r["run"] == 2), half)
         self.assertNotIn('data-view-block', text)
 
     def records(self, text):

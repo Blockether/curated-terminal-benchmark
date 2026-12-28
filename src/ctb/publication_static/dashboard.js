@@ -3,6 +3,7 @@ const icon = (path) =>
   `<svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="${path}"/></svg>`;
 const icons = {
   retry: "M3 4v6h6M3.5 10a9 9 0 1 1 2 8",
+  regraded: "M4 12.5l5 5L20 6.5",
   next: "M4 12h16m-6-6 6 6-6 6",
 };
 const $ = (id) => document.getElementById(id),
@@ -327,7 +328,10 @@ function trials(g) {
             (r.retry
               ? ` ${icon(icons.retry)}<span class="visually-hidden">Retry</span>`
               : ""),
-          `<span class="${r.passed ? "ok" : "fail"}">${r.passed ? "Passed" : "Failed"}</span>`,
+          `<span class="${r.passed ? "ok" : "fail"}">${r.passed ? "Passed" : "Failed"}</span>` +
+            (r.regraded
+              ? ` ${icon(icons.regraded)}<span class="visually-hidden">Corrected grade</span>`
+              : ""),
           usd(r.cost, 3),
           time(r.agent_ms / 60000),
           transcripts

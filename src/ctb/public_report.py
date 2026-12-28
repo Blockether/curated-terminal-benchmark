@@ -17,25 +17,46 @@ MODEL = "openai/gpt-6.2-sol"
 #: The sealed rounds of each agent, in order: round 1 first. Each round has every task once.
 #: Add a round here only after it is sealed.
 #: Each agent has its own run `<agent>-<harness commit>`. An agent joins when its rounds are sealed.
-RUNS = {"codex": "46f9b5b", "opencode": "46f9b5b", "pi": "46f9b5b", "samizdat": "856fa47", "kmet-eval-only": "856fa47"}
-ROUNDS = {"codex": 5, "opencode": 5, "pi": 5, "samizdat": 5, "kmet-eval-only": 5}
+RUNS = {
+    "codex": "46f9b5b",
+    "opencode": "46f9b5b",
+    "pi": "46f9b5b",
+    "samizdat": "856fa47",
+    "kmet": "856fa47",
+    "kmet-eval-only": "856fa47",
+}
+ROUNDS = {"codex": 5, "opencode": 5, "pi": 5, "samizdat": 5, "kmet": 5, "kmet-eval-only": 5}
 SELECTION = {
     a: tuple(f"{a}-{RUNS[a]}/r{n}" for n in range(1, k + 1)) for a, k in ROUNDS.items()
 }
 #: Trials that infrastructure interrupted, repeated alone with the same harness commit:
 #: (agent, round, task) -> the round of the repeat. The repeat must have the same setup.
 REPLACED = {
+    ("kmet", "kmet-856fa47/r1", "vf2-speedup-networkx"): "kmet-retry-856fa47/r1",
+    ("kmet", "kmet-856fa47/r2", "kv-live-surgery"): "kmet-retry-856fa47/r1",
+    ("kmet", "kmet-856fa47/r3", "react-lead-form"): "kmet-retry-856fa47/r1",
+    # The first repeat of this trial was interrupted too.
+    ("kmet", "kmet-856fa47/r5", "bun-sourcemap-leak"): "kmet-retry-856fa47/r2",
     ("kmet-eval-only", "kmet-eval-only-856fa47/r3", "bun-sourcemap-leak"): "kmet-eval-only-retry-856fa47/r1",
+    ("kmet-eval-only", "kmet-eval-only-856fa47/r3", "html-js-filter"): "kmet-eval-only-retry-856fa47/r2",
+    ("kmet-eval-only", "kmet-eval-only-856fa47/r4", "kv-live-surgery"): "kmet-eval-only-retry-856fa47/r2",
     ("codex", "codex-46f9b5b/r3", "mvcc-lsm-compaction"): "codex-retry-46f9b5b/r1",
     ("codex", "codex-46f9b5b/r3", "vf2-speedup-networkx"): "codex-retry-46f9b5b/r1",
-    ("opencode", "opencode-46f9b5b/r5", "interleaved-vigenere"): "opencode-retry-46f9b5b/r1",
     ("samizdat", "samizdat-856fa47/r5", "kv-live-surgery"): "samizdat-retry-856fa47/r1",
     ("samizdat", "samizdat-856fa47/r5", "session-window-debug"): "samizdat-retry-856fa47/r1",
+}
+#: (commit of the round, commit of its repeat) -> the tasks whose verifier changed between them.
+#: The agent side must be the same. 19f407e gives the reason of a failed test in three verifiers and
+#: accepts each LSN order of concurrent writers in wal-recovery-ordering; no other check changed.
+VERIFIER_CHANGES = {
+    (
+        "856fa4733fbaa9056e5f05070657b037c7f7e56f",
+        "19f407e0d5fd993eb1f4b6e5421e99d13ab24b2b",
+    ): ("session-window-debug", "vf2-speedup-networkx", "wal-recovery-ordering"),
 }
 TASKS = (
     "bun-sourcemap-leak",
     "html-js-filter",
-    "interleaved-vigenere",
     "kv-live-surgery",
     "music-harmony",
     "mvcc-lsm-compaction",
@@ -46,6 +67,10 @@ TASKS = (
     "vf2-speedup-networkx",
     "wal-recovery-ordering",
 )
+#: The tracked list of corrected grades. A trial is in it when it failed only one test, that test
+#: contradicts the instruction of the task, and its saved files pass with the corrected test.
+#: The seal of the trial keeps the first grade.
+REGRADES = "public/regrades.json"
 ERRORS = {
     None,
     "AgentTimeoutError",
@@ -98,9 +123,49 @@ def read(path):
     return json.loads(path.read_text(), object_pairs_hook=unique)
 
 
+def regrades(root):
+    """The corrected grades by the result hash of the first grade."""
+    data = read(root / REGRADES)
+    keys(data, ("schema", "rows"))
+    require(type(data["schema"]) is int and data["schema"] == 1 and type(data["rows"]) is list)
+    found = {}
+    for row in data["rows"]:
+        keys(row, ("result_sha256", "test", "evidence", "evidence_sha256"))
+        sha(row["result_sha256"])
+        sha(row["evidence_sha256"])
+        check_test_name(row["test"])
+        require(re.fullmatch(r"jobs/[a-z-]+/[A-Za-z0-9_-]+/result\.json", row["evidence"]))
+        require(row["result_sha256"] not in found)
+        found[row["result_sha256"]] = row
+    return found
+
+
+def check_test_name(value):
+    require(type(value) is str and re.fullmatch(r"[A-Za-z0-9_]+\.py(::[A-Za-z0-9_]+){1,2}", value))
+
+
+def failed_tests(trial):
+    """The names of the failed tests of a trial, from the CTRF report of its verifier."""
+    tests = read(trial / "verifier/ctrf.json")["results"]["tests"]
+    require(bool(tests))
+    return [t["name"] for t in tests if t["status"] not in ("passed", "skipped")]
+
+
+def check_regrade(root, row, regrade):
+    """Check the local evidence: one failed test in the trial, none in the regrade of its files."""
+    trial, again = (root / name for name in (row["result"], regrade["evidence"]))
+    require(row["error"] is None and row["reward"] == 0)
+    require(failed_tests(trial.parent) == [regrade["test"]])
+    require(hashlib.sha256(again.read_bytes()).hexdigest() == regrade["evidence_sha256"])
+    result = read(again)
+    require(result["task_name"] == row["task"] and result["exception_info"] is None)
+    require(result["verifier_result"]["rewards"]["reward"] == 1)
+    require(failed_tests(again.parent) == [])
+
+
 def validate(data):
     keys(data, ("schema", "sources", "rows"))
-    require(type(data["schema"]) is int and data["schema"] == 2)
+    require(type(data["schema"]) is int and data["schema"] == 3)
     keys(data["sources"], SELECTION)
     for agent, sources in data["sources"].items():
         require(type(sources) is list and len(sources) == len(SELECTION[agent]))
@@ -135,7 +200,7 @@ def validate(data):
     require(type(data["rows"]) is list and len(data["rows"]) == trial_count())
     seen = set()
     for row in data["rows"]:
-        keys(row, ("agent", "run", "task", "passed", "error", "result_sha256"))
+        keys(row, ("agent", "run", "task", "passed", "error", "result_sha256", "regraded"))
         require(type(row["agent"]) is str and row["agent"] in SELECTION)
         require(type(row["run"]) is int and 1 <= row["run"] <= len(SELECTION[row["agent"]]))
         require(type(row["task"]) is str and row["task"] in TASKS)
@@ -143,6 +208,11 @@ def validate(data):
         require(row["error"] is None or type(row["error"]) is str)
         require(row["error"] in ERRORS)
         sha(row["result_sha256"])
+        if row["regraded"] is not None:
+            keys(row["regraded"], ("test", "evidence_sha256"))
+            check_test_name(row["regraded"]["test"])
+            sha(row["regraded"]["evidence_sha256"])
+            require(row["passed"] and row["error"] is None)
         trial = row["agent"], row["run"], row["task"]
         require(trial not in seen)
         seen.add(trial)
@@ -162,6 +232,14 @@ def trial_run(seal, agent, row):
     return max(runs, key=lambda r: datetime.fromisoformat(r["started_at"]))
 
 
+def repeat_setup(first, again):
+    """The setup that a round and its repeat share, else None; VERIFIER_CHANGES names later commits."""
+    if (first["commit"], again["commit"]) in VERIFIER_CHANGES:
+        fixes = first["pins"]["task_fixes"]
+        again = {**again, "commit": first["commit"], "pins": {**again["pins"], "task_fixes": fixes}}
+    return setup_id(first) if setup_id(first) == setup_id(again) else None
+
+
 def sealed(root, name):
     seal = read(root / "results" / (name + ".json"))
     require(seal["digest"] == digest(seal) and seal["round"] == name)
@@ -174,7 +252,8 @@ def round_trials(root, agent, name):
     seal = sealed(root, name)
     trials = []
     for row in seal["rows"]:
-        if row["agent"] != agent:
+        # A seal can hold a task that is no longer in the comparison.
+        if row["agent"] != agent or row["task"].removeprefix("terminal-bench/") not in TASKS:
             continue
         repeat = REPLACED.get((agent, name, row["task"].removeprefix("terminal-bench/")))
         if repeat is None:
@@ -184,16 +263,22 @@ def round_trials(root, agent, name):
         [new] = [r for r in other["rows"] if r["agent"] == agent and r["task"] == row["task"]]
         # Only an interrupted trial is repeated, on the same task, agent and setup.
         # collect_metrics checks the local evidence of the interruption (interrupted).
-        require(new["task_checksum"] == row["task_checksum"])
+        first, again = trial_run(seal, agent, row), trial_run(other, agent, new)
+        verifiers = VERIFIER_CHANGES.get((first["commit"], again["commit"]), ())
+        require(
+            new["task_checksum"] == row["task_checksum"]
+            or row["task"].removeprefix("terminal-bench/") in verifiers
+        )
         # A trial that stopped before its agent was installed has the version "unknown".
         require(row["agent_version"] in (new["agent_version"], "unknown"))
-        require(setup_id(trial_run(other, agent, new)) == setup_id(trial_run(seal, agent, row)))
+        require(repeat_setup(first, again) is not None)
         trials.append((other, new))
     return seal, trials
 
 
 def from_seals(root):
-    data = {"schema": 2, "sources": {a: [] for a in SELECTION}, "rows": []}
+    data = {"schema": 3, "sources": {a: [] for a in SELECTION}, "rows": []}
+    corrected = regrades(root)
     for agent, run, name in selected():
         seal, trials = round_trials(root, agent, name)
         runs = agent_runs(seal, agent)
@@ -225,16 +310,21 @@ def from_seals(root):
             require(row["reward"] in (None, 0, 1))
             task = row["task"]
             require(task.startswith("terminal-bench/"))
+            regrade = corrected.pop(row["result_sha256"], None)
+            require(regrade is None or row["reward"] == 0)
             data["rows"].append(
                 {
                     "agent": agent,
                     "run": run,
                     "task": task.removeprefix("terminal-bench/"),
-                    "passed": row["reward"] == 1,
+                    "passed": row["reward"] == 1 or regrade is not None,
                     "error": row["error"],
                     "result_sha256": row["result_sha256"],
+                    "regraded": regrade and {k: regrade[k] for k in ("test", "evidence_sha256")},
                 }
             )
+    # Each corrected grade belongs to a published trial.
+    require(not corrected)
     return validate(data)
 
 
@@ -495,7 +585,8 @@ def validate_metrics(metrics, data):
             measurement(m[key], count=key in COUNTS)
         require(m["provider_timed"] <= m["provider_calls"])
         require(type(m["reward"]) in (int, float, type(None)) and m["reward"] in (None, 0, 1))
-        require(row["passed"] == (m["reward"] == 1))
+        # The metrics keep the reward of the seal, also for a corrected grade.
+        require((row["regraded"] is None) == (row["passed"] == (m["reward"] == 1)))
         require(
             type(m["started_at"]) is str and re.fullmatch(r"[0-9T:.+Z-]{19,40}", m["started_at"])
         )
@@ -548,9 +639,11 @@ def collect_metrics(root):
                 if r["agent"] == agent and r["task"].removeprefix("terminal-bench/") == task
             ]
             require(interrupted(root, row))
-    metrics = {}
+    metrics, corrected = {}, regrades(root)
     for agent, _, name in selected():
         for seal, row in round_trials(root, agent, name)[1]:
+            if regrade := corrected.get(row["result_sha256"]):
+                check_regrade(root, row, regrade)
             path = root / row["result"]
             require(path.resolve().is_relative_to((root / "jobs").resolve()))
             require(hashlib.sha256(path.read_bytes()).hexdigest() == row["result_sha256"])
@@ -613,7 +706,7 @@ def public_trials(data, metrics):
                     (x["round"] for x in source["replaced"] if x["task"] == r["task"]),
                     source["round"],
                 ),
-                "reward": m["reward"],
+                "reward": 1 if r["regraded"] else m["reward"],
                 "started_at": m["started_at"],
                 "version": source["agent_version"],
                 "error_message": None,
@@ -959,6 +1052,7 @@ def dashboard(data, metrics, transcripts):
         r = {k: t[k] for k in ("agent", "task", "run", "passed", "result_sha256", "version")}
         r.update({k: metrics[t["id"]][k] for k in fields})
         r["retry"] = t["round"] != data["sources"][t["agent"]][t["run"] - 1]["round"]
+        r["regraded"] = t["regraded"] is not None
         rows.append(r)
     names = {a: AGENTS[agent_key(a)][0] for a in data["sources"]}
     fallback = [('<table class="data"><thead><tr><th>Agent</th><th>Pass rate</th>'

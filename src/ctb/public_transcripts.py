@@ -172,6 +172,19 @@ def viewer_scripts(up, trial_id):
     )
 
 
+def regrade_note(trial):
+    """What a trial page says about a corrected grade; the verifier output below shows the first one."""
+    if not trial["regraded"]:
+        return ""
+    test = report.layout.esc(trial["regraded"]["test"].split("::")[-1])
+    return (
+        '<section id="regrade" class="block"><h2>Corrected grade</h2>'
+        f"<p>The first grade was a fail. The only failed test was <code>{test}</code>, and that test "
+        "contradicted the instruction of the task. We corrected the test and graded the saved files "
+        "of this trial again: all tests pass. The Verification tab shows the first grade.</p></section>"
+    )
+
+
 def static_files(comparison, manifest, metrics):
     fixed = report.expected(comparison, metrics)
     fixed["index.html"] = report.render(comparison, metrics, transcripts=True)
@@ -198,7 +211,7 @@ def static_files(comparison, manifest, metrics):
         text = report.layout.trial_page(trial)
         start = text.index('<section id="transcript"')
         end = text.index("</section>", start) + len("</section>")
-        text = text[:start] + transcript_body(trial["id"]) + text[end:]
+        text = text[:start] + regrade_note(trial) + transcript_body(trial["id"]) + text[end:]
         text = text.replace(
             "This harness records no event times, so there is no activity strip.",
             "Event times are not included in this normalized transcript view.",
