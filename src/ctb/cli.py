@@ -22,7 +22,7 @@ from pathlib import Path
 
 from blockether.vis.evals import HarborTrial, read_trial, read_trials, seal_round
 
-from ctb import arch, credentials, privacy, toolkit
+from ctb import arch, credentials, privacy, seal_guard, toolkit
 from ctb.agents import kmet, opencode, pi, samizdat, vis, wisp, xi
 from ctb.agents.base import EFFORT, min_token_seconds
 from ctb.matrix import (
@@ -48,35 +48,40 @@ VERIFIER = "ctb.verifier:Verifier"
 KMET_REPO = "https://github.com/kmetia/kmet-agent.git"
 # The kmet libraries in deps.edn. The bb build reads each one from a sibling checkout.
 KMET_LIBRARY = re.compile(r'kmet/([\w-]+)\s+\{:git/url\s+"([^"]+)"\s+:git/sha\s+"([0-9a-f]{40})"\}')
-SAMIZDAT_REPO = "https://github.com/yogthos/samizdat.git"
+SAMIZDAT_REPO = "https://github.com/samizdat-code/samizdat.git"
 # Task containers reach the host proxy here (Podman's name for the host).
 PROXY_HOST = "host.containers.internal"
-BB_MIN = "1.13.229"
+BB_MIN = "1.13.232"
 SRC = ARTIFACTS / "src"
-# The steps of samizdat's release.yml on ubuntu-22.04, without its test and smoke steps.
-SAMIZDAT_BUILD = (
+# deps.edn of samizdat names GitHub deps by SSH URL. Its release.yml lets git fetch them over HTTPS.
+GITHUB_HTTPS = {
+    "GIT_CONFIG_COUNT": "1",
+    "GIT_CONFIG_KEY_0": "url.https://github.com/.insteadOf",
+    "GIT_CONFIG_VALUE_0": "git@github.com:",
+}
+SAMIZDAT_PACKAGES = (
     "apt-get update -qq && apt-get install -y -qq curl git ca-certificates cmake g++ "
     "libsqlite3-dev libssl-dev zlib1g-dev >/dev/null && "
+)
+# The steps of samizdat's release.yml on ubuntu-22.04, without its test and smoke steps.
+SAMIZDAT_BUILD = (
     "jolt tui-native && "
     'LD_PRELOAD="$(g++ -print-file-name=libstdc++.so)" '
     "jolt -A:tui build -m samizdat.main -o samizdat"
 )
-# amd64: the jolt release. Jolt has no arm64 Linux release, so arm64 builds it from source.
+# The jolt release for arch.ARCH, checked against the SHA-256 that jolt publishes with it.
 JOLT_RELEASE = (
-    'curl -fsSL -o /tmp/jolt.tar.gz "https://github.com/jolt-lang/jolt/releases/download/'
-    '$JOLT_VERSION/jolt-$JOLT_VERSION-x86_64-linux.tar.gz" && '
+    f"jolt_archive=jolt-$JOLT_VERSION-{arch.GNU}-linux.tar.gz && "
+    'jolt_url="https://github.com/jolt-lang/jolt/releases/download/$JOLT_VERSION/$jolt_archive" && '
+    'curl -fsSL -o /tmp/jolt.tar.gz "$jolt_url" && '
+    'test "$(sha256sum /tmp/jolt.tar.gz | cut -d" " -f1)" = "$(curl -fsSL "$jolt_url.sha256" | cut -c1-64)" && '
     "mkdir -p /opt/jolt && tar xzf /tmp/jolt.tar.gz -C /opt/jolt && "
     'export PATH="$(dirname "$(find /opt/jolt -name jolt -type f -perm -u+x | head -1)"):$PATH" && '
 )
-JOLT_REPO = "https://github.com/jolt-lang/jolt.git"
 # The jolt of the build and the git deps of samizdat's project image, for the archive (samizdat.JOLT).
 JOLT_COPY = (
     'rm -rf /src/ctb-jolt && mkdir -p /src/ctb-jolt/bin && cp "$(command -v jolt)" /src/ctb-jolt/bin/ && '
     'cd "$(mktemp -d)" && JOLT_GITLIBS_DIR=/src/ctb-jolt/gitlibs jolt -Sdeps "$SDEPS" -P'
-)
-JOLT_BUILD = (
-    "apt-get update -qq && apt-get install -y -qq git make curl ca-certificates xz-utils "
-    "build-essential xxd uuid-dev libncurses-dev zlib1g-dev liblz4-dev >/dev/null && make build"
 )
 
 
@@ -148,21 +153,12 @@ def fetch_samizdat() -> Path:
         cache = SRC / f"samizdat-jolt-cache-{arch.ARCH}"
         cache.mkdir(parents=True, exist_ok=True)
         mounts = ["-v", f"{path}:/src", "-v", f"{cache}:/root/.jolt"]
-        if arch.ARCH == "amd64":
-            script = JOLT_RELEASE + SAMIZDAT_BUILD
-        else:
-            jolt = checkout(JOLT_REPO, samizdat.JOLT_VERSION, "jolt")
-            sh(["git", "submodule", "update", "--init", "--recursive", "-q"], cwd=jolt)
-            sh(
-                ["podman", "run", "--rm", "--platform", arch.PLATFORM, "-v", f"{jolt}:/jolt"]
-                + ["-w", "/jolt", "docker.io/library/ubuntu:22.04", "bash", "-c", JOLT_BUILD]
-            )
-            mounts += ["-v", f"{jolt}:/jolt:ro"]
-            script = "export PATH=/jolt/target/release:$PATH && " + SAMIZDAT_BUILD
+        script = SAMIZDAT_PACKAGES + JOLT_RELEASE + SAMIZDAT_BUILD
         sdeps = image_deps(path / "src/samizdat/repl/image.clj")
         sh(
             ["podman", "run", "--rm", "--platform", arch.PLATFORM, *mounts, "-w", "/src"]
             + ["-e", f"JOLT_VERSION={samizdat.JOLT_VERSION}", "-e", f"SDEPS={sdeps}"]
+            + [part for name, value in GITHUB_HTTPS.items() for part in ("-e", f"{name}={value}")]
             + ["docker.io/library/ubuntu:22.04", "bash", "-c", script + " && " + JOLT_COPY]
         )
         name = f"samizdat-{samizdat.VERSION}-{arch.GNU}-linux"
@@ -679,6 +675,40 @@ def harbor_trial(jobs: Path, trial: Trial) -> HarborTrial | None:
     return None
 
 
+def evidence_record(root: Path, path: Path) -> dict:
+    """Path, size and SHA-256 of one evidence file, or of the target of a symbolic link."""
+    name = path.relative_to(root).as_posix()
+    if path.is_symlink():
+        target = os.readlink(path)
+        raw = target.encode()
+        digest = hashlib.sha256(raw).hexdigest()
+        return {
+            "path": name,
+            "type": "symlink",
+            "target": target,
+            "bytes": len(raw),
+            "sha256": digest,
+        }
+    return {"path": name, "bytes": path.stat().st_size, "sha256": file_sha256(path)}
+
+
+def seal_evidence(root: Path, name: str) -> Path:
+    """Write results/<round>-transcripts-seal.json: the hash of each file of the round and its seal.
+
+    `ctb.seal_guard` checks this list and scans the files before a commit.
+    """
+    result = root / "results" / f"{name}.json"
+    files = [p for p in sorted((root / "jobs" / name).rglob("*")) if p.is_symlink() or p.is_file()]
+    body = {
+        "files": [evidence_record(root, p) for p in (*files, result)],
+        "seals": [{"round": name, "digest": json.loads(result.read_text())["digest"]}],
+    }
+    body["digest"] = seal_guard.digest(body)
+    out = result.with_name(f"{result.stem}-transcripts-seal.json")
+    out.write_text(json.dumps(body, indent=2) + "\n")
+    return out
+
+
 def seal(args: argparse.Namespace) -> None:
     """Write results/<round>.json once: run records, one row per trial and result hashes."""
     jobs = ROOT / "jobs" / args.round
@@ -700,6 +730,8 @@ def seal(args: argparse.Namespace) -> None:
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(body, indent=2) + "\n")
     print(f"sealed {len(body['rows'])} trials in {out.relative_to(ROOT)}, digest {body['digest']}")
+    path = seal_evidence(ROOT, args.round)
+    print(f"evidence of {args.round} in {path.relative_to(ROOT)}")
 
 
 def metrics(args: argparse.Namespace) -> None:

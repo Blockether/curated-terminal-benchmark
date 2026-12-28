@@ -47,7 +47,7 @@ AGENTS = {
             ("openai",),
             effort_kwarg=True,
             agent_kwargs=(f"reasoning_summary={REASONING_SUMMARY}",),
-            version="0.172.0",
+            version="0.180.0",
         ),
         AgentSpec("kmet", "ctb.agents.kmet:Kmet", ("openai",)),
         # The same kmet arm with only the eval tool selected.

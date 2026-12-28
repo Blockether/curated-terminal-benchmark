@@ -4,7 +4,7 @@ import json
 
 import pytest
 
-from ctb import arch, cli, credentials, matrix
+from ctb import arch, cli, credentials, matrix, seal_guard
 from ctb.agents import kmet
 
 
@@ -110,6 +110,7 @@ def write_result(root, job, reward):
         "task_checksum": "abc",
     }
     (trial_dir / "result.json").write_text(json.dumps(result))
+    return trial_dir / "result.json"
 
 
 def write_runs(root, dirty):
@@ -135,6 +136,24 @@ def test_seal_writes_rows_hashes_and_a_digest_once(root):
     assert digest == hashlib.sha256(json.dumps(sealed, sort_keys=True).encode()).hexdigest()
     with pytest.raises(SystemExit, match="already sealed"):
         cli.seal(run_args())
+
+
+def test_seal_lists_all_evidence_so_the_commit_audit_accepts_it(root):
+    write_runs(root, dirty=False)
+    result = write_result(root, "kmet__openai__html-js-filter", 1.0)
+    agent = result.parent / "agent"
+    agent.mkdir()
+    (agent / ".hidden").write_text("a log")
+    (agent / "link").symlink_to(".hidden")
+    cli.seal(run_args())
+    names = ("results/r.json", "results/r-transcripts-seal.json")
+    staged = {name: (root / name).read_bytes() for name in names}
+    listed = {f["path"]: f for f in json.loads(staged[names[1]])["files"]}
+    assert listed[agent.relative_to(root).as_posix() + "/link"]["target"] == ".hidden"
+    assert seal_guard.validate(root, staged, set()) == len(listed)
+    (agent / "later.txt").write_text("not in the list")
+    with pytest.raises(seal_guard.UnsafeSeal, match="omits a trial file"):
+        seal_guard.validate(root, staged, set())
 
 
 def test_seal_refuses_missing_trials_and_dirty_runs(root):

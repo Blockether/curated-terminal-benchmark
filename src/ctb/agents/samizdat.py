@@ -14,12 +14,11 @@ from ctb.agents.base import EFFORT, VERBOSITY, CuratedAgent, proxy_env
 from ctb.paths import ARTIFACTS
 from ctb.resources import files_footprint
 
-# The newest main commit on 30 November 2026; release v0.3.3 is older.
-COMMIT = "b9a0ca0e9850e30b542614d89bab551423e4f7c3"
+# The newest main commit on 28 December 2026; release v0.3.3 is older.
+COMMIT = "6242a8f6052f8639ca55cd1baf0387230b1a1f9e"
 VERSION = COMMIT[:8]
-# The latest jolt release, which samizdat CI also builds with; samizdat needs 0.8.32 or later. Jolt has no arm64 Linux release,
-# so `ctb fetch` builds this tag from source on arm64.
-JOLT_VERSION = "v0.8.32"
+# The latest jolt release on 28 December 2026, which samizdat CI also builds with.
+JOLT_VERSION = "v0.8.37"
 ARCHIVE_NAME = f"samizdat-{VERSION}-{arch.GNU}-linux.tar.gz"
 SAMIZDAT = f"/installed-agent/samizdat-{VERSION}-{arch.GNU}-linux/samizdat"
 # The eval tool evaluates in a `jolt nrepl-server` child (samizdat.repl.image), so the task needs jolt

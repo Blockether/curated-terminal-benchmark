@@ -423,9 +423,9 @@ def test_run_record_holds_the_engine(tmp_path, monkeypatch):
 
 def test_run_pins_hold_the_version_of_each_harness():
     assert cli.pins()["harnesses"] == {
-        "codex": "0.172.0",
-        "opencode": "2.4.3",
-        "pi": "1.7.0",
+        "codex": "0.180.0",
+        "opencode": "2.6.7",
+        "pi": "1.12.0",
         "xi": "0.6.0",
     }
 
@@ -500,7 +500,7 @@ def test_builtin_agents_get_effort_and_a_pinned_version_as_harbor_kwargs():
         "--ak",
         "reasoning_summary=auto",
         "--ak",
-        "version=0.172.0",
+        "version=0.180.0",
     ]
 
 
@@ -512,7 +512,7 @@ def test_agent_setup_gets_more_time_than_the_harbor_default():
 def test_opencode_and_pi_use_the_chatgpt_subscription_with_medium_effort():
     opencode = agent(OpenCode, "openai/gpt-6.2-sol")
     assert opencode.options.variant == "medium"
-    assert opencode._version == "2.4.3"
+    assert opencode._version == "2.6.7"
     # OpenCode 2 has no --variant flag; the variant follows the model after `#`.
     assert "--model='openai/gpt-6.2-sol#medium'" in opencode.run_command("x")
     pi = Pi(
@@ -521,7 +521,7 @@ def test_opencode_and_pi_use_the_chatgpt_subscription_with_medium_effort():
         reasoning_effort="medium",
     )
     assert pi.options.thinking == "medium"
-    assert pi._version == "1.7.0"
+    assert pi._version == "1.12.0"
     assert pi.model_connection.provider == "openai-codex"
     command = harbor_command(Trial(AGENTS["pi"], "openai", "t"), Path("/j"), 0.25)
     assert command[-2:] == ["--ak", "reasoning_effort=medium"]
@@ -648,7 +648,7 @@ def test_opencode_installs_the_pinned_opencode_2_package():
     opencode.ensure_system_dependencies = AsyncMock()
     opencode.exec_as_agent = fake_exec
     asyncio.run(opencode.install(None))
-    assert "npm i -g @opencode/cli@2.4.3 && opencode --version" in commands[0]
+    assert "npm i -g @opencode/cli@2.6.7 && opencode --version" in commands[0]
     assert "opencode-ai" not in commands[0]
 
 

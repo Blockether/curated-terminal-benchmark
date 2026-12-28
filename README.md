@@ -137,8 +137,8 @@ Runs consume subscription quota. Configure `CONTAINER_CONNECTION` and `DOCKER_HO
 natively in the Podman VM of an Apple Silicon Mac. The published task images are amd64 only, so
 `ctb.environment:Podman` builds each agent and verifier image from the task Dockerfile. The builds
 get `DOCKER_DEFAULT_PLATFORM`, so a cached base image of another CPU is not used. On a Podman host of another CPU the tasks run
-under emulation. `run` stops there unless you give `--allow-emulation`. On arm64 the
-Samizdat fetch builds Samizdat and Jolt from source in a container. Each run record
+under emulation. `run` stops there unless you give `--allow-emulation`. The Samizdat fetch
+builds Samizdat from source in a container with the Jolt release for that CPU. Each run record
 and seal holds `engine: {arch, emulated}`. The resource sampler runs from a file, so a process list
 in the task container shows its path and not its source.
 Most task Dockerfiles use moving tags and every build pulls. Thus each trial records the ID and digest of each base image
@@ -158,6 +158,7 @@ A round name `RUN/rN` puts round N in the run `RUN`: `jobs/RUN/rN/`. The report 
 The mean view also shows reliability: `Passed every round` counts the tasks that passed in each complete round, and `Passed any round` the tasks that passed in one or more. A mean of 6 can be 6 tasks that always pass, or 9 tasks that pass in two of three rounds. `ctb stats` prints the same two counts in the columns `every` and `any`.
 To add an agent to a run later, run it with the same round names.
 `seal` and `metrics` write `results/<round>.json` and `results/<round>-metrics.json`.
+`seal` also writes `results/<round>-transcripts-seal.json`, the hash of each evidence file. The commit hook checks these files and scans them for credentials.
 Run a trial that infrastructure interrupted again alone, at the same harness commit, under a new round name. `ctb seal` that round too.
 `REPLACED` in `src/ctb/public_report.py` names the repeat. The report uses it only for a trial with an error, or for a trial where a lost provider response left the usage of a call unrecorded, and only
 when the task checksum, the agent version and the setup are the same. The page shows the round of the repeat.
