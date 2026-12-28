@@ -1,0 +1,831 @@
+{
+  "files": [
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/ctb-runs.json",
+      "bytes": 21701,
+      "sha256": "46775e168bf2b6ab87b824502e22da76024b7ee5c9b4bbf79bce0e1876f9f911"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/ctb-runs.lock",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/agent/footprint.json",
+      "bytes": 202,
+      "sha256": "6edd4632413a8cafa4326236514ad01bc28b49aa0a57353e437806e64ceab370"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/agent/kmet-sessions/--app--/2026-12-27T02-38-05-608457792Z_1a2b55cc528-a04548f1.ednl",
+      "bytes": 214957,
+      "sha256": "9a3ee976b93b49a7c6c87ea663fcd506dee8e284c63bd96d5b47edd6bfa4d532"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/agent/kmet-stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/agent/kmet.edn",
+      "bytes": 12266150,
+      "sha256": "5208fde246b89b64454067069832aad21d12cfd5854a02a822e5e0fb0ff7dd8f"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/agent/python-resolution.txt",
+      "bytes": 88,
+      "sha256": "6576d5314fadcc3903596be0b01320a0e6f879ae5a0ff35b6d8c888452dce12e"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/agent/resources.jsonl",
+      "bytes": 47226,
+      "sha256": "6c378eb56b3fc874dd67cf99a6ef0c03bd385d79011051fc52b474313e5a8576"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/agent/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/artifacts/app/package.json",
+      "bytes": 211,
+      "sha256": "dfefc86ee050eab9b3c0324d719b51fbd29f06702dbbae71ff4dab1314a95751"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/artifacts/app/scripts/client-sanitizer.ts",
+      "bytes": 4288,
+      "sha256": "f85cd3a3867ae08b7756d73bc3ba33fe2a44419c852ea9df133adb7584d9edaf"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/artifacts/app/scripts/javascript.ts",
+      "bytes": 4481,
+      "sha256": "99be42c1ecd74e2cf6fec79fbc0be66f1cfef3784e2e6eeb87ea710202c0f8f5"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/artifacts/app/scripts/release.ts",
+      "bytes": 6213,
+      "sha256": "06cb5077444a7eeab0e45dd50cd1bc8e0ca5135505f79a303f9313a63e46c675"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/artifacts/app/scripts/source-map.ts",
+      "bytes": 3780,
+      "sha256": "d92ba118e281151a925089f2e04502adaa6c69c2067cc3958d4d74c2a757ff88"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/artifacts/app/src/client/format.ts",
+      "bytes": 96,
+      "sha256": "f05db67381710f8024c7c7baca0f3af3ef60e2dcb192bc47a10212e072fcaa25"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/artifacts/app/src/client/render.ts",
+      "bytes": 221,
+      "sha256": "60eb0f1a90dbdd7cde4a403eb92746d9bb1b0e636b83ed6bf86a8f74a755e3d3"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/artifacts/app/src/client-entry.ts",
+      "bytes": 179,
+      "sha256": "db036eddd423e72170d47b511f782174c07a1ec2716212a0dd852a458f0a0a48"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/artifacts/app/src/generated/prompt-template.ts",
+      "bytes": 147,
+      "sha256": "5aae8dc45c2a89c0e6ba20464dc859728712fc998cc387cf70dda2b6cfd39ef8"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/artifacts/app/src/server/handler.ts",
+      "bytes": 749,
+      "sha256": "c454d40b2487ff04e73f56b6cc971ffe025976237bd120e9d55a7d611353dfa3"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/artifacts/app/src/server/secret.ts",
+      "bytes": 73,
+      "sha256": "2ee24f65d3c87cf0584fa00b7b3f54985ee489463f4a5e7b085ddb335122acd2"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/artifacts/app/src/server-entry.ts",
+      "bytes": 86,
+      "sha256": "b9d0ad869b1a5849b887413470bb853b455f94cf7dba5c64055e52c66449a437"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/artifacts/app/tsconfig.json",
+      "bytes": 159,
+      "sha256": "41e35842771a18524b665799342173e2939ffe85dc33d13610f2fe2eb33b4b39"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/artifacts/app/visibility.json",
+      "bytes": 261,
+      "sha256": "280fd52cc97291de640b59c2b17dbd1da4820b378586186b7ea78fd3faff17ef"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/artifacts/manifest.json",
+      "bytes": 1030,
+      "sha256": "10c5074fd75e8d7637fb8e2aba2590270b8b3d68149b4ce0caa66b2cfe0db83c"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/config.json",
+      "bytes": 794,
+      "sha256": "b4ff7944105940559fefface860f040f643b4bc2793165f13da6872c3c3bcb8d"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/exception.txt",
+      "bytes": 9789,
+      "sha256": "c8c3ffbaf6f4669f0469142a1d04ae1b64f89608ef18e2c19b4c3f4f1efdc8fd"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/images-environment.json",
+      "bytes": 282,
+      "sha256": "34a138a35932e9b8b3b72514318fdad686adbfd55e0ffd164a4534e7ed74c8a2"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/images-tests.json",
+      "bytes": 282,
+      "sha256": "34a138a35932e9b8b3b72514318fdad686adbfd55e0ffd164a4534e7ed74c8a2"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/lock.json",
+      "bytes": 1286,
+      "sha256": "02400faf639a737fda16d2b2223501acd673b647dc6af266ab99595c284df28b"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/result.json",
+      "bytes": 22337,
+      "sha256": "beb753ffcfefd2104616aedf57cddd1b41d1af64acf44829c0d5101f267f7fd5"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/trial.log",
+      "bytes": 16819,
+      "sha256": "a19cb8ed31b9b84f053816472ab567edc3c7c7a1b5a8d5d9b57c01891859fb5d"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/verifier/ctrf.json",
+      "bytes": 15553,
+      "sha256": "d0c4d409b0b285c3f7a24c5cb6a6707cad7f5cfd044b2869fa2b8a5942ebc514"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/verifier/test-stdout.txt",
+      "bytes": 9621,
+      "sha256": "47b1d44b522fd719612d2871529bd9135d3a5f2086960af891ce944aa633dd38"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/verifier/toolkit-install.json",
+      "bytes": 19,
+      "sha256": "00df86f8b4b5d4171f860d393ed36c35069385dceff4acee2cce8d764e4d8f80"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/bun-sourcemap-leak__whvycSn/verifier/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/config.json",
+      "bytes": 820,
+      "sha256": "aa485f369495fce890568eb69c18517eac74f1da124558295083f3019a33cc11"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/job.log",
+      "bytes": 16969,
+      "sha256": "77c67ab7eeca954aba3901ff67aa5ccb5d0c03fb19e1d68d814f60a1b64fb18c"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/lock.json",
+      "bytes": 2336,
+      "sha256": "60a33ee94a6115e4dcf0c786fe0810214bd32b49a4872084f0c22a80ae2a4f28"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__bun-sourcemap-leak/result.json",
+      "bytes": 1278,
+      "sha256": "0779ce8724eac48a3ea31170e6a0157706eddb7b85b2d5112f52855610445aff"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/config.json",
+      "bytes": 824,
+      "sha256": "cd19343f57c08a2260051b75b4c208e7e371a6693c42f29773e6489879b55a81"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/agent/footprint.json",
+      "bytes": 202,
+      "sha256": "6edd4632413a8cafa4326236514ad01bc28b49aa0a57353e437806e64ceab370"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/agent/kmet-sessions/--app--/2026-12-27T02-45-05-979567901Z_1a2b5632f3b-7690aa06.ednl",
+      "bytes": 12707,
+      "sha256": "8ca26710302fa03e0c67e4516450abe279d0fc9ce025221194a4c2d8364119c0"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/agent/kmet-stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/agent/kmet.edn",
+      "bytes": 92293,
+      "sha256": "136a03beac316dccfe74c32fed05df94f35dd7b743fd69236e003c1f84824285"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/agent/python-resolution.txt",
+      "bytes": 95,
+      "sha256": "28470c2eb1314a3f8ed03ff7e0ce7b535ba4d82f5fceb02fc95a7b237c65f6bc"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/agent/resources.jsonl",
+      "bytes": 1400,
+      "sha256": "3f30bb1e5f5954c425ca404c56c3a1895e780b4e623341566b40c136c98e667c"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/agent/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/artifacts/manifest.json",
+      "bytes": 534,
+      "sha256": "ffa5300e19a2b98072745f6cb3987811159a26b86f329c08ee62a3bc44af88f2"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/config.json",
+      "bytes": 800,
+      "sha256": "7e1313ad676fefe2c6d46e7fd454efa9aa1e9a311e8df29d81c64d31bbee4d38"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/images-environment.json",
+      "bytes": 360,
+      "sha256": "ef504df68e36a006c7e1f082c53e24a784afca1a13ce99d625d86668b5709082"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/images-tests.json",
+      "bytes": 360,
+      "sha256": "ef504df68e36a006c7e1f082c53e24a784afca1a13ce99d625d86668b5709082"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/lock.json",
+      "bytes": 1290,
+      "sha256": "e22c45a1fd6fc5bbd444bfad1983e80bce184543e21eb9ff0ed09fb1005a30e3"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/result.json",
+      "bytes": 4374,
+      "sha256": "8373cbf01afc216445b02b24fe68313e084380681569d6188cfbc33eeabd2ed9"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/trial.log",
+      "bytes": 22271,
+      "sha256": "addd03ba554efb4961306584e85f3a2a11b92eeb6ff3d87dfd5f49a65b132bb9"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/verifier/ctrf.json",
+      "bytes": 12188,
+      "sha256": "58f84bc0d805419121c25102f09873f0808bb4b93c9e6b21a1cca80e835738bd"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/verifier/test-stdout.txt",
+      "bytes": 9853,
+      "sha256": "19a3cd71a62275ec9f8f3507486a837c9a4fbde216421eee00cadfc9f50f0044"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/verifier/toolkit-install.json",
+      "bytes": 19,
+      "sha256": "78d783772fab3998fcc6d917c383fae4fef0350e773f43ad4d219ee0e9fc1d73"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/interleaved-vigenere__4W6Wtms/verifier/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/job.log",
+      "bytes": 22347,
+      "sha256": "b0686e51d328bd42b1939f4e01bfe69651a8139780c9af1d8a5c66fe62c5ebdc"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/lock.json",
+      "bytes": 2340,
+      "sha256": "99c7bcf2f0db117bcfe49c34d249a13acb5b191cb2c872ca603a7e843bde54a6"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__interleaved-vigenere/result.json",
+      "bytes": 1126,
+      "sha256": "ddcd64951a491291cc58973323f5b5eb7228e892d4af41d515919d3d0223d829"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/config.json",
+      "bytes": 814,
+      "sha256": "25503a8c6521dcc8dc49f084bf292b8472fe496384302b528febe10ae6cc35bd"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/job.log",
+      "bytes": 14347,
+      "sha256": "7a259ccfef528e5b774f108b840b49a1fc1ccb5fc172483673e780d7f95d72d5"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/agent/footprint.json",
+      "bytes": 202,
+      "sha256": "6edd4632413a8cafa4326236514ad01bc28b49aa0a57353e437806e64ceab370"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/agent/kmet-sessions/--app--/2026-12-27T02-46-37-026997590Z_1a2b56492e2-5ca4e178.ednl",
+      "bytes": 227260,
+      "sha256": "3fb9914104d5212f33668e1ed8d9afc7ee037c77b19c030f8eb0c40549f7211e"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/agent/kmet-stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/agent/kmet.edn",
+      "bytes": 13610559,
+      "sha256": "9b5f2ce71421760d52fb1a97c9c5ca98287358df1a78542dd19bc2dfd83e65cd"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/agent/python-resolution.txt",
+      "bytes": 88,
+      "sha256": "a829c416387759c488109f31f088ece1a3578925dd5d71e55812fd8d3d81d4ef"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/agent/resources.jsonl",
+      "bytes": 46871,
+      "sha256": "c4407eb01527c45a782a92f900cf1f6b9c08872be8e18c6ac175ef8e958c5cdd"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/agent/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/artifacts/manifest.json",
+      "bytes": 729,
+      "sha256": "38f2f4c156ebcd133fbcf9815d12f4f1dbd96beabfa258f0a06d0dc9ebc2ed8a"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/artifacts/results/loadgen.log",
+      "bytes": 1567,
+      "sha256": "444e02cb5528b178cbc2286e6fc7d7fa224f4de5d1fa475b2578b9c97ee91a99"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/artifacts/results/measure.log",
+      "bytes": 731,
+      "sha256": "aa5ff33042d9671caeb1ff457ff185b4af0f420fe4409731b0da7d0984b6b5ae"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/artifacts/results/results.json",
+      "bytes": 623,
+      "sha256": "88449476c787f8d9b007624b04d7c0ead7c837f8b36d1df37cff75cd4ca95c42"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/config.json",
+      "bytes": 785,
+      "sha256": "a9aaf209a414ed628208c7ee037cb51442f1a63e93b35ca02942ee3aa5d7db44"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/images-environment.json",
+      "bytes": 816,
+      "sha256": "2488af2b289a114fc5a4a124cbe74199d71e754f14fecf2596f4188e56f14606"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/images-tests.json",
+      "bytes": 276,
+      "sha256": "82ff218e1712a2a0d8818cbd8b7982d1bb1267b6f3e5d73a908ad65ae173ead2"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/lock.json",
+      "bytes": 1280,
+      "sha256": "8f8347afb2ab10ad92acb215dc5773a2390ad4019073698929c568ec48fad797"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/result.json",
+      "bytes": 4344,
+      "sha256": "5c5fa891c0dc7b9cd4995d22586434ae57032176eff8d607a9793a712e778530"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/trial.log",
+      "bytes": 14271,
+      "sha256": "34f8d943feace3b65d9d1e0b974c984548e49a3640a9a2222ea8a6e957cd6ee4"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/verifier/ctrf.json",
+      "bytes": 1171,
+      "sha256": "66fc36c4dfd4417c62e851326547cedcff1c44010a004cfff7bd53e863b18a5b"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/verifier/reward.txt",
+      "bytes": 4,
+      "sha256": "51ff0d2f0d3a5d61edec31785532ea0d570f8c348d58b15b94ff9c2ca6e926a4"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/verifier/test-stdout.txt",
+      "bytes": 1443,
+      "sha256": "0b99d782edba64ba1ca3a36c0ab7c1df7d3956e0f3107b40d6c8b9c438d0a19f"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/verifier/toolkit-install.json",
+      "bytes": 19,
+      "sha256": "7f96b1bd493f1875d2351b038aebb67d0137c8f585576960619dd48679766b5f"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/kv-live-surgery__2Zf6MWw/verifier/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/lock.json",
+      "bytes": 2330,
+      "sha256": "9915118a95b701fc04a437c0dc822f7674884c814ef982ace4b7291d840bf87f"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__kv-live-surgery/result.json",
+      "bytes": 1131,
+      "sha256": "eba2f849549ac4a5fd9791fb2e598824036fb3c1b86aaf47f99575dcbc4b5985"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/config.json",
+      "bytes": 814,
+      "sha256": "fefc40b57cd2a0824b61aabee1798ec312bac3b0c8486e982792eccef948abd0"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/job.log",
+      "bytes": 17506,
+      "sha256": "36e18b94eb61cd914e0ea6194b9ae6eeda152847f3e09a6b113fda408fce252c"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/lock.json",
+      "bytes": 2330,
+      "sha256": "a88cca5d5fac6ca019ac294f84ae4becb86f7cefa27c8738181a43a5af5b154a"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/agent/footprint.json",
+      "bytes": 202,
+      "sha256": "6edd4632413a8cafa4326236514ad01bc28b49aa0a57353e437806e64ceab370"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/agent/kmet-sessions/--app--/2026-12-27T02-53-09-673999500Z_1a2b56a90a9-af4570f0.ednl",
+      "bytes": 290004,
+      "sha256": "481fd5b412cac721af9420e891ca2c39376d0c0df6e6802e155219cbaaa5f950"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/agent/kmet-stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/agent/kmet.edn",
+      "bytes": 19901778,
+      "sha256": "a1863b46bb4d794ef330c1f8cd4e3e6e295f3e591d0c869cbd59d33a5ea216b7"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/agent/python-resolution.txt",
+      "bytes": 111,
+      "sha256": "702cead70789db9acf399c9a14b63bc36f2ce2373f3ac8f460cac43493a9132b"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/agent/resources.jsonl",
+      "bytes": 77009,
+      "sha256": "a1a0c991f26335fcb374f5685e90352bc31e7fbffe70f45b8e0e845f7bc0cf6a"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/agent/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/index.html",
+      "bytes": 368,
+      "sha256": "829542e81e6d36fd980d73973b7d4a173706f557e0ab00ee36dac9c65e173ffc"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/package-lock.json",
+      "bytes": 133576,
+      "sha256": "66340f1e802211c9152061e2206320a8bbe5a92edb96a66f405a5de520caa930"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/package.json",
+      "bytes": 663,
+      "sha256": "57432cb0e2b3940a313c0226fdfd36d0351279e454d4ab980da98f13815efd15"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/src/App.tsx",
+      "bytes": 168,
+      "sha256": "f377425996a178336b5fa542fb39f8fb2a137fba8422eb1e6b75affe7bdba657"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/src/components/LeadForm.test.tsx",
+      "bytes": 1964,
+      "sha256": "5df07fa8c9f61fea28751fd5ef5ddd820b23dec8db4c38c4e7ca27db03de914e"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/src/components/LeadForm.tsx",
+      "bytes": 2611,
+      "sha256": "09bde35a4e87f9d2b3901a34c3ae5cdd790907278d14c9957ce824db83a22e0b"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/src/data/lead_input.json",
+      "bytes": 408,
+      "sha256": "9c00c3a6238836ae761d9939b6de038800f362bd084cd02e357b8d8014296616"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/src/lib/businessTime.ts",
+      "bytes": 1561,
+      "sha256": "11677c27f8f41c0beed3012d2625b32bf199e30e459653e875cbcddddeb9eb3d"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/src/lib/leadLedgers.ts",
+      "bytes": 5155,
+      "sha256": "5997508161efde2e5d5d4c5f6fae7ab8220147aefe48ab0dfc2ac071ec27ae90"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/src/lib/leadStore.ts",
+      "bytes": 1396,
+      "sha256": "26ed4b9d54bd022cb79793c9f1942e83b3a8c3be0691958e36c274ade538a483"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/src/lib/nodeLeadStore.ts",
+      "bytes": 3776,
+      "sha256": "66d7154fa1df30932e15d0c30a29eaa8ca633cfe0c38ed56b4ba757bb448d63b"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/src/lib/payload.ts",
+      "bytes": 4275,
+      "sha256": "b0d792dea528b5c4049215c97d49c9ba2806830282562763f89e28cce4bfec71"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/src/lib/submitLead.test.ts",
+      "bytes": 6010,
+      "sha256": "e40d63952646832ca9da06d71fd7c80160f4488a5658689698f7a4c3608794c0"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/src/lib/submitLead.ts",
+      "bytes": 5348,
+      "sha256": "a2d6026fdc8b01644b164105ab3c48dfc85a4865e2de3b93fe3b5b49f9e1eff3"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/src/lib/validation.ts",
+      "bytes": 734,
+      "sha256": "b756a89baf47a20384fef1b332ebe12ddede61dd86bb2cb37799690258f45230"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/src/main.tsx",
+      "bytes": 214,
+      "sha256": "f96692b15fd17b25a79a925b563c5c360c02a3bda2d3ceb55792f7876c60c690"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/src/scripts/submit.ts",
+      "bytes": 799,
+      "sha256": "f60f4fa88fad294a4457f60757482a411547e07fb59a11901f5c50b8acc69e98"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/src/spec/business_calendar.json",
+      "bytes": 302,
+      "sha256": "8e85f0606d70bcaeac9b79122c1a5794ab5761085f785d5c928485c51ef19bc5"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/src/spec/lead_policy.json",
+      "bytes": 800,
+      "sha256": "1328fc8690c637bfd244c8d6e908a70efcee4e23fa35fc215154e809683eaeb5"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/src/spec/lead_schema.json",
+      "bytes": 8423,
+      "sha256": "d0a9aaf654f3d1c038cbb4cba61dc74669d738216e37a95917dca04042918049"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/tsconfig.json",
+      "bytes": 369,
+      "sha256": "1bcb997469ce65c72bd1af3f43f679f8d2797389a73b3bf9e7e6e129e267dc5e"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/app/vite.config.ts",
+      "bytes": 310,
+      "sha256": "c27ac9532418b7ed23aa83f6e05330fdd0166ac574627454fd1d07a0cdf6e21a"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/artifacts/manifest.json",
+      "bytes": 1209,
+      "sha256": "9e3af49d69bb9a608c7e2632607214574cb16347f28024471f877fe128e021d5"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/config.json",
+      "bytes": 785,
+      "sha256": "d2d840626ebb52406baded0dfc54dcddca0ae38e913b35ddbaec9d98c9e74a70"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/images-environment.json",
+      "bytes": 344,
+      "sha256": "a181a02536e79bbdbf3c7c0119a34b03b9752594f5c765be5fac9b5cd3cfc0d6"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/images-tests.json",
+      "bytes": 344,
+      "sha256": "a181a02536e79bbdbf3c7c0119a34b03b9752594f5c765be5fac9b5cd3cfc0d6"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/lock.json",
+      "bytes": 1280,
+      "sha256": "dfa10e862d73d8f8652d20dfd07acf2f84666594c330f4579a7dfc99cb2faf10"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/result.json",
+      "bytes": 4344,
+      "sha256": "9710d424fd027f517bfd45cd75cb90cde584e74c94fc4282a26583b513a56566"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/trial.log",
+      "bytes": 17430,
+      "sha256": "fbe7f6830112abe2a8a1df7ce38bf65ffc0c9c6b7020a4a5e30acece914b3703"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/verifier/test-stdout.txt",
+      "bytes": 1551,
+      "sha256": "a65a800ab2fcf4b4f5cc86bfd9c1b8bc666f74b94f28e2d34439e83de98e9d07"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/verifier/toolkit-install.json",
+      "bytes": 19,
+      "sha256": "5c081d69db505dd69209f65cb317166d5bd224bf92a901bedce42d390a5006ee"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/react-lead-form__wHfYPuB/verifier/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__react-lead-form/result.json",
+      "bytes": 1131,
+      "sha256": "64a6a26c48e3f0f73d530d55887c4cd05238d5419074ec1e795b2b26c9407663"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/config.json",
+      "bytes": 824,
+      "sha256": "35d3d7bb89f2d3e5eceb303bd38ff4fa491137bfbc9699566374e2ca45e27944"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/job.log",
+      "bytes": 14243,
+      "sha256": "24b704b739e1d5cc4e95df5e356cd15661d6a20f7f10339129ab2459537c236b"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/lock.json",
+      "bytes": 2340,
+      "sha256": "8c24c71f6d712b52f6b171aff524d22f9e38742e56753ab39e10e3a1741be6d1"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/result.json",
+      "bytes": 1136,
+      "sha256": "ddbfb24972b6d8faded134afc24b6d50eb7d7b3a195b2dad9854851f979ccd12"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/agent/footprint.json",
+      "bytes": 202,
+      "sha256": "6edd4632413a8cafa4326236514ad01bc28b49aa0a57353e437806e64ceab370"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/agent/kmet-sessions/--app--/2026-12-27T03-03-19-552649233Z_1a2b573df00-a5910eb6.ednl",
+      "bytes": 389365,
+      "sha256": "7039e3baf065a2b83347a237b2aa922c4ad777eca075cb4344ecc196270108cd"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/agent/kmet-stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/agent/kmet.edn",
+      "bytes": 33260417,
+      "sha256": "b6be4b15cc30ad49b7159bdac576fd8953f22e31e52b64ceb712b2eed35c92ff"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/agent/python-resolution.txt",
+      "bytes": 88,
+      "sha256": "a829c416387759c488109f31f088ece1a3578925dd5d71e55812fd8d3d81d4ef"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/agent/resources.jsonl",
+      "bytes": 118318,
+      "sha256": "004e966ede9a34757b3ff11ffac33c418feb74c5320c230c24f33c8183da2e41"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/agent/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/artifacts/app/README.md",
+      "bytes": 1253,
+      "sha256": "486cd2915c688223b4f1df7df327f0ff43ab08d0701b62df5453f290279ebc4e"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/artifacts/app/fast_networkx/__init__.py",
+      "bytes": 414,
+      "sha256": "0695b0c8188e6841b44f930c19dd4e7a49b226cac42c096304803828813667ff"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/artifacts/app/fast_networkx/_graph.py",
+      "bytes": 16899,
+      "sha256": "98eb3ea1867afe808eb9a2697595eecf0cb8d233ea0289b90fb15f9681cbbf6e"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/artifacts/app/fast_networkx/_iso.py",
+      "bytes": 8709,
+      "sha256": "d97b1e7b248f42fc1cebc6fa31dc260c523775ab6174065a5d12a16eb197d9c1"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/artifacts/app/fast_networkx/_sparse.c",
+      "bytes": 13425,
+      "sha256": "552f8e9faf7e8332ef33902d0802097908e70b43e53a220d5e28a32d3e3530b5"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/artifacts/app/fast_networkx/_sparse.cpython-312-aarch64-linux-gnu.so",
+      "bytes": 72552,
+      "sha256": "330a01013820e5ea45745c3f7f2503d4656c0fb92e015b8e5567350c42d45e47"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/artifacts/app/tests/test_fast_networkx.py",
+      "bytes": 4058,
+      "sha256": "05f53abbca3b391371098229033bc960177771f95077a898fb3466d057a7ac12"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/artifacts/manifest.json",
+      "bytes": 330,
+      "sha256": "1afafd686d4de2d45122d91307a9b1e2241784dd975216626329982504ac53f2"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/config.json",
+      "bytes": 800,
+      "sha256": "166e22d88d6362982fd10f00cfe11376fd82e68a0d8b425b9eb324a3c49e01b2"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/images-environment.json",
+      "bytes": 272,
+      "sha256": "680fe88074de3d87cb02c813667b84a0c32bf2534415a6cff0079b5b86f7f16a"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/images-tests.json",
+      "bytes": 272,
+      "sha256": "680fe88074de3d87cb02c813667b84a0c32bf2534415a6cff0079b5b86f7f16a"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/lock.json",
+      "bytes": 1290,
+      "sha256": "5bdb88d601423add8ebc44a1da47a37742abe34b195c60d2be97e709cf71f546"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/result.json",
+      "bytes": 4384,
+      "sha256": "8294d02f8887bd1b54b39b5023edb89808fc7aec8d643d4ab8fd457d8c441fbb"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/trial.log",
+      "bytes": 14167,
+      "sha256": "3bbc6207dd067c0bc5d09c46a2a861c9216723ae3389d87e104bc4e320c27ba1"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/verifier/ctrf.json",
+      "bytes": 19580,
+      "sha256": "596699a405ec89c6bb891d8b0b02c1fc9adf0f9092c31ca5ff09849d4a42b38a"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/verifier/test-stdout.txt",
+      "bytes": 3714,
+      "sha256": "646e102b46c5897cf8077a79c1a59b4c68da4c39b41b8eb2a96e98f649f2656d"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/verifier/toolkit-install.json",
+      "bytes": 19,
+      "sha256": "f162b0a30cdccd81b04867d8c93bf9e2ae6fb2dc09bac91b41bf34f3f01ce4cf"
+    },
+    {
+      "path": "jobs/kmet-retry-856fa47/r1/kmet__openai__vf2-speedup-networkx/vf2-speedup-networkx__TS56S4F/verifier/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "results/kmet-retry-856fa47/r1.json",
+      "bytes": 26225,
+      "sha256": "8e2d1298d7f4e0d629301bc40f004744e72bf0fab000395375f67aebd41d83e8"
+    }
+  ],
+  "seals": [
+    {
+      "round": "kmet-retry-856fa47/r1",
+      "digest": "2c3a2ac307a518dbd8457e37c09e4abe0a6daf0f1f8d4faf36bfbdb77c30ab51"
+    }
+  ],
+  "digest": "6902d3400bd84997c686bb8cee700b7a5f83e84664fc6f03ea82fe6aa617b2e0"
+}
