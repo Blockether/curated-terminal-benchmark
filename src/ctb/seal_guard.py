@@ -248,10 +248,12 @@ def validate(root, staged, known):
         agent = path.parent / "agent"
         if not agent.is_dir() or not any(p.is_file() for p in agent.rglob("*")):
             setup = body.get("environment_setup") or {}
+            # The environment or the install of the agent failed, so the agent never ran.
             before_agent = (
-                all(
+                "agent_setup" in body
+                and all(
                     key in body and body[key] is None
-                    for key in ("agent_setup", "agent_execution", "agent_result", "verifier_result")
+                    for key in ("agent_execution", "agent_result", "verifier_result")
                 )
                 and setup.get("started_at")
                 and setup.get("finished_at")

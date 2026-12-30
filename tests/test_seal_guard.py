@@ -244,13 +244,18 @@ def test_metrics_reference_the_result_digest_not_their_own(evidence):
     assert guard.validate(root, staged, set()) == 4
 
 
-def test_pre_agent_failure_keeps_infrastructure_evidence(evidence):
+@pytest.mark.parametrize(
+    "setup",
+    [None, {"started_at": "start", "finished_at": "end"}],
+    ids=["the environment failed", "the install of the agent failed"],
+)
+def test_pre_agent_failure_keeps_infrastructure_evidence(evidence, setup):
     root, seal, manifest = evidence
     trial = root / "jobs/r/a/t"
     (trial / "agent/transcript.txt").unlink()
     body = {
         "trial_name": "t",
-        "agent_setup": None,
+        "agent_setup": setup,
         "agent_execution": None,
         "agent_result": None,
         "verifier_result": None,
