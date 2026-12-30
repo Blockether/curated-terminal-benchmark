@@ -1,0 +1,112 @@
+{
+  "round": "pi-retry-1037039/r1",
+  "sealed_at": "2026-12-30T09:49:22Z",
+  "runs": [
+    {
+      "started_at": "2026-12-30T09:36:30Z",
+      "commit": "1037039d7351deab8a50e65db3dc8efed171f0dd",
+      "dirty": false,
+      "pins": {
+        "python_toolkit": {
+          "cpython": "3.14.7+20260825",
+          "requirements_sha256": "35c9f83cb83b95faa101e05f24163d2b5a7300ff645261faab9f757309e382d5",
+          "setup_note_sha256": "151ac2d2977186178456ed690b2f827311001fd654d61f27634166f5ccb6757c",
+          "inventory_schema": 1
+        },
+        "kmet": "80db59d80c231e481277801ef84f54281abe27e3",
+        "samizdat": "6242a8f6052f8639ca55cd1baf0387230b1a1f9e",
+        "jolt": "v0.8.37",
+        "wisp": "e6e20f05b2e4fb20f3defd93d62d6da89fbdd418",
+        "harbor": "0.24.0",
+        "harnesses": {
+          "codex": "0.180.0",
+          "opencode": "2.6.7",
+          "pi": "1.12.0",
+          "xi": "0.6.0"
+        },
+        "models": {
+          "openai": "openai/gpt-6.2-sol"
+        },
+        "effort": "medium",
+        "task_fixes": [
+          "bun-sourcemap-leak/environment/Dockerfile",
+          "bun-sourcemap-leak/instruction.md",
+          "bun-sourcemap-leak/tests/Dockerfile",
+          "bun-sourcemap-leak/tests/test_release.py",
+          "html-js-filter/environment/Dockerfile",
+          "html-js-filter/instruction.md",
+          "html-js-filter/tests/Dockerfile",
+          "html-js-filter/tests/test_outputs.py",
+          "kv-live-surgery/instruction.md",
+          "kv-live-surgery/tests/test.sh",
+          "kv-live-surgery/tests/test_score.py",
+          "music-harmony/environment/Dockerfile",
+          "music-harmony/instruction.md",
+          "music-harmony/task.toml",
+          "music-harmony/tests/Dockerfile",
+          "music-harmony/tests/verify_harmony.py",
+          "mvcc-lsm-compaction/instruction.md",
+          "payments-pipeline-fix/environment/Dockerfile",
+          "payments-pipeline-fix/instruction.md",
+          "payments-pipeline-fix/tests/Dockerfile",
+          "photonic-waveguide-routing/environment/Dockerfile",
+          "photonic-waveguide-routing/instruction.md",
+          "photonic-waveguide-routing/tests/Dockerfile",
+          "photonic-waveguide-routing/tests/test.sh",
+          "react-lead-form/environment/Dockerfile",
+          "react-lead-form/instruction.md",
+          "react-lead-form/tests/Dockerfile",
+          "react-lead-form/tests/test_outputs.mjs",
+          "session-window-debug/environment/Dockerfile",
+          "session-window-debug/instruction.md",
+          "session-window-debug/tests/Dockerfile",
+          "session-window-debug/tests/conftest.py",
+          "vf2-speedup-networkx/instruction.md",
+          "vf2-speedup-networkx/tests/conftest.py",
+          "vf2-speedup-networkx/tests/test.sh",
+          "vf2-speedup-networkx/tests/test_outputs.py",
+          "wal-recovery-ordering/environment/Dockerfile",
+          "wal-recovery-ordering/instruction.md",
+          "wal-recovery-ordering/tests/Dockerfile",
+          "wal-recovery-ordering/tests/_hidden_outputs.py",
+          "wal-recovery-ordering/tests/conftest.py",
+          "wal-recovery-ordering/tests/test_outputs.py"
+        ]
+      },
+      "artifacts": {
+        "cpython-3.14.7+20260825-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz": "7f0b801b0ba2c74531cd2e66ee898569cdf1f323a24383576f2a6761001e01f1",
+        "ctb-python-3.14.7-arm64-35c9f83cb83b.tar.gz": "a7bdcecf1730a7725c6939565c78e8ff46605c8c19b113795d3d00416924894d",
+        "kmet-80db59d8-linux-aarch64.tar.gz": "8e7be3993607ebcbc14d740c300d7945fdd71be4cf48a2e4d9736b1c55cf9e3a",
+        "samizdat-6242a8f6-aarch64-linux.tar.gz": "4bab9137b6584eb2b07fb099858b56fbc1104d7d0780fc744738aa8b642a6abc"
+      },
+      "agents": "pi",
+      "models": "openai",
+      "tasks": "html-js-filter",
+      "parallel": 1,
+      "timeout_multiplier": 0.25,
+      "engine": {
+        "arch": "arm64",
+        "emulated": false
+      }
+    }
+  ],
+  "rows": [
+    {
+      "agent": "pi",
+      "model": "openai/gpt-6.2-sol",
+      "task": "terminal-bench/html-js-filter",
+      "reward": 1.0,
+      "error": null,
+      "input": 77308,
+      "cache": 59887,
+      "output": 15479,
+      "agent_version": "1.12.0",
+      "task_checksum": "bfd5ebcdee7af98a4a92550e7d872bb3a77bfb07283be977f0d98f5068adec7b",
+      "started_at": "2026-12-30T09:36:31.802512Z",
+      "finished_at": "2026-12-30T09:46:04.162864Z",
+      "result": "jobs/pi-retry-1037039/r1/pi__openai__html-js-filter/html-js-filter__YVtF3pi/result.json",
+      "result_sha256": "a09b5c62d3e29cafee695a22107439546113f34914358cf184509cb3456b38b8"
+    }
+  ],
+  "digest": "94bfb85e6c7f7843a514483acf5bec500795b9a5ce78c4c3d2fdba0cc53c8414"
+}
