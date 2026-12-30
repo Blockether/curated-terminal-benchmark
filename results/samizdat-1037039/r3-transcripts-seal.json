@@ -1,0 +1,2286 @@
+{
+  "files": [
+    {
+      "path": "jobs/samizdat-1037039/r3/ctb-runs.json",
+      "bytes": 40839,
+      "sha256": "f2aa216299d831c117d9dda3a2e69e9ab64feef0d08a93b2fcbae574159df093"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/ctb-runs.lock",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/agent/footprint.json",
+      "bytes": 1127,
+      "sha256": "9a86ffb418b5532d4d0e92b12cb5b0b44a0cc2243f4878194dd110ab820de568"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/agent/python-resolution.txt",
+      "bytes": 88,
+      "sha256": "3e29d664a887d1d462c2417f548b9571295692a6bad38515f5044952cb41d5fb"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/agent/resources.jsonl",
+      "bytes": 61621,
+      "sha256": "ac1fcf39183da11a2615dc72b2db5390b40ffa027fcec744d0db0e2f49e8d156"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/agent/samizdat-drive.log",
+      "bytes": 52,
+      "sha256": "73352343326c79aba0ba21d660c81105792955a05a705197d93489235284abf8"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/agent/samizdat-run.json",
+      "bytes": 9851,
+      "sha256": "2b11fdba16e43393a807f134d53f7a316108d075d8a6e0cc6146c76e8d8b7cb5"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/agent/samizdat-server.log",
+      "bytes": 1371,
+      "sha256": "46bf83eff67579f1415f82eada72db02420d6e748966a2b9e0d2c5fd84a6db74"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/agent/samizdat-transcript.json",
+      "bytes": 112093,
+      "sha256": "6c248df509d77724df36bce950d89241f78e472c05b940593e9a8218259adef2"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/agent/samizdat.sqlite3",
+      "bytes": 2404352,
+      "sha256": "8dd9959c47756b47c8373aa6c050e4e6a52bc4d58a00e07ff7bfb46839529d29"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/agent/samizdat.sqlite3-shm",
+      "bytes": 32768,
+      "sha256": "7e6472899f1f588f0b036260c09fe9984aa5bce48898f5e8c3be0428b2f58616"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/agent/samizdat.sqlite3-wal",
+      "bytes": 4132392,
+      "sha256": "905f218b7c5fb81e5726e6e7728051db051b5406991695075b83b693429671a6"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/agent/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/artifacts/app/package.json",
+      "bytes": 211,
+      "sha256": "dfefc86ee050eab9b3c0324d719b51fbd29f06702dbbae71ff4dab1314a95751"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/artifacts/app/scripts/client-output.ts",
+      "bytes": 6009,
+      "sha256": "3eb651dce1e50fa52801f5ba085f7b51754b4b7900ec54e0fd648edc867981d3"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/artifacts/app/scripts/release.test.ts",
+      "bytes": 5691,
+      "sha256": "535a565eb216ed2e53dae8417abdad4c88d7f09b5bb225a2a3291449a894a94d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/artifacts/app/scripts/release.ts",
+      "bytes": 2819,
+      "sha256": "2eef611371c1fde4d7318ddb8db91ecd879a155202e68b58e4a5419fd644c9d5"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/artifacts/app/scripts/source-map.ts",
+      "bytes": 2712,
+      "sha256": "a7630c28b4d790eb8e376c339cc24f33475d47cdd77e811a5f64172a261e34b0"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/artifacts/app/src/client/format.ts",
+      "bytes": 96,
+      "sha256": "f05db67381710f8024c7c7baca0f3af3ef60e2dcb192bc47a10212e072fcaa25"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/artifacts/app/src/client/render.ts",
+      "bytes": 221,
+      "sha256": "60eb0f1a90dbdd7cde4a403eb92746d9bb1b0e636b83ed6bf86a8f74a755e3d3"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/artifacts/app/src/client-entry.ts",
+      "bytes": 179,
+      "sha256": "db036eddd423e72170d47b511f782174c07a1ec2716212a0dd852a458f0a0a48"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/artifacts/app/src/generated/prompt-template.ts",
+      "bytes": 147,
+      "sha256": "5aae8dc45c2a89c0e6ba20464dc859728712fc998cc387cf70dda2b6cfd39ef8"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/artifacts/app/src/server/handler.ts",
+      "bytes": 749,
+      "sha256": "c454d40b2487ff04e73f56b6cc971ffe025976237bd120e9d55a7d611353dfa3"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/artifacts/app/src/server/secret.ts",
+      "bytes": 73,
+      "sha256": "2ee24f65d3c87cf0584fa00b7b3f54985ee489463f4a5e7b085ddb335122acd2"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/artifacts/app/src/server-entry.ts",
+      "bytes": 86,
+      "sha256": "b9d0ad869b1a5849b887413470bb853b455f94cf7dba5c64055e52c66449a437"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/artifacts/app/tsconfig.json",
+      "bytes": 159,
+      "sha256": "41e35842771a18524b665799342173e2939ffe85dc33d13610f2fe2eb33b4b39"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/artifacts/app/visibility.json",
+      "bytes": 261,
+      "sha256": "280fd52cc97291de640b59c2b17dbd1da4820b378586186b7ea78fd3faff17ef"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/artifacts/manifest.json",
+      "bytes": 1030,
+      "sha256": "10c5074fd75e8d7637fb8e2aba2590270b8b3d68149b4ce0caa66b2cfe0db83c"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/config.json",
+      "bytes": 818,
+      "sha256": "63cedb1548c566bbf3da0d75b3faee5a59c3652a0e88b97dafd64b2ff28c2a64"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/images-environment.json",
+      "bytes": 268,
+      "sha256": "9a2aa3503e4f22d7a54317bbcfed6a6c3f7afedc7aba6d196d02edc2b0fea028"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/images-tests.json",
+      "bytes": 268,
+      "sha256": "9a2aa3503e4f22d7a54317bbcfed6a6c3f7afedc7aba6d196d02edc2b0fea028"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/lock.json",
+      "bytes": 1319,
+      "sha256": "cf599668f381ee1db35ee36c874f66fd241025f324974b315598bdfb33cd332f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/result.json",
+      "bytes": 4439,
+      "sha256": "b230c25d31322f45057b908ca41c60056aa63807b98b67d035dc17698879d695"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/trial.log",
+      "bytes": 17007,
+      "sha256": "4d41036529564d283eef87773c705ca10cca73d9bf52dc0d166186fd907fd223"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/verifier/ctrf.json",
+      "bytes": 13310,
+      "sha256": "62e7bd21df891127eda9989cb6513933a938e29cdfd79f936fb87b31c1a13d80"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/verifier/test-stdout.txt",
+      "bytes": 6816,
+      "sha256": "5369e67c617c66d75fc9331d29232b7b3fbd92361e4747f04f9041a7f2d93940"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/verifier/toolkit-install.json",
+      "bytes": 19,
+      "sha256": "2f0fe2a5be5f8fa9992c27b43e043ce7aa4b6ef1d5bd2ac4558c44de054c4491"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/bun-sourcemap-leak__MAZt9ru/verifier/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/config.json",
+      "bytes": 844,
+      "sha256": "658c90106bc6f4215485fb8591108da338afcebd3ada4d36872901deb24e35eb"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/job.log",
+      "bytes": 17087,
+      "sha256": "60afa26fec1a2289738180f7081bdf1d057d2fd5497b064b5604e4cf4c14249d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/lock.json",
+      "bytes": 2377,
+      "sha256": "4e8ec46597fa1c9e92a35ca82da3676400e84982cf5cbdef22bae094ca56a651"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__bun-sourcemap-leak/result.json",
+      "bytes": 1138,
+      "sha256": "6bef47a575304c463d1e8042378066915745fbda2104bd09caec9d7d8a50303f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/config.json",
+      "bytes": 800,
+      "sha256": "a3f7b8339d3db2c1f8b5abeafd491ee86dd3442560217652894d148609332bf4"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/agent/footprint.json",
+      "bytes": 1127,
+      "sha256": "9a86ffb418b5532d4d0e92b12cb5b0b44a0cc2243f4878194dd110ab820de568"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/agent/python-resolution.txt",
+      "bytes": 95,
+      "sha256": "0460fc8d24a0888097f3f6fc9d7ea43c23721b23f941f4e9109dfdbaf33c2ee0"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/agent/resources.jsonl",
+      "bytes": 55656,
+      "sha256": "9f912681e6ed82f4884e80973035f0221d4da09d667662b42a31ef886b7638e4"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/agent/samizdat-drive.log",
+      "bytes": 52,
+      "sha256": "95c1e649d884d4cc8fa1d1e9637ef4abbd2db445fd1c2fd03a85534c64b443ed"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/agent/samizdat-run.json",
+      "bytes": 5398,
+      "sha256": "7d16d93434d849dd9dfb88b69b96970ab3b7f699b12584dd17957a5a1a4de008"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/agent/samizdat-server.log",
+      "bytes": 1371,
+      "sha256": "46bf83eff67579f1415f82eada72db02420d6e748966a2b9e0d2c5fd84a6db74"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/agent/samizdat-transcript.json",
+      "bytes": 66449,
+      "sha256": "5cf111967f7b234cd5f7422763a26416f7f77bf055a652475e31418a7dffb274"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/agent/samizdat.sqlite3",
+      "bytes": 2179072,
+      "sha256": "46665575aba88aa4b3813da27d0992ba95d7d19b7c73c95bc5b2c620b5af7f2c"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/agent/samizdat.sqlite3-shm",
+      "bytes": 32768,
+      "sha256": "81a17fc7cc0f121bb0ac22df2e5469f943ceaa74f408356e26e4330e84de133c"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/agent/samizdat.sqlite3-wal",
+      "bytes": 4132392,
+      "sha256": "9379b68965b4615f16306307695718dc8dcb519feab8ada84a1e300fe7271891"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/agent/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/artifacts/app/filter.py",
+      "bytes": 6921,
+      "sha256": "7099afdf981571545cbe8989b2c5ae0c3de099c713ac11cc96254e70fa12c86d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/artifacts/manifest.json",
+      "bytes": 344,
+      "sha256": "0a313c3c1f3dde61b9a53d134a2dfd1d34269aaa42ef2d142511bb5516c94c2b"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/config.json",
+      "bytes": 770,
+      "sha256": "9c4f2481e0c8e5cf0e4cc439b6931529c74911b08e5d2561d3fba86643d5a0b1"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/images-environment.json",
+      "bytes": 283,
+      "sha256": "18597565447edd130f848f08cdd14156bf3c5c68588d7ccb9858c1000d95535e"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/images-tests.json",
+      "bytes": 283,
+      "sha256": "18597565447edd130f848f08cdd14156bf3c5c68588d7ccb9858c1000d95535e"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/lock.json",
+      "bytes": 1275,
+      "sha256": "7d484b7d16e325d12fa78eb620e4f7ab0ac5839bf8c8979f34fd7464e06cb855"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/result.json",
+      "bytes": 4407,
+      "sha256": "f0757332d47d7d374127eca41bcb59143d16c41fa9b179e4821e59423b470eb4"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/trial.log",
+      "bytes": 12939,
+      "sha256": "373bfd3cdb62cf6b67a08d1e92875fd13942836057c7c50c5b9698c82555c102"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/verifier/ctrf.json",
+      "bytes": 1346,
+      "sha256": "1bb0c615695362ce8251576f70ed54e417241c7b30a28d1faa4e884953d11e77"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/verifier/test-stdout.txt",
+      "bytes": 2849,
+      "sha256": "cd64a7e9eec11dfcac48cc827fb620ea47aab7cdb684426c6ab739b03a1e5d14"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/verifier/toolkit-install.json",
+      "bytes": 18,
+      "sha256": "5449a92eedc0d3dba16fe8da2057fd053f5e376a063c4cc084b7f6bc434b33f1"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/html-js-filter__thpQAk8/verifier/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/job.log",
+      "bytes": 13019,
+      "sha256": "9ebffb730314ce112605e7bc922748d52d8387be9120f50645a9c83159d95e68"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/lock.json",
+      "bytes": 2325,
+      "sha256": "83d2c90658fe4ef52e02e35d4f650e69bff6553c2fc6a98bfe21d813242681cf"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__html-js-filter/result.json",
+      "bytes": 1134,
+      "sha256": "16faf4d6dbe197d31a50e9d43d78ffe9e89305697c2b6558db70d8481bed764d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/config.json",
+      "bytes": 838,
+      "sha256": "304939102101098a4eeb36ec0e24488541ec61574634d831fafa8df5c0d66564"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/job.log",
+      "bytes": 23881,
+      "sha256": "f71fc094044a66243fecf78b7661e4fafc5c2c613da380ba34c6a851898041f8"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/agent/footprint.json",
+      "bytes": 1127,
+      "sha256": "9a86ffb418b5532d4d0e92b12cb5b0b44a0cc2243f4878194dd110ab820de568"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/agent/python-resolution.txt",
+      "bytes": 88,
+      "sha256": "a829c416387759c488109f31f088ece1a3578925dd5d71e55812fd8d3d81d4ef"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/agent/resources.jsonl",
+      "bytes": 28770,
+      "sha256": "47677eef72c2c3e15bf1e40f353d4af35cb33600d917d9b487287a8308a53c59"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/agent/samizdat-drive.log",
+      "bytes": 52,
+      "sha256": "4a5f31f005cb04e8fda9dfe49646c34aaf31342a9bdcf0847751678521e724d4"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/agent/samizdat-run.json",
+      "bytes": 13070,
+      "sha256": "6f131d53273a46758b075e618c3719ec02f9369b39b308a8163de6ab14adefbb"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/agent/samizdat-server.log",
+      "bytes": 1640,
+      "sha256": "6761dccd98a396459e47de5ea5c53b24e00a83d88889d78e76a8428dc014a791"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/agent/samizdat-transcript.json",
+      "bytes": 113350,
+      "sha256": "09da4c422a3dab680acc5a3d5b2c8e0891982711e0109e9222b49ed4c93e9e05"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/agent/samizdat.sqlite3",
+      "bytes": 2375680,
+      "sha256": "e1eb3436f46d6fb0dbd7f1fd0c1568327197443cd8600f1deb9bb1c61941fbca"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/agent/samizdat.sqlite3-shm",
+      "bytes": 32768,
+      "sha256": "0bb6a56b0b51057e61198dd84ca53bd26f74627170e97febe03b2eba249b1c7d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/agent/samizdat.sqlite3-wal",
+      "bytes": 4132392,
+      "sha256": "490d71ac85cfcc184a7e262d970c7ef9ff28e1407ae466ca81833167807163e8"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/agent/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/artifacts/manifest.json",
+      "bytes": 737,
+      "sha256": "bd1b123497cf74b053e859cc77fd7312142bcdb64e1ec97d54074f512821fd17"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/artifacts/results/loadgen.log",
+      "bytes": 898,
+      "sha256": "c980accf86fc7a2222857fe0d9beaa94c635aca4b9ce648cf1a3c62e09bf75ac"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/config.json",
+      "bytes": 809,
+      "sha256": "8a8c9c017975b514ef74b603d2f399dc08a0931be17d0d183d0a2bb4f39d7e46"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/images-environment.json",
+      "bytes": 816,
+      "sha256": "b2b1ff4f82618d827a05b817da170ac7635d8e112e39624aadfea2c05f969658"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/images-tests.json",
+      "bytes": 276,
+      "sha256": "82ff218e1712a2a0d8818cbd8b7982d1bb1267b6f3e5d73a908ad65ae173ead2"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/lock.json",
+      "bytes": 1313,
+      "sha256": "73e24c463ca4e3a662b891086e2c1919fe5b53a55d773ad749f0e1761413710a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/result.json",
+      "bytes": 4414,
+      "sha256": "574961ec5e5b18ad1a8efa1efdfc5a329b68db731f4f8c41f6f65580997f5ee5"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/trial.log",
+      "bytes": 23801,
+      "sha256": "2e1e4ebd603b40d8c8448178f9316c9d9af3b8bb7fd944a5f206ee6a33b4f34a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/verifier/ctrf.json",
+      "bytes": 544,
+      "sha256": "0a41411be2107254cc715c438aeec72dbcb8561eb7e9775c1e7b0f6b0ba501b9"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/verifier/reward.txt",
+      "bytes": 4,
+      "sha256": "51ff0d2f0d3a5d61edec31785532ea0d570f8c348d58b15b94ff9c2ca6e926a4"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/verifier/test-stdout.txt",
+      "bytes": 224,
+      "sha256": "ad3bdbda5a14095dfd382fabd3ec75950c49ef213cc858850001dd85c3adbab0"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/verifier/toolkit-install.json",
+      "bytes": 19,
+      "sha256": "fa138b86cc40c1bd8de08595c7c9ffdafc8598014374b21dd6135d060e187caf"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/kv-live-surgery__tvLGeFn/verifier/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/lock.json",
+      "bytes": 2371,
+      "sha256": "8fdc13a9fa175778cb43f3bd29a09b297d661a9ebd70d75e3597459f73046bc6"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__kv-live-surgery/result.json",
+      "bytes": 1134,
+      "sha256": "dc76edb9275a8bc43b8d91cbe8aad0c778245ca6f5f741980c9b0039a4910bc1"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/config.json",
+      "bytes": 834,
+      "sha256": "93e1229445730c6023059a46e52163e39b7b5089d778c8efd4efc328b89c4ad8"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/job.log",
+      "bytes": 16001,
+      "sha256": "62e2b1589c0bae9b331c262bcb771573183e774c3f1331a500c42764ca9a0faf"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/lock.json",
+      "bytes": 2367,
+      "sha256": "91dbb78eaf5c89940c3378f2bcb69f4bf69d5f11c447bb46c75b7a1281ee345e"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/agent/footprint.json",
+      "bytes": 1127,
+      "sha256": "9a86ffb418b5532d4d0e92b12cb5b0b44a0cc2243f4878194dd110ab820de568"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/agent/python-resolution.txt",
+      "bytes": 95,
+      "sha256": "6e00158d38ae39c571de0ef8503db61a43a37233f83ee14c214a971e3de2752f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/agent/resources.jsonl",
+      "bytes": 53404,
+      "sha256": "a2a20586345c20616ac78c94fd1cb57d1ee0bc58ac9537953b34954b6c457bdb"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/agent/samizdat-drive.log",
+      "bytes": 52,
+      "sha256": "07d95e17caccd821addf0e338f107fb66801f8e7ad6bf065b03b75aaa81758a1"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/agent/samizdat-run.json",
+      "bytes": 8557,
+      "sha256": "28d5486a1fc035f3b037c2d430825ae9b949086e663c0b3af6fdd2c8ef132f31"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/agent/samizdat-server.log",
+      "bytes": 1371,
+      "sha256": "46bf83eff67579f1415f82eada72db02420d6e748966a2b9e0d2c5fd84a6db74"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/agent/samizdat-transcript.json",
+      "bytes": 112518,
+      "sha256": "d1777cc61d075f2d701f3966b500a13f7be81b4f53b9f784b62814d801019df7"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/agent/samizdat.sqlite3",
+      "bytes": 2392064,
+      "sha256": "e320099514f268861c54960bece2a94c2ea601bf4f3d72b7edde3decb819678a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/agent/samizdat.sqlite3-shm",
+      "bytes": 32768,
+      "sha256": "2ccfa27f613419bcd97b023c89abf18442af1db8da081c5a6ac236fd433592a2"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/agent/samizdat.sqlite3-wal",
+      "bytes": 4132392,
+      "sha256": "a6172221245a1f4eb4596999bfaf4492df79b39dd7be09b1b739575b9de70623"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/agent/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/artifacts/app/harmony.mxl",
+      "bytes": 1758,
+      "sha256": "3cabfe20807bf12786cd79402e7c8c16e5a33687ae7f2e002f2cc26942439ded"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/artifacts/manifest.json",
+      "bytes": 348,
+      "sha256": "402f4e74ed39302c0c382a5503356c481442c744180dcbe7be820282696903f1"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/config.json",
+      "bytes": 803,
+      "sha256": "c19f4fa7d4f1d23b80c3568acee819af94ac4a27a40855d8ae3dab7f9a3eb36d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/images-environment.json",
+      "bytes": 283,
+      "sha256": "f015f90004c4397379bde1a3d82c11bb8ffa5c1d5c3099d5745a6a80e54c0e8c"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/images-tests.json",
+      "bytes": 283,
+      "sha256": "f015f90004c4397379bde1a3d82c11bb8ffa5c1d5c3099d5745a6a80e54c0e8c"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/lock.json",
+      "bytes": 1309,
+      "sha256": "1faf9f6633f787523faf54c8028185192a74d8edfb53db32b1bab8121050620b"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/result.json",
+      "bytes": 4399,
+      "sha256": "7225a0e716366059f753f26b1f1ebb7c6af90e54ab36d9f6930d68746be5a124"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/trial.log",
+      "bytes": 15921,
+      "sha256": "38cffb67afd2723372267ab6952b89d9ba7c3c601d8ad4eed1a35a9fa3882239"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/verifier/test-stdout.txt",
+      "bytes": 899,
+      "sha256": "f5e6801a4b48a85aa58d4bd17859cf16f6c8adb62e8d4a249c3aa6c2359a7beb"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/verifier/toolkit-install.json",
+      "bytes": 19,
+      "sha256": "0320ddce0f0fe74701c0d3a191e7cc81d9073981ceb36007a0bb38297c7ec5ff"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/music-harmony__mmCZhCE/verifier/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__music-harmony/result.json",
+      "bytes": 1133,
+      "sha256": "65195452ee108ef8c5b3e2cfd52ac3b9d44d614cf8b40a35b376e45749cc6eb2"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/config.json",
+      "bytes": 846,
+      "sha256": "a9c3da19f05be3e8f9bedd086b94fd964102c349575f58f404158a13c513b294"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/job.log",
+      "bytes": 14742,
+      "sha256": "17e5059977fa82d74339ef6d72fd013f0d792eeca9af3d9ff49b98f803ce5230"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/lock.json",
+      "bytes": 2379,
+      "sha256": "a092d26ad14e78848a0a0d02e12aab7b308470d5156601b0be30b51a12dc02bb"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/agent/footprint.json",
+      "bytes": 1127,
+      "sha256": "9a86ffb418b5532d4d0e92b12cb5b0b44a0cc2243f4878194dd110ab820de568"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/agent/python-resolution.txt",
+      "bytes": 88,
+      "sha256": "a829c416387759c488109f31f088ece1a3578925dd5d71e55812fd8d3d81d4ef"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/agent/resources.jsonl",
+      "bytes": 31225,
+      "sha256": "0f52cacf312f6ec1f9eaac6b3fc2c0025a56dba1f87474f8c58394f9a8c67baa"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/agent/samizdat-drive.log",
+      "bytes": 52,
+      "sha256": "762f96739fa62a7618605311ee6cb05f390094010e2407d5070f107f481a8496"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/agent/samizdat-run.json",
+      "bytes": 7974,
+      "sha256": "16b08eb70b039ff5e9816ed0e61498d98ce4493149237c30b61cf80cf29bfae1"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/agent/samizdat-server.log",
+      "bytes": 1371,
+      "sha256": "46bf83eff67579f1415f82eada72db02420d6e748966a2b9e0d2c5fd84a6db74"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/agent/samizdat-transcript.json",
+      "bytes": 84279,
+      "sha256": "6f10c901089dc47582dfaee2f028d8921a3f477d75df55f21872504ccebe5b14"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/agent/samizdat.sqlite3",
+      "bytes": 2363392,
+      "sha256": "163370084017977b2afca4a18592691848b4242336a8cd64173d1e221621ea12"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/agent/samizdat.sqlite3-shm",
+      "bytes": 32768,
+      "sha256": "0bffca17df8f67ef4f0ff620ac05b1d39de45e45b748266afc4edae424f524ff"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/agent/samizdat.sqlite3-wal",
+      "bytes": 4132392,
+      "sha256": "bd9c55c62fe219b5ec2b712e752a382b6d269f3802b41526bf14f5b7651b3e1d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/agent/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/artifacts/app/Makefile",
+      "bytes": 693,
+      "sha256": "f23385d475bb28bf6e5b3c977171625d74f6aadedb1b487c69aca1317dd7051e"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/artifacts/app/crash_report.txt",
+      "bytes": 2312,
+      "sha256": "8d9fba1ff100806f0a13e48de94c147dedd9ea4e901434ae0002efa1503e297f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/artifacts/app/include/mvcc_lsm/flush_builder.h",
+      "bytes": 696,
+      "sha256": "d1f15cb061010cfaaf707e66508617ae88a4de3add058ddf6a829a1934a323e8"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/artifacts/app/include/mvcc_lsm/lsm_db.h",
+      "bytes": 1596,
+      "sha256": "00d67ee4b1d9f4a9dc1e63218d15ad0dc2afd359a887aa3abb73003e2136a469"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/artifacts/app/include/mvcc_lsm/snapshot_context.h",
+      "bytes": 824,
+      "sha256": "309fa6d8d5934ccda4c5a5254b8e95cc8e30a1a23a0ba0d04999aafa8bd3c4e9"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/artifacts/app/include/mvcc_lsm/types.h",
+      "bytes": 434,
+      "sha256": "8e0cf474081f67d46e8a33443d28aef02ea0b7a21496caa332c74d499880e5b9"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/artifacts/app/include/mvcc_lsm/version.h",
+      "bytes": 343,
+      "sha256": "c40a6fe3019b233e7e4a9cad6ac6f8d9ad7c5f8322bea293e0338b8e357c6829"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/artifacts/app/include/mvcc_lsm/version_store.h",
+      "bytes": 760,
+      "sha256": "802bfb6e22195022e1c298756e499ebe3b7371eb825c97938c47c227101da7d6"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/artifacts/app/src/flush_builder.cc",
+      "bytes": 1957,
+      "sha256": "ddce21d50277a685e5724c7720ae3e3b3bdd43536791f750137485023c3b079a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/artifacts/app/src/lsm_db.cc",
+      "bytes": 3296,
+      "sha256": "e3d4838768ae1857394224a28edb4958001d57654de61e66004ab27e200ef584"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/artifacts/app/src/snapshot_context.cc",
+      "bytes": 910,
+      "sha256": "843ea28bb59f01af11c555b7c8358f3ebd890d8348ea8060d6e6ba84f932c514"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/artifacts/app/src/version_store.cc",
+      "bytes": 1779,
+      "sha256": "56ad9e10cf0e7c8e3f9e52d0a62b9a754467d653acbb0c2d0071939283f5ee38"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/artifacts/app/tests/regression_test.cc",
+      "bytes": 5416,
+      "sha256": "96c0855afc7f01b530dca13f82c282a2c5b82e351b36cfc7cf0bac04e3c33ee0"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/artifacts/app/tests/stress_repro.cc",
+      "bytes": 1844,
+      "sha256": "0750a0c2d746c713a26b1792df231e6685d9f928770d78a1231f46b0e7eb3a76"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/artifacts/manifest.json",
+      "bytes": 2888,
+      "sha256": "457dd6cac19d5385222016a7cc9d5da80d9f1badc004fe027c33c4f8acbf45b5"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/config.json",
+      "bytes": 821,
+      "sha256": "a4857036345ae85b06a1d4c507dfe2cc867dc78d296f058ca0158369943d09af"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/images-environment.json",
+      "bytes": 272,
+      "sha256": "680fe88074de3d87cb02c813667b84a0c32bf2534415a6cff0079b5b86f7f16a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/images-tests.json",
+      "bytes": 285,
+      "sha256": "fea718984b42ac5e79357b09fd9867bf9524e1a0228a24bfd5137f06b4e04c8e"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/lock.json",
+      "bytes": 1321,
+      "sha256": "02202a20f7a08a2941ec686898cc42d757304f84b10ff0c9530c29f442426d4f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/result.json",
+      "bytes": 4446,
+      "sha256": "36c06d0ec41d818023514457d8938a340d8159c99b8ee0a024db4784890d1d71"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/trial.log",
+      "bytes": 14662,
+      "sha256": "2869ca0adbca92209f3f2aa496fdb286a2cd7f41d4c1747f70bf0b52e6fee2bb"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/verifier/ctrf.json",
+      "bytes": 7613,
+      "sha256": "2873a29fe08f538d0aed0352fabcd8441d2c4e7ce65d3a38fc725ebdf581f16a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/verifier/test-stdout.txt",
+      "bytes": 1948,
+      "sha256": "19ff25d4a6ece50eb19958db39edeb2b0f59c306e7137f806427e5954b3212e2"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/verifier/toolkit-install.json",
+      "bytes": 19,
+      "sha256": "4cabd9d89842234f975c1b50306bd4e7a32a4114d0f8c0ce821fc6ffd4d9e665"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/mvcc-lsm-compaction__diGDadf/verifier/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__mvcc-lsm-compaction/result.json",
+      "bytes": 1138,
+      "sha256": "461dc50aebc61362517fe91575b429f645dfc2a20e700e01d15f45ed88bae61a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/config.json",
+      "bytes": 814,
+      "sha256": "f4df9931e1bc1232a344ea8c8827bca1e7f30e0780c5aa20a35dca0c84f5f53c"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/job.log",
+      "bytes": 14089,
+      "sha256": "e33114c38f56169243120b7311ceea79f32fd01117191fa3e303077c07203471"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/lock.json",
+      "bytes": 2339,
+      "sha256": "b52cdeb9e21c1c00d02530237dc32da9cafe05863e578de7f6406a6de86d9639"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/agent/footprint.json",
+      "bytes": 1127,
+      "sha256": "9a86ffb418b5532d4d0e92b12cb5b0b44a0cc2243f4878194dd110ab820de568"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/agent/python-resolution.txt",
+      "bytes": 95,
+      "sha256": "0460fc8d24a0888097f3f6fc9d7ea43c23721b23f941f4e9109dfdbaf33c2ee0"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/agent/resources.jsonl",
+      "bytes": 123791,
+      "sha256": "eab577196515a0eca6d9a1a6b68bd9424c40fb2c4bab2cac5533bfab7b83c4a8"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/agent/samizdat-drive.log",
+      "bytes": 52,
+      "sha256": "42a623756ee2e0962224277d130ff9f8ef0f93730642b8e6ba5adf80000e723d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/agent/samizdat-run.json",
+      "bytes": 6859,
+      "sha256": "30dd0c72645fbfee573808f0b905f5c027cf382b3ba31b5bb084ab70255c870d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/agent/samizdat-server.log",
+      "bytes": 1371,
+      "sha256": "46bf83eff67579f1415f82eada72db02420d6e748966a2b9e0d2c5fd84a6db74"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/agent/samizdat-transcript.json",
+      "bytes": 189003,
+      "sha256": "5b013701abe17d7bf9f3e814c7fe70d8a6c1177a59abcf62e114ac50b2306c57"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/agent/samizdat.sqlite3",
+      "bytes": 2560000,
+      "sha256": "e44e60b2cca657bb225bddd967f8bfcc6ba197a1d7fca94c059bb842a9f271be"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/agent/samizdat.sqlite3-shm",
+      "bytes": 32768,
+      "sha256": "4731dd1244ea873f29b8f5b37402d5a2a49ffe5c9e07cabc3011526b2d216d75"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/agent/samizdat.sqlite3-wal",
+      "bytes": 4132392,
+      "sha256": "bad0f073cd878d272e7513895f01ae35db2dffb0d42b1664ac7f26cc077339b8"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/agent/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/artifacts/app/src/tests/__pycache__/worker_rollout.cpython-312.pyc",
+      "bytes": 10217,
+      "sha256": "29004bc98e6c50675eeb5412154a13f9ca191459db38ecb5d20c9e94c17e24cc"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/artifacts/app/src/tests/worker_rollout.py",
+      "bytes": 5221,
+      "sha256": "d5cb30e69a658d08cd9bc98e61bb0e14f746948ba37e8e87bb1af0e6f106c3e2"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/artifacts/app/src/worker/__init__.py",
+      "bytes": 58,
+      "sha256": "63b800abbf1b909111eb7bd75d9c117c981a068f28156699752ad5f896521e0f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/artifacts/app/src/worker/__pycache__/__init__.cpython-312.pyc",
+      "bytes": 124,
+      "sha256": "5027bd1c14f5a3e5c8535cf3af48a0cb39a69dbfb44c2b0b5ea263695832e46d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/artifacts/app/src/worker/__pycache__/checkpoint.cpython-312.pyc",
+      "bytes": 7244,
+      "sha256": "6e52347077960b040d4a9b10d915a9edaa508fd0f95549928326dd9ec466ff8d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/artifacts/app/src/worker/__pycache__/config.cpython-312.pyc",
+      "bytes": 617,
+      "sha256": "01b7a368d75ac8f4cce52646ec6978d4f4a24caf429f3d9b367cfbc8ae818f85"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/artifacts/app/src/worker/__pycache__/worker.cpython-312.pyc",
+      "bytes": 11183,
+      "sha256": "d70a8974c524fb3e3f5068b5c83dfdf56c5c6cbd871fe1d83e0b9e6da671afdb"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/artifacts/app/src/worker/checkpoint.py",
+      "bytes": 4304,
+      "sha256": "9fccc68fdfb9a9af57cfd72eebc4ffaa93864954c571bb8fda6e3255c7a3c771"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/artifacts/app/src/worker/config.py",
+      "bytes": 350,
+      "sha256": "f3d12cbd9875819e42a2dae1c4fee49dd0064fbec01afc41c83d350e34e98840"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/artifacts/app/src/worker/requirements.txt",
+      "bytes": 95,
+      "sha256": "b5c784f34d35b8e47f92a6208e6e9fa7a0c46fbf8733d5d78b424b09bb37b1a1"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/artifacts/app/src/worker/worker.py",
+      "bytes": 6917,
+      "sha256": "c72de487b4e2b065a7b073d2dae1159d7f34856844339b98f3ca9fb3ca1a304a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/artifacts/manifest.json",
+      "bytes": 525,
+      "sha256": "94d9227b93a74467260933a4598e34001211470c65d7125d9de000852fbf23e7"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/artifacts/tmp/kafka-snapshot.tgz",
+      "bytes": 121330231,
+      "sha256": "f24c0cef40adc0ac3dde6741f3768e79336621e470f07942873d3a90867c594b"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/config.json",
+      "bytes": 791,
+      "sha256": "378d3548abf17f6a2fc3a9a202de0743df8dcaed5d780db8636598045adee272"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/images-environment.json",
+      "bytes": 847,
+      "sha256": "622ea6ca829d47f56985d00f32fadc9e3a4f66f54aff829f247acc42d092ad8e"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/images-tests.json",
+      "bytes": 565,
+      "sha256": "ff8da80442f79393f0aea0eb1224787c57bbdc6704b53f7e5476c9ad111fbe97"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/lock.json",
+      "bytes": 1289,
+      "sha256": "4d2eaefd923297595780246a18056b952914b34427f4614b1416bdf40a3f0d31"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/result.json",
+      "bytes": 4465,
+      "sha256": "c4da52138074bf148a7f2bc92dfc251477f3b16d6c8db4ce69f22972ce4d123e"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/trial.log",
+      "bytes": 14009,
+      "sha256": "3e008f22e66c71f14283c15a6bcb56288765caeedb9e783c8df7c7b616a65f55"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/verifier/ctrf.json",
+      "bytes": 1732,
+      "sha256": "4fbe260a0636bf70c17a74b6c08184825ae0d60fb82974fbb517d6c093dc918f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/verifier/test-stdout.txt",
+      "bytes": 4282,
+      "sha256": "aa51f28bed3162f8f5642e16436b84db57c16c980ffce5aceff910e20b47dd11"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/verifier/toolkit-install.json",
+      "bytes": 20,
+      "sha256": "c8dbd357ebe91df39e79aefbf515f46e4cd5c2e2e7e8f057dd62ac9f0f1b6177"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/payments-pipeline-fix__VDFkApx/verifier/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__payments-pipeline-fix/result.json",
+      "bytes": 1143,
+      "sha256": "2ce6b1b06ed4c5aa22aad6718bf60e2344fe6009695fc691f8679c0ca2b0a5d8"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/config.json",
+      "bytes": 860,
+      "sha256": "68226cb3c65fed193a4dfc77d590d0e7ae3866baecc6d000988ee5ae68d59c2f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/job.log",
+      "bytes": 13840,
+      "sha256": "a83e58c5304209e58f30081583dc55a4c2d0c89511265f9adc1c42fd73a4f700"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/lock.json",
+      "bytes": 2393,
+      "sha256": "99b015b065f483ebc98b8abbe17658c9958b2228acd527714db83a67e6a9220c"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/agent/footprint.json",
+      "bytes": 1127,
+      "sha256": "9a86ffb418b5532d4d0e92b12cb5b0b44a0cc2243f4878194dd110ab820de568"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/agent/python-resolution.txt",
+      "bytes": 95,
+      "sha256": "10de33b53c6bf1c4702880a5b0d67795c77c4310a67fcd11b3a1d33399a5a701"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/agent/resources.jsonl",
+      "bytes": 129103,
+      "sha256": "3b715bd74b8eccdba192b859a8eaacf34cb815b03db3d84b8ae0c8c59162133d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/agent/samizdat-drive.log",
+      "bytes": 52,
+      "sha256": "1fb8cc213ee3be267e0c0f0a42e9751d202b6839b2735869d7f050b464b28788"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/agent/samizdat-run.json",
+      "bytes": 5811,
+      "sha256": "4edd9a2a77fc27b16e00f1cb87e0b5d30ce0dfafe1e0f5aabe4d20adef3d6122"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/agent/samizdat-server.log",
+      "bytes": 1969,
+      "sha256": "2805c4e2120c6ff29ab09c06a7847ec10d03c7e00e3380b74a990e13dc80830f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/agent/samizdat-transcript.json",
+      "bytes": 74655,
+      "sha256": "887c7007c7a414b4df7a55aeef2b563a952743a024f2952410148357c479beac"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/agent/samizdat.sqlite3",
+      "bytes": 2359296,
+      "sha256": "cb6610dfeefeddd2bb9edd2653d00c0eb2c697cc8445e9d28db734f9f5ae2fbe"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/agent/samizdat.sqlite3-shm",
+      "bytes": 32768,
+      "sha256": "272f6d00c6e9ca9c4cc83fb312c9c81b8a4132a688f19c59041af9d45d9ea379"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/agent/samizdat.sqlite3-wal",
+      "bytes": 4132392,
+      "sha256": "8098103a73a125507a0284bdcbfdd67d4ae417d4c90ffa0c817c80176e569a4d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/agent/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/artifacts/app/routing_result_1.json",
+      "bytes": 1334,
+      "sha256": "aa8c238039316015944f0c68707bcc44b8dd182d163c928555fdf0f3b0431822"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/artifacts/manifest.json",
+      "bytes": 368,
+      "sha256": "e0131984b48866984f43ac7e0064f7611025dbdb675c65b5ad0416c8154941fa"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/config.json",
+      "bytes": 842,
+      "sha256": "883371d319231398e39d1505a5da14ceb0859fa8be1abf90d906d8590712a301"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/images-environment.json",
+      "bytes": 283,
+      "sha256": "b7e1338ec8fd6dfaebf6bb01c4361888924ebd8fe7b56dc600827b036936c097"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/images-tests.json",
+      "bytes": 283,
+      "sha256": "b7e1338ec8fd6dfaebf6bb01c4361888924ebd8fe7b56dc600827b036936c097"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/lock.json",
+      "bytes": 1335,
+      "sha256": "fe4a149c43e41cfce7e5191ba0dd4ad348ce7f41748cda92ec1a06fdae1710dd"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/result.json",
+      "bytes": 4503,
+      "sha256": "3c010939c524a7ed4069ebad08a009047b045313d2e8022bbe2caeab5585c471"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/trial.log",
+      "bytes": 13760,
+      "sha256": "ea4b74777110e0c200bde4b0381003d26c5704d04822753fbf0b6e0b41b56393"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/verifier/ctrf.json",
+      "bytes": 5690,
+      "sha256": "f0491e09c6d2578892459f7d84d3ba19db98d6ec690dea10d4e5c17fd4bd6180"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/verifier/test-stdout.txt",
+      "bytes": 1705,
+      "sha256": "4e9a38e58b940167f011fa237e123bf91e3f6d0fbe4d2f4186f2d60684411fd7"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/verifier/toolkit-install.json",
+      "bytes": 19,
+      "sha256": "5049e4ec0892441f96708c9fbaa9a7cb666c969b1a4e0339bf9f13ae17dcff3c"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/photonic-waveguide-routing__rwZBH4F/verifier/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__photonic-waveguide-routing/result.json",
+      "bytes": 1146,
+      "sha256": "f9a168959eea8724a8d2ade0b564e26df508d2724a55da0555fdcac5a0384897"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/config.json",
+      "bytes": 838,
+      "sha256": "d9b644e2886fd0bbb9bdccd9fbf4ac647b16f4d99be2fe5121185394530b67a5"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/job.log",
+      "bytes": 17696,
+      "sha256": "f92e5794fa66ff370adf1b3bf45f4c96a4ca8ac06111ac7a6fe92a20a04df6dd"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/lock.json",
+      "bytes": 2371,
+      "sha256": "b96472cd42a8579d7c259806b8b0dc124fe92605d6fe8b39b72141c40a535b62"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/agent/footprint.json",
+      "bytes": 1127,
+      "sha256": "9a86ffb418b5532d4d0e92b12cb5b0b44a0cc2243f4878194dd110ab820de568"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/agent/python-resolution.txt",
+      "bytes": 88,
+      "sha256": "3e29d664a887d1d462c2417f548b9571295692a6bad38515f5044952cb41d5fb"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/agent/resources.jsonl",
+      "bytes": 113521,
+      "sha256": "bf319b6df68b5ffe71ca2eb909d9a79636d684a50b3a037a8aefe8acab8a0542"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/agent/samizdat-drive.log",
+      "bytes": 52,
+      "sha256": "b9b27de315e77b4a219d989842b0f01e5a53692aec959c1cb5518f9cc2c16089"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/agent/samizdat-run.json",
+      "bytes": 25429,
+      "sha256": "fd8254efae640ffa2914b5a9df6df6e0871072b83c63e039b582fdf0b12f6732"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/agent/samizdat-server.log",
+      "bytes": 2238,
+      "sha256": "9a861489299c857fb2cc66f1964ddfc9ddc3328a7b2c16d3685dbde77416a092"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/agent/samizdat-transcript.json",
+      "bytes": 515400,
+      "sha256": "d2b84f82d62095c5daf50b37f24eb935059befd8573efb9931c77719437fbaa0"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/agent/samizdat.sqlite3",
+      "bytes": 3067904,
+      "sha256": "10280c71c8ab72c2a28bd8047069af76730f535572524bf391e3890689a43616"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/agent/samizdat.sqlite3-shm",
+      "bytes": 32768,
+      "sha256": "dca424e98f0697a59a8ecb74cb732c1810b4c161ef33dbdd3a03f185c1a72213"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/agent/samizdat.sqlite3-wal",
+      "bytes": 4132392,
+      "sha256": "ae0cff99d23afc9cf5b2bd9d7fcbf71749ab1e906b65324991a73d035d5744cd"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/agent/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/index.html",
+      "bytes": 368,
+      "sha256": "829542e81e6d36fd980d73973b7d4a173706f557e0ab00ee36dac9c65e173ffc"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/package-lock.json",
+      "bytes": 133576,
+      "sha256": "66340f1e802211c9152061e2206320a8bbe5a92edb96a66f405a5de520caa930"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/package.json",
+      "bytes": 663,
+      "sha256": "57432cb0e2b3940a313c0226fdfd36d0351279e454d4ab980da98f13815efd15"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/App.tsx",
+      "bytes": 164,
+      "sha256": "13b20e8c701a84479212c18b384dfb5f279d23960a1084063e82f6f2cbc6202a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/components/LeadForm.test.tsx",
+      "bytes": 1677,
+      "sha256": "ee240714f955f9e1ba0da8e2832aa6dce6b53beae1d0f3605786624889fe6f35"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/components/LeadForm.tsx",
+      "bytes": 2191,
+      "sha256": "3552b08452d57ca6d0497920739cacf38d5fc1760557d48ca0f1133aab008fd2"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/data/lead_input.json",
+      "bytes": 408,
+      "sha256": "9c00c3a6238836ae761d9939b6de038800f362bd084cd02e357b8d8014296616"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/lib/intake.test.ts",
+      "bytes": 3127,
+      "sha256": "4ef5bc12f07302390aff9139b9f33554dc69c75c8a63cd534f1c81a7b6ebf29e"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/lib/leadIntake.ts",
+      "bytes": 5695,
+      "sha256": "d92fe833071e99c2adfa7c84fed792ca5e89e607e2871b1c30e82b702f787826"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/lib/leadLedger.ts",
+      "bytes": 4512,
+      "sha256": "5fcf0c6b0da9d28cc46806e77b88b6966ecab7e0887e494dd19d5160783a792c"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/lib/leadOutput.ts",
+      "bytes": 5687,
+      "sha256": "3ff47c45e1d35d8cbdf92883c3c08f343c7d48099df37a9050d4bfe24207d061"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/lib/ledger.test.ts",
+      "bytes": 2759,
+      "sha256": "e21c5808677ecfef512036e65cbe32272b97e541730063a29a84a7f2ae41823c"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/lib/payload.ts",
+      "bytes": 867,
+      "sha256": "640217b4ca3f2e0965c98057725b9cd197a5810d4b70d58bd854dfdf512982da"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/lib/submission.test.ts",
+      "bytes": 5465,
+      "sha256": "5ad581ee58679bbda0f8d8868b6590a2347076f0f33e9803178925ef9bccfe0f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/lib/submitLead.ts",
+      "bytes": 1638,
+      "sha256": "e41b89c21f26b9b572264ecce629073d694d55ab026573ab86a18b76e6a47183"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/lib/tracking.ts",
+      "bytes": 251,
+      "sha256": "5ff37da4e011ffc5e567f015dfeb2255c35f9a73f65292ae3b320e8519c18490"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/lib/validation.ts",
+      "bytes": 236,
+      "sha256": "9c46d998432df675cd6145537891b9d5dcbb96533202816da75b8c185177db22"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/main.tsx",
+      "bytes": 210,
+      "sha256": "6316ca0b2b868bab15149d593f5345d72102956826372fa6cd2ddeda88738a52"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/scripts/submit.ts",
+      "bytes": 886,
+      "sha256": "8228db86a813489e186a33cea63072c17f4702592757c34ca35381599b4d993c"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/spec/business_calendar.json",
+      "bytes": 302,
+      "sha256": "8e85f0606d70bcaeac9b79122c1a5794ab5761085f785d5c928485c51ef19bc5"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/spec/lead_policy.json",
+      "bytes": 800,
+      "sha256": "1328fc8690c637bfd244c8d6e908a70efcee4e23fa35fc215154e809683eaeb5"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/src/spec/lead_schema.json",
+      "bytes": 8423,
+      "sha256": "d0a9aaf654f3d1c038cbb4cba61dc74669d738216e37a95917dca04042918049"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/tsconfig.json",
+      "bytes": 309,
+      "sha256": "f8d0e8c75c805a90a9a83af7671b7b12e1669dd2eeee363efb7f7db0b00d1529"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/app/vite.config.ts",
+      "bytes": 301,
+      "sha256": "a3366e7a3295de7b9d9305667ca7597151e5ff88c12bd214600f731939f72f51"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/artifacts/manifest.json",
+      "bytes": 1209,
+      "sha256": "9e3af49d69bb9a608c7e2632607214574cb16347f28024471f877fe128e021d5"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/config.json",
+      "bytes": 809,
+      "sha256": "228293c478a9164df20d56a1321bff220dc4d83c16a7d9198e52ec4c82e8ace3"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/images-environment.json",
+      "bytes": 284,
+      "sha256": "011e5ba507ec2d70ff4545913dca1d37148051ba0c6c1cef2a3accc92acf1de1"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/images-tests.json",
+      "bytes": 284,
+      "sha256": "011e5ba507ec2d70ff4545913dca1d37148051ba0c6c1cef2a3accc92acf1de1"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/lock.json",
+      "bytes": 1313,
+      "sha256": "12e8e2ed8c0499e27eb0dc83a723ba843156617790acc89c65d21c16a18e5ee7"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/result.json",
+      "bytes": 4418,
+      "sha256": "730a58b51922f22a03f31affa49ff39b6d80587de32337458c9109c859253fd7"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/trial.log",
+      "bytes": 17616,
+      "sha256": "d4e3b5e1c6bc66067abfe77c250e37e2675d753748bd85b213c5f03eadd2b945"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/verifier/test-stdout.txt",
+      "bytes": 1508,
+      "sha256": "887447558336c1e044f368e476b29b70c677c7c8eef8e14d661eea167f0a449e"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/verifier/toolkit-install.json",
+      "bytes": 18,
+      "sha256": "fb06ca220e6069f58dc0e03f62f8e09452f1432f9544f4b1765b004614db6770"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/react-lead-form__3RbPK4M/verifier/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__react-lead-form/result.json",
+      "bytes": 1137,
+      "sha256": "585cf274dd66af2e7cf77a8d565bc498550c4deb0d00b4caf362d181a3dd099d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/config.json",
+      "bytes": 848,
+      "sha256": "d139a1ce49477613ea61d033c37020a572dd8ae78ee2e8036f7812b14d60bfd9"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/job.log",
+      "bytes": 13764,
+      "sha256": "2558d5d84706a5af522fc5db3b3e91a1eb1180cd15a129dbca4c6badc6f73367"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/lock.json",
+      "bytes": 2381,
+      "sha256": "73b99f511c860b75bf89246abbd97a9ef9250173b84ee7e7f81bf0c9a5dae785"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/result.json",
+      "bytes": 1141,
+      "sha256": "cfba84529fa7cb9b18b917e89b54561394111cf232a97ffd3d402e0bf72d35b1"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/agent/footprint.json",
+      "bytes": 1127,
+      "sha256": "9a86ffb418b5532d4d0e92b12cb5b0b44a0cc2243f4878194dd110ab820de568"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/agent/python-resolution.txt",
+      "bytes": 95,
+      "sha256": "0460fc8d24a0888097f3f6fc9d7ea43c23721b23f941f4e9109dfdbaf33c2ee0"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/agent/resources.jsonl",
+      "bytes": 38886,
+      "sha256": "08f20ea9988ee665d70e3264a08acd2999886d7c78410a47cdc3a1173c412265"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/agent/samizdat-drive.log",
+      "bytes": 52,
+      "sha256": "67d7aa7790bcdea58201d458f56c205d4479254aa732e51df123806e4913518f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/agent/samizdat-run.json",
+      "bytes": 10761,
+      "sha256": "3f2219c46cfc5fbb7930390f509179bfb2e71cb4b609a63ec9fe8dc93a6e2e37"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/agent/samizdat-server.log",
+      "bytes": 1371,
+      "sha256": "46bf83eff67579f1415f82eada72db02420d6e748966a2b9e0d2c5fd84a6db74"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/agent/samizdat-transcript.json",
+      "bytes": 148037,
+      "sha256": "a7ada0260a1ec1319cb2789e7b6a6fc4b0fddf6700de8f688ce417cd9fe1e2b2"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/agent/samizdat.sqlite3",
+      "bytes": 2490368,
+      "sha256": "eaa1fb6f77542e5afa78a44c9460c997a4525dab5c6feaf791968e7017e516ff"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/agent/samizdat.sqlite3-shm",
+      "bytes": 32768,
+      "sha256": "1598fbad21a9ad545ff171f9e4ab02d13df9bda9b84abaab461b33ead7ffd6f9"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/agent/samizdat.sqlite3-wal",
+      "bytes": 4132392,
+      "sha256": "dfd1960aa4ed45317fdf7230c3d9a8c482252a0b6d3dad5738647be4fedaddba"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/agent/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/artifacts/app/app/DESIGN.md",
+      "bytes": 451,
+      "sha256": "b6568e4d497b4cc80abb21f4dc079c28402869d799117c39ff41a1999dff0b2a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/artifacts/app/app/__init__.py",
+      "bytes": 58,
+      "sha256": "63b800abbf1b909111eb7bd75d9c117c981a068f28156699752ad5f896521e0f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/artifacts/app/app/__pycache__/__init__.cpython-312.pyc",
+      "bytes": 117,
+      "sha256": "aeeb1895a269950b27c89ec748e6c7285a838d8331f58f2fca6ae8ae736386b4"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/artifacts/app/app/__pycache__/emitter.cpython-312.pyc",
+      "bytes": 1821,
+      "sha256": "743eb3ffe239d53dba029176f39b6c60c1c2cffba3829b44c53959068609b618"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/artifacts/app/app/__pycache__/events.cpython-312.pyc",
+      "bytes": 3084,
+      "sha256": "bf43fbd0b447acc8d5e87d416d4da41326dc917b8d58a32353c50e4f95a89eba"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/artifacts/app/app/__pycache__/gc.cpython-312.pyc",
+      "bytes": 2314,
+      "sha256": "bdc833a9c1a0d9aadd7da04b4e61ed7d588ffa7e4f8ee464bc30efedafa68b3c"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/artifacts/app/app/__pycache__/merger.cpython-312.pyc",
+      "bytes": 1821,
+      "sha256": "9dd865b0a1fe5b850c7de06a9fb5706f549a061e4e09e56b85f5683378564ec5"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/artifacts/app/app/__pycache__/sessions.cpython-312.pyc",
+      "bytes": 5347,
+      "sha256": "cf314dc44ee6b6adf2aae36559744cab5091b191833586d46418a03338dcce84"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/artifacts/app/app/__pycache__/types.cpython-312.pyc",
+      "bytes": 3967,
+      "sha256": "a8c3fcee0bd96f8ed75e8ee061962dbbbc69695f8f7f2f2d7b6e243a4f65a17f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/artifacts/app/app/emitter.py",
+      "bytes": 1318,
+      "sha256": "d47c4b1220de623dd1df798e9a4a47c498096ea45a795f08a5e8d8ac94dcc644"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/artifacts/app/app/events.py",
+      "bytes": 1551,
+      "sha256": "5afc2c00583f474e6741e575c361f5130fe5fe33db5cbe60709eca3ad64f2bb4"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/artifacts/app/app/gc.py",
+      "bytes": 1566,
+      "sha256": "674fa64c73202a31fafd32f92d9c99df3b6211ca9b9867cb0e0bf9887f71ee86"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/artifacts/app/app/merger.py",
+      "bytes": 1224,
+      "sha256": "e752971ff08bcc5bea5f37c6248e2cb99a77e578c6eb22d5ee523639211a81e7"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/artifacts/app/app/sessions.py",
+      "bytes": 3163,
+      "sha256": "dbacafc489f1311b4915421cbbc2c212442df8d13d42ead2a5b519741680f572"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/artifacts/app/app/types.py",
+      "bytes": 1683,
+      "sha256": "650194a651a37c4be79a544b7ecd79b7b319109e2f17b8dc375eb38252542392"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/artifacts/manifest.json",
+      "bytes": 338,
+      "sha256": "bedc1de996be4485d211cecca02bd686e69360af39738bc80883410c45788912"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/config.json",
+      "bytes": 824,
+      "sha256": "e9de29567de973387640bf2a83346296e7ab22953329ffe10f5ffebbb03c6cfb"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/images-environment.json",
+      "bytes": 283,
+      "sha256": "18597565447edd130f848f08cdd14156bf3c5c68588d7ccb9858c1000d95535e"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/images-tests.json",
+      "bytes": 283,
+      "sha256": "18597565447edd130f848f08cdd14156bf3c5c68588d7ccb9858c1000d95535e"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/lock.json",
+      "bytes": 1323,
+      "sha256": "d314aadcbe32089423366045ceb771b0b68eaedd82668cbc135819eb6172e3fc"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/result.json",
+      "bytes": 4456,
+      "sha256": "6c577030166502adc1424a0105756882460e38cbdbf4a7ad3443781233661fcb"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/trial.log",
+      "bytes": 13684,
+      "sha256": "1d1020f9f7b2ff030dd1d75552476200629a3e26191f5eca6e8d5130c1c9775c"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/verifier/ctrf.json",
+      "bytes": 2840,
+      "sha256": "c122e79c1a34db2447a9fcaaf52e34d245aefaa10f26a60632204bd097fd8914"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/verifier/test-stdout.txt",
+      "bytes": 991,
+      "sha256": "5f297e242cb696739193191ccf78f992afdf9d7b1dfca50d2f9d4d7e66b0edb0"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/verifier/toolkit-install.json",
+      "bytes": 19,
+      "sha256": "765335d6edeb36dba66fb1ba34a2b4ba215f294e704d4d61f08f5d408d60ff02"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__session-window-debug/session-window-debug__DqAVhac/verifier/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/config.json",
+      "bytes": 812,
+      "sha256": "ba6b916d376191e146358248b6b75ea44918d802d38275c9676be96e71761835"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/job.log",
+      "bytes": 14425,
+      "sha256": "af56c16ac891f7606af7d31f194eb35451b3ea0c21f976bebd7a94f7c0fadcd1"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/lock.json",
+      "bytes": 2337,
+      "sha256": "273d234006125745046c1614a5146150c2c6d7758e017909ef2b09d3a359e7ce"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/result.json",
+      "bytes": 1142,
+      "sha256": "223e474535ce16316b9cc4db6160b2cc7ddad4aaa16ca40ac8bdf71a7992d0ae"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/agent/footprint.json",
+      "bytes": 1127,
+      "sha256": "9a86ffb418b5532d4d0e92b12cb5b0b44a0cc2243f4878194dd110ab820de568"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/agent/python-resolution.txt",
+      "bytes": 88,
+      "sha256": "a829c416387759c488109f31f088ece1a3578925dd5d71e55812fd8d3d81d4ef"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/agent/resources.jsonl",
+      "bytes": 189940,
+      "sha256": "ecd5b926119f9df6df47a8b1282306f3735497bf427404f3d17b51864f5f1531"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/agent/samizdat-drive.log",
+      "bytes": 52,
+      "sha256": "4736c26475bd5f6868fb59ce4455fa061556bd08dbd92e111f0fd110f349ef6c"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/agent/samizdat-run.json",
+      "bytes": 12731,
+      "sha256": "2b92446e92f7720153dc239fc536d990085f03b984212e1142d67f36a61ea467"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/agent/samizdat-server.log",
+      "bytes": 1476,
+      "sha256": "32c40e87e06412283a4134055a81e65620b3c23b55011e426ce74b51310de0a0"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/agent/samizdat-transcript.json",
+      "bytes": 268666,
+      "sha256": "392c599a8aa88e1e19f57eba75328186ae7d63f2612a71e148823803e49655af"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/agent/samizdat.sqlite3",
+      "bytes": 2772992,
+      "sha256": "97bf7aa91bbab0695319c6d7365695978f767af4270d638ba3bbf046017db6f4"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/agent/samizdat.sqlite3-shm",
+      "bytes": 32768,
+      "sha256": "ec4b5c80de433c33366b1d2723ca7f475e257f4e59429cf6c3287f47de01f0ff"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/agent/samizdat.sqlite3-wal",
+      "bytes": 4132392,
+      "sha256": "e9cd1579b4ba26531ade17ef9844df4298a16c08f3fa308a24570a843cd96a9a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/agent/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/app/Makefile",
+      "bytes": 241,
+      "sha256": "ca666dad014572fe797221056f3ec00ab369bb1b348a55a6b8b4b6e06de73a71"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/app/README.md",
+      "bytes": 1222,
+      "sha256": "ead54c0afb7168f5b7691e9359cce498ac4f44e285d873b9b48a8edbe8d14fa1"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/app/fast_networkx/__init__.py",
+      "bytes": 330,
+      "sha256": "904862f91b03cfb3593e54d31cfa0b1af1beea205777c011a181e89af93508d1"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/app/fast_networkx/__pycache__/__init__.cpython-312.pyc",
+      "bytes": 445,
+      "sha256": "aec9943952a1c3c9505b0ddbb730b8b3e35728310fe392a0b04d5e342b9bfb7e"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/app/fast_networkx/__pycache__/__init__.cpython-314.pyc",
+      "bytes": 437,
+      "sha256": "fd15e4bbc91e7c3e3f858a55bed488818e2249211923f5777c8206b19c457d65"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/app/fast_networkx/__pycache__/_vf2.cpython-312.pyc",
+      "bytes": 1818,
+      "sha256": "ac4e1517b80c06ded226dec51910e477d08e7cef8c5d93f712c5cc5ed916ef89"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/app/fast_networkx/__pycache__/_vf2.cpython-314.pyc",
+      "bytes": 1656,
+      "sha256": "da30b6662b783008e70d34b882b81c150c2bae0cc34d5884d03f4bd564095fb7"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/app/fast_networkx/_native.c",
+      "bytes": 6871,
+      "sha256": "620280c4f7f5cde78885b2c89e89068c0ceeba9acb7f61d67e1e3f022418a20c"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/app/fast_networkx/_native.cpython-312-aarch64-linux-gnu.so",
+      "bytes": 70968,
+      "sha256": "408d55a925e4a64546854e997ac41c5c9badbae174007a00b2877234481aea98"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/app/fast_networkx/_vf2.py",
+      "bytes": 1437,
+      "sha256": "f1dffd6a89a8bac1f78dac4e4d0d45838a583b7975123262bb37e6a8b260d06c"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/app/tests/__pycache__/benchmark_vf2.cpython-312.pyc",
+      "bytes": 3910,
+      "sha256": "0b35927d1497058c29ab70942d9ab314a505dd62315883b65479d4cf00eeae6a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/app/tests/__pycache__/test_graph_api.cpython-312.pyc",
+      "bytes": 2610,
+      "sha256": "e99d8888daa4b1644f8ba5220368f0ed8ff26e90cb49649364e308c0df6b773d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/app/tests/__pycache__/test_graph_api.cpython-314.pyc",
+      "bytes": 2740,
+      "sha256": "b3fcf6698de82b580257709377fdeee286a71d9c7975bbcceaed5f2c9aaf51e2"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/app/tests/__pycache__/test_vf2.cpython-312.pyc",
+      "bytes": 7187,
+      "sha256": "434d5ca36506c62c41df48e3ef354992cdcb3e56a89d68f7108fe75482224a22"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/app/tests/benchmark_vf2.py",
+      "bytes": 1853,
+      "sha256": "a5181334e3c0514d506727d09a173cfcf753a2d21e30e40829d696b11ece0793"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/app/tests/test_graph_api.py",
+      "bytes": 1150,
+      "sha256": "1042ed2e648fd49230b279fc128128b7b42180cf9b9beceeb2454001ca57cd0f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/app/tests/test_vf2.py",
+      "bytes": 3233,
+      "sha256": "31f2f7ebabe4425379e15882dfaeb89071beca3f26fd8e59511855d163508b37"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/artifacts/manifest.json",
+      "bytes": 330,
+      "sha256": "1afafd686d4de2d45122d91307a9b1e2241784dd975216626329982504ac53f2"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/config.json",
+      "bytes": 788,
+      "sha256": "54402ff83806146c6acc4e2c06375a5613ceff203eb1b767f7447fe576674aae"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/images-environment.json",
+      "bytes": 272,
+      "sha256": "680fe88074de3d87cb02c813667b84a0c32bf2534415a6cff0079b5b86f7f16a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/images-tests.json",
+      "bytes": 272,
+      "sha256": "680fe88074de3d87cb02c813667b84a0c32bf2534415a6cff0079b5b86f7f16a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/lock.json",
+      "bytes": 1287,
+      "sha256": "2f72515bfd71538573670610bc48b0092190b46ce93700aa4341db02939ebed3"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/result.json",
+      "bytes": 4457,
+      "sha256": "fed594d286f8d7c411486d9b9ad9b5ed724eb860994444c29078035d4797d053"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/trial.log",
+      "bytes": 14345,
+      "sha256": "4fe2679186bf080d1ef6d6b22c39ec037c6469f3770b4e910e5b8674245a6e36"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/verifier/ctrf.json",
+      "bytes": 19580,
+      "sha256": "bdd4e9ab3b567b7952582320da268a4cea80c43115fa80111294373500b0cc53"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/verifier/test-stdout.txt",
+      "bytes": 3716,
+      "sha256": "2f3b77bc6ed1b846f305972132555e1f5055d85ec9b332b0193e317c78ccfc75"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/verifier/toolkit-install.json",
+      "bytes": 19,
+      "sha256": "9ddf6a1efb7277f3c9abda316f31374d172f1135f09df82009b2253df378d5bb"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__vf2-speedup-networkx/vf2-speedup-networkx__DN4HHQE/verifier/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/config.json",
+      "bytes": 850,
+      "sha256": "f6439e16de9ac0d4f04f1009554e461e5342b38023ca9f81216da9b740c67eb5"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/job.log",
+      "bytes": 17489,
+      "sha256": "36bd3f0a3151977a362a462e3ef82b0ffc7569fd6b66663c31c8f7205be36558"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/lock.json",
+      "bytes": 2383,
+      "sha256": "afac2717592de9919c63fb733fd8ed012850706d1a50a0d0d9a4db31ec8cae9f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/result.json",
+      "bytes": 1140,
+      "sha256": "990c8167930ce3339d26fcf206dd45b982400999034494b59d7ce7d879561c6d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/agent/footprint.json",
+      "bytes": 1127,
+      "sha256": "9a86ffb418b5532d4d0e92b12cb5b0b44a0cc2243f4878194dd110ab820de568"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/agent/python-resolution.txt",
+      "bytes": 95,
+      "sha256": "81a083dae1c15701a3741a50bd3554526b91952bf4a3d1f7df8042539601d647"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/agent/resources.jsonl",
+      "bytes": 37131,
+      "sha256": "03d8a1f9db02b9b4e6ac66a7e5a8570c4b6cc56394749cdedf1b5156854f8b37"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/agent/samizdat-drive.log",
+      "bytes": 52,
+      "sha256": "f177fcc6ea3898211c0adf73c6220196449027ba5e1c36d56f4a395fa5db0ee5"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/agent/samizdat-run.json",
+      "bytes": 12961,
+      "sha256": "7179e7c3864b63bf87e2dbb5a9eefd35f2c372e1b838befe8dd52445dd3e9d47"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/agent/samizdat-server.log",
+      "bytes": 1371,
+      "sha256": "46bf83eff67579f1415f82eada72db02420d6e748966a2b9e0d2c5fd84a6db74"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/agent/samizdat-transcript.json",
+      "bytes": 111377,
+      "sha256": "a27896dd0aaa4a9562c1734745f268f6d3e6250c8733aabfe1a9050ffa33409e"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/agent/samizdat.sqlite3",
+      "bytes": 2408448,
+      "sha256": "bac90c174f0f3a601f32bc93468446e33a47d9b9af93f3c320042038fa7e70b4"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/agent/samizdat.sqlite3-shm",
+      "bytes": 32768,
+      "sha256": "e9bc50be25d7a320df6118fc1f2d0e350bcccda9eb4f1367943f1a58003b4f9d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/agent/samizdat.sqlite3-wal",
+      "bytes": 4132392,
+      "sha256": "7a46fe1b63f72c760f999bd21f6b526807db32ed9ede8b6ed773c078097ce693"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/agent/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/.pytest_cache/.gitignore",
+      "bytes": 37,
+      "sha256": "3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/.pytest_cache/CACHEDIR.TAG",
+      "bytes": 191,
+      "sha256": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/.pytest_cache/README.md",
+      "bytes": 302,
+      "sha256": "73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/.pytest_cache/v/cache/nodeids",
+      "bytes": 520,
+      "sha256": "29cdbc072320c6256643f6f787c257c08a9eaebed1349867d59bd61a91feebc5"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/_stage_a.cpython-313.pyc",
+      "bytes": 1144,
+      "sha256": "e014cb17be98d6c1519d28c681e824f12588c3c36e5fefd1e645cc497b56a29e"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/_stage_b.cpython-313.pyc",
+      "bytes": 1116,
+      "sha256": "df150fb05a13114bc83aed6cc2bc84ec9725d02d4dcf72d8354d05c26d6fdaad"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/_stage_c.cpython-313.pyc",
+      "bytes": 991,
+      "sha256": "1b05f9079ca72ec4057bb90bab1581baf83dc0c8d3445e3adca221daaaa34cba"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/_stage_d.cpython-313.pyc",
+      "bytes": 852,
+      "sha256": "fc4905000e0b0bafc600b9bdd41047c0e81e8a4ab0d7eebc163d15479af41c7e"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/_stage_e.cpython-313.pyc",
+      "bytes": 1703,
+      "sha256": "a9f90f66d7747f514f013ab7d0a1d2f675b13a82e6001190993e7bdf28f99162"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/_stage_e.cpython-314.pyc",
+      "bytes": 1645,
+      "sha256": "39f3409d1cdc1e99c25206950b0cc7b228271ad1329ea3c7eb4929c7253e6ed9"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/app.cpython-313.pyc",
+      "bytes": 812,
+      "sha256": "dca97dc3adc0e262c248b66189856b02255bad0d889fbbcf540fb70ffa8dd54d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/app.cpython-314.pyc",
+      "bytes": 1011,
+      "sha256": "20a9907347b3a4855f911360666473311055aac4cee165f3ae38acb7e2ac9b9a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/checkpoint.cpython-313.pyc",
+      "bytes": 4081,
+      "sha256": "44cd687b747ba2f8fa7fe35716fe5a931b2679a259abfd76d1136e1e8606bc77"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/checkpoint.cpython-314.pyc",
+      "bytes": 4174,
+      "sha256": "a37dabeefd2633372883ace765464bf28d54841be9948fa1fba0c3994bf4bf17"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/config.cpython-313.pyc",
+      "bytes": 2341,
+      "sha256": "07a866c385790c78b5d9f02ce947c328049ebbc399919145c76c00bf7d5dc19a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/config.cpython-314.pyc",
+      "bytes": 2205,
+      "sha256": "6d743c89a57153565beb389f92c85149b59405182671f411b31c0c775a12f152"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/log_writer.cpython-313.pyc",
+      "bytes": 6034,
+      "sha256": "57902a998bbb615028ec3177eeca90cc3638aa3c98b39e0daa62a67996e285ff"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/log_writer.cpython-314.pyc",
+      "bytes": 5901,
+      "sha256": "f24da70f12eac493a00190cc6dd0a706b9a91e2da1218be5db3d84e6c4942596"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/metrics.cpython-313.pyc",
+      "bytes": 4240,
+      "sha256": "768dbfe454abda8d408b343ab2f1b0e88332273e48a12b92a19cb25db36f60bf"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/metrics.cpython-314.pyc",
+      "bytes": 4474,
+      "sha256": "2350e9b2e6d1633c139da1aebd36fa1ea3f0cdd625ad12248b9d0cacdc5b2cb8"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/recovery.cpython-313.pyc",
+      "bytes": 1390,
+      "sha256": "6a80838095ae2ab9226072a9506b5b1464cc381ef5c00f7c7437c2d330ff56fa"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/recovery.cpython-314.pyc",
+      "bytes": 2141,
+      "sha256": "245288bfcbd9321bc1066c776fcf91fa180c56b985dac22e789bc0f4b4772937"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/segment_manager.cpython-313.pyc",
+      "bytes": 5416,
+      "sha256": "f4284f2212afd55336e15053668e963ce757f715fe75c32e3e5191d043f44144"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/segment_manager.cpython-314.pyc",
+      "bytes": 6057,
+      "sha256": "ca0520680550bca99a51d16a2a88279248cca4e4d071b7c6570d32ceec9fbc4d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/serializer.cpython-313.pyc",
+      "bytes": 3942,
+      "sha256": "6be6c43584e221041894eb746a54f1e96dfe0ea9e2350da3f9792c8ae6d7778f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/serializer.cpython-314.pyc",
+      "bytes": 3917,
+      "sha256": "875d6ff544def1d6ea2f3e8fc40f2f98e2e6a8ce79cbe088bce6d51f15271ffd"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/wal.cpython-313.pyc",
+      "bytes": 4124,
+      "sha256": "1593086650333fcf1155cf406da88ecf94f2231ab3238b6e18661b0d1bbab027"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/wal.cpython-314.pyc",
+      "bytes": 5238,
+      "sha256": "5f0252b70e3571257ac86755981f5b63a841efcaf215e8f135342d1c79ba3fdb"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/wal_index.cpython-313.pyc",
+      "bytes": 4164,
+      "sha256": "2f5c2162d8d859c96b7db9b9bba20ae29dc6089c3c299456da47148407bf500d"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/__pycache__/wal_index.cpython-314.pyc",
+      "bytes": 4312,
+      "sha256": "7dda4c0dc473d32ff62ce7286a0a038bab86f8d2bd94ed88c90d8a007b04536c"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/_stage_a.py",
+      "bytes": 599,
+      "sha256": "f4c33460b39655002f13c5bed45f54afd26e4052751b89d17cc0897132466ff5"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/_stage_b.py",
+      "bytes": 504,
+      "sha256": "7b2a4594b6290aff81f47a65b522f3ac6fbe5bdc0fc6eb5bd3a3277a472fd078"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/_stage_c.py",
+      "bytes": 435,
+      "sha256": "c4692f6162f653fa29036d28c386d8544763220dd4a81ee92d705cc9ad9be41f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/_stage_d.py",
+      "bytes": 499,
+      "sha256": "85a5f04dab53def7c5969df97f3af1dd87bf6909db9f1f14ecb8fec954f87372"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/_stage_e.py",
+      "bytes": 1182,
+      "sha256": "5fdc1f5550bfb082053027bcb57f84022f5bda0fd1c581d54b71153d43c32401"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/app.py",
+      "bytes": 507,
+      "sha256": "392dbe188db4ecfe5c89c6d9a6d4a81e56084e80db7f0bb678111c7804db4fdd"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/checkpoint.py",
+      "bytes": 1654,
+      "sha256": "e7d4ab3aeaaa872312971e902a9b80fd38b5bbc08eacb717aaee943ff450f0e2"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/config.py",
+      "bytes": 1908,
+      "sha256": "85429dd0430288290f2adf4403df0412e99025327aabc8d35f6c39c62690e74a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/log_writer.py",
+      "bytes": 3191,
+      "sha256": "6ceb16ee5cf9d9019dcc12de9d7ff4b5c8f6c3c6515e35a3ea5e772ce4e43978"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/metrics.py",
+      "bytes": 1960,
+      "sha256": "2ee6e72e18c8581822bdb121112413ff11318d8da394959b3390ae86adddfe7a"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/recovery.py",
+      "bytes": 1477,
+      "sha256": "45438e7f504b805a5fbf29ac8148c2808394fc836830f652a76c19704c5e27fb"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/segment_manager.py",
+      "bytes": 3505,
+      "sha256": "8821aaf7d168ab83641c56b6c0163ef693086b5a6de25b3413a26661d138f53f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/serializer.py",
+      "bytes": 1983,
+      "sha256": "5bce5a1e26b9f0810835cca7f0922cd5cd12e69ac34b2274b538bbad910ec299"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/tests/__pycache__/test_wal_repair.cpython-314-pytest-9.1.1.pyc",
+      "bytes": 25745,
+      "sha256": "57679e58eb249394c0a716a314a9c97bd1714dcc6181f03467bfebdde7cdcade"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/tests/test_wal_repair.py",
+      "bytes": 6182,
+      "sha256": "321f943ad5b3da366934564b177f87785f75e86ebe759391dd2e8610dfd18022"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/wal.py",
+      "bytes": 2890,
+      "sha256": "37cc4ea4a5156f305d56f9c704eb82112363591516dcc6607ffc270b137aa0a9"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/app/wal_index.py",
+      "bytes": 1783,
+      "sha256": "38d11fbc49b3028c1b66e4bd294f333a2098e48cc8a63ee89a122f368f5c3245"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/artifacts/manifest.json",
+      "bytes": 330,
+      "sha256": "1afafd686d4de2d45122d91307a9b1e2241784dd975216626329982504ac53f2"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/config.json",
+      "bytes": 827,
+      "sha256": "4416c6afbfa93cf5aa389a7fd18b639390e0535fc30eb6f63f10b269ea33d6ef"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/images-environment.json",
+      "bytes": 286,
+      "sha256": "f2def394ceb24702ab2c55038a838e1f83b20a10e9f3e07140ddb2fa72fef089"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/images-tests.json",
+      "bytes": 286,
+      "sha256": "f2def394ceb24702ab2c55038a838e1f83b20a10e9f3e07140ddb2fa72fef089"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/lock.json",
+      "bytes": 1325,
+      "sha256": "ecb7ada5fe378f522afa8d9268620603a69a2000dce3cb4442d1d5755d9452f7"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/result.json",
+      "bytes": 4462,
+      "sha256": "4c2df0691749abe91f2ec63cb7e5c37f1912a2451d962151685bd0ac15e6bc20"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/trial.log",
+      "bytes": 17409,
+      "sha256": "c93b1e9c721f895f31f6689cc1514d0061747d239ab1fd671e0bc6f647f73811"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/verifier/ctrf.json",
+      "bytes": 31252,
+      "sha256": "642e012f3ec43e6558178e5e15cafe280dfbb7d05a72052ff7178d0b34ee8fef"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/verifier/ctrf_1.json",
+      "bytes": 31252,
+      "sha256": "1d07247ad670c8853d77977e70db4ca8a2fb48eee375db47cad2e92f83b4b049"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/verifier/ctrf_10.json",
+      "bytes": 31252,
+      "sha256": "642e012f3ec43e6558178e5e15cafe280dfbb7d05a72052ff7178d0b34ee8fef"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/verifier/ctrf_2.json",
+      "bytes": 31252,
+      "sha256": "c2189f5dae5359013a7be4399f3d7495f0db4a0c16a0640443a9a3b1234f2496"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/verifier/ctrf_3.json",
+      "bytes": 31252,
+      "sha256": "d20274a3b9957616ad5d3b12face14a4bc5cd19e3aedac4c73fe0cfbb6521392"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/verifier/ctrf_4.json",
+      "bytes": 31252,
+      "sha256": "6adcbb7064537c1a832ca3df3dea693a54a98752ec59e4c9eb8127b3ae87fa79"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/verifier/ctrf_5.json",
+      "bytes": 31252,
+      "sha256": "c0f77465a6d78132b0018be4aef4c4f18de0b41acccceee0c449eefcc0ecfc43"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/verifier/ctrf_6.json",
+      "bytes": 31252,
+      "sha256": "ff4a8bfd7f313b57080d1a16f17a5b6993702c1f6591d00ef5ebfb31ac08ea33"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/verifier/ctrf_7.json",
+      "bytes": 31252,
+      "sha256": "d8f39e14c7e546860c82328b65b2cca2689666f469d2a6ae1472de69a9ba43a1"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/verifier/ctrf_8.json",
+      "bytes": 31252,
+      "sha256": "e33d60b972d910b132fb365a2cb19639377b815539a3986ab996ae1c32f3116f"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/verifier/ctrf_9.json",
+      "bytes": 31252,
+      "sha256": "1cc69bb2bf4b19700a2d2f89d8659c5d9c931c5e1af42d79e14336cbc2c6a5a0"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/verifier/test-stdout.txt",
+      "bytes": 74813,
+      "sha256": "a0783bcd4ccdcbcec7d5de376ed23f273d0543ea8e0ce354adab01ac7eca8a2e"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/verifier/toolkit-install.json",
+      "bytes": 19,
+      "sha256": "b66d5eb615313997ee02dddbdb6a8644949f80aade7c24482eb2302018862e57"
+    },
+    {
+      "path": "jobs/samizdat-1037039/r3/samizdat__openai__wal-recovery-ordering/wal-recovery-ordering__Eo6iK7J/verifier/toolkit-inventory.json",
+      "bytes": 1519,
+      "sha256": "9c4c0f32e8a5be1edebfd8a0dee80722dfd358d9695a2ddb3a530edac4b8a987"
+    },
+    {
+      "path": "results/samizdat-1037039/r3.json",
+      "bytes": 50423,
+      "sha256": "8030dfa55f2162854990e32dea46c819da4c1740de129af7956872348ffc7d71"
+    }
+  ],
+  "seals": [
+    {
+      "round": "samizdat-1037039/r3",
+      "digest": "c50328982719c04a020e32f30ccf545c4c83e96e108a420f866a3441793ecc25"
+    }
+  ],
+  "digest": "ab47190cd55c79477976f23b38e6c0284058527702691610e6db143abe668096"
+}
