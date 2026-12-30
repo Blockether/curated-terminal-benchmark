@@ -43,6 +43,8 @@ RULES = tuple(
         r"(?i)(?:access[_-]?token|refresh[_-]?token|id[_-]?token|api[_-]?key|client[_-]?secret|password|authorization|cookie|encrypted_content|reasoning_content)[\"']?\s*[:=]\s*(?:\"[^\"\r\n]*\"|'[^'\r\n]*'|[^\s,;}]+)",
         r"(?i)https?://[^\s/:]+:[^\s/@]+@[^\s]+",
         r"(?i)/(?:Users|home)/[^/\s\"']+",
+        # The checkout in a mount table of the Podman VM, where the path starts after /Users.
+        r"/[^/\s\"']+/curated-terminal-benchmark\b",
     )
 )
 

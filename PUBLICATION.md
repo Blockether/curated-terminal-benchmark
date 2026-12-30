@@ -57,12 +57,12 @@ the selected tab (`view=round-2`) and the General or Normalized tab (`tab=normal
 
 All published trials use `openai/gpt-6.2-sol` with medium reasoning (`public_report.MODEL`).
 The publication refuses a trial of another model. The comparison selects 11 tasks for each agent
-from its own run `<agent>-<harness commit>` (`public_report.RUNS`), natively on arm64. Codex,
-OpenCode and Pi ran on `46f9b5b` (for example `codex-46f9b5b/r1` to `r5`). Samizdat runs on
-`856fa47`, after the fixes for its eval tool, its memory and its resource measurement. A Samizdat
+from its own run `<agent>-<harness commit>` (`public_report.RUNS`), natively on arm64. All agents
+have three rounds on `1037039` (for example `codex-1037039/r1` to `r3`). A Samizdat
 trial gets at least 6 GiB of memory; the other agents get the memory of the task.
-The agents ran one after the other: Codex, OpenCode, Pi, Samizdat, Kmet eval-only, then Kmet. Add an
-agent or a round to `public_report.ROUNDS` only after it is sealed. The results of the earlier model
+The agents took turns on each task, and the first agent changed from task to task. Add an
+agent or a round to `public_report.ROUNDS` only after it is sealed. The five rounds of each agent on
+`46f9b5b` and `856fa47` stay sealed in `results/`, but the page does not show them. The results of the earlier model
 (gpt-6.1-sol) are removed from `results/` and from the page. Git history keeps them.
 
 A source lists each harness commit of its agent. Each trial gets the setup of the last run record of
@@ -74,7 +74,7 @@ trial with an error, or for a trial where a lost provider response left the usag
 unrecorded (`public_report.interrupted`). The repeat must have the same task checksum, agent
 version and setup. A trial that stopped before its agent was installed has no agent version; for it,
 the task checksum and the setup must match. Other trials are not substituted.
-The repeats of Kmet ran on `19f407e`, a later commit than its first rounds. `public_report.VERIFIER_CHANGES`
+The repeats of the older Kmet rounds ran on `19f407e`, a later commit. `public_report.VERIFIER_CHANGES`
 permits this pair of commits, because the agent side is equal: three verifiers only show the reason of a
 failed test, and `wal-recovery-ordering` accepts each LSN order of concurrent writers.
 

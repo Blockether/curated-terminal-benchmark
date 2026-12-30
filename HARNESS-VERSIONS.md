@@ -1,7 +1,7 @@
 # Harness version audit
 
 Checked on 28 December 2026 against official npm metadata and GitHub releases.
-Codex, OpenCode, Pi, Kmet and Samizdat moved to their newest versions, so each of them needs new rounds. The published rounds up to this date used the pins of 1 December 2026: Codex 0.172.0, OpenCode 2.4.3, Pi 1.7.0, Kmet `ab7340a7` and Samizdat `b9a0ca0e` with Jolt v0.8.32.
+Codex, OpenCode, Pi, Kmet and Samizdat moved to their newest versions, and the published rounds use these pins since 30 December 2026. The published rounds before them used the pins of 1 December 2026: Codex 0.172.0, OpenCode 2.4.3, Pi 1.7.0, Kmet `ab7340a7` and Samizdat `b9a0ca0e` with Jolt v0.8.32.
 
 | Harness | Current pin | Latest stable | Result |
 | --- | --- | --- | --- |

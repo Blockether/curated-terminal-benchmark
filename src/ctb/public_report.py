@@ -18,32 +18,22 @@ MODEL = "openai/gpt-6.2-sol"
 #: Add a round here only after it is sealed.
 #: Each agent has its own run `<agent>-<harness commit>`. An agent joins when its rounds are sealed.
 RUNS = {
-    "codex": "46f9b5b",
-    "opencode": "46f9b5b",
-    "pi": "46f9b5b",
-    "samizdat": "856fa47",
-    "kmet": "856fa47",
-    "kmet-eval-only": "856fa47",
+    "codex": "1037039",
+    "opencode": "1037039",
+    "pi": "1037039",
+    "samizdat": "1037039",
+    "kmet": "1037039",
+    "kmet-eval-only": "1037039",
 }
-ROUNDS = {"codex": 5, "opencode": 5, "pi": 5, "samizdat": 5, "kmet": 5, "kmet-eval-only": 5}
+ROUNDS = {"codex": 3, "opencode": 3, "pi": 3, "samizdat": 3, "kmet": 3, "kmet-eval-only": 3}
 SELECTION = {
     a: tuple(f"{a}-{RUNS[a]}/r{n}" for n in range(1, k + 1)) for a, k in ROUNDS.items()
 }
 #: Trials that infrastructure interrupted, repeated alone with the same harness commit:
 #: (agent, round, task) -> the round of the repeat. The repeat must have the same setup.
 REPLACED = {
-    ("kmet", "kmet-856fa47/r1", "vf2-speedup-networkx"): "kmet-retry-856fa47/r1",
-    ("kmet", "kmet-856fa47/r2", "kv-live-surgery"): "kmet-retry-856fa47/r1",
-    ("kmet", "kmet-856fa47/r3", "react-lead-form"): "kmet-retry-856fa47/r1",
-    # The first repeat of this trial was interrupted too.
-    ("kmet", "kmet-856fa47/r5", "bun-sourcemap-leak"): "kmet-retry-856fa47/r2",
-    ("kmet-eval-only", "kmet-eval-only-856fa47/r3", "bun-sourcemap-leak"): "kmet-eval-only-retry-856fa47/r1",
-    ("kmet-eval-only", "kmet-eval-only-856fa47/r3", "html-js-filter"): "kmet-eval-only-retry-856fa47/r2",
-    ("kmet-eval-only", "kmet-eval-only-856fa47/r4", "kv-live-surgery"): "kmet-eval-only-retry-856fa47/r2",
-    ("codex", "codex-46f9b5b/r3", "mvcc-lsm-compaction"): "codex-retry-46f9b5b/r1",
-    ("codex", "codex-46f9b5b/r3", "vf2-speedup-networkx"): "codex-retry-46f9b5b/r1",
-    ("samizdat", "samizdat-856fa47/r5", "kv-live-surgery"): "samizdat-retry-856fa47/r1",
-    ("samizdat", "samizdat-856fa47/r5", "session-window-debug"): "samizdat-retry-856fa47/r1",
+    # The download of the package failed before the model started.
+    ("pi", "pi-1037039/r3", "html-js-filter"): "pi-retry-1037039/r1",
 }
 #: (commit of the round, commit of its repeat) -> the tasks whose verifier changed between them.
 #: The agent side must be the same. 19f407e gives the reason of a failed test in three verifiers and
@@ -378,6 +368,8 @@ TOOLS = frozenset(
         "complete",
         "context_edit",
         "debug",
+        "delegate",
+        "delete_file",
         "diagnosis",
         "diff",
         "difft",
@@ -391,6 +383,7 @@ TOOLS = frozenset(
         "eval",
         "events",
         "exec",
+        "execute",
         "execution",
         "experiment",
         "ext",

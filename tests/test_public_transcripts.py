@@ -63,6 +63,8 @@ class TranscriptTests(unittest.TestCase):
             "ghp_" + "A" * 40,
             "eyJabcdef.abcdefghi.signature",
             "/Users/example/task",
+            # The Podman VM mounts /Users, so its mount table shows a path without that part.
+            "1373 1382 0:41 /example/curated-terminal-benchmark/artifacts/jobs /logs rw",
             "-----BEGIN " + "PRIVATE KEY-----\nexample\n-----END PRIVATE KEY-----",
             '"encrypted_content": "opaque-data"',
         ):
