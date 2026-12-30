@@ -22,8 +22,8 @@ from pathlib import Path
 
 from blockether.vis.evals import HarborTrial, read_trial, read_trials, seal_round
 
-from ctb import arch, credentials, privacy, seal_guard, toolkit
-from ctb.agents import kmet, opencode, pi, samizdat, vis, wisp, xi
+from ctb import arch, credentials, node, privacy, seal_guard, toolkit
+from ctb.agents import codex, kmet, opencode, pi, samizdat, vis, wisp, xi
 from ctb.agents.base import EFFORT, min_token_seconds
 from ctb.matrix import (
     AGENTS,
@@ -231,8 +231,24 @@ def fetch_xi() -> Path:
     return archive
 
 
+def fetch_npm() -> list[Path]:
+    """Codex, OpenCode and Pi with their Node, so that no trial downloads them."""
+    packages = (
+        node.Package(codex.CODEX_PACKAGE, AGENTS["codex"].version, "codex"),
+        node.Package(opencode.OPENCODE_PACKAGE, opencode.OPENCODE_VERSION, "opencode"),
+        node.Package(pi.PI_PACKAGE, pi.PI_VERSION, "pi", "--ignore-scripts"),
+    )
+    if any(not package.archive().is_file() for package in packages):
+        base = download(node.URL, ARTIFACTS / node.ASSET, node.SHA256)
+        for package in packages:
+            if not package.archive().is_file():
+                node.build(base, package)
+    return [package.archive() for package in packages]
+
+
 def fetch() -> None:
-    """Get everything for arch.PLATFORM: the Python toolkit, native Vis, kmet, Wisp, Xi and Samizdat.
+    """Get everything for arch.PLATFORM: the Python toolkit, native Vis, kmet, Wisp, Xi, Samizdat,
+    and Codex, OpenCode and Pi with their Node.
 
     Vis needs the gh CLI: it gets each build of profiles.toml and builds its extensions archive.
     kmet needs Babashka >= BB_MIN on PATH or in artifacts/tools. The toolkit, the Vis extensions,
@@ -240,7 +256,7 @@ def fetch() -> None:
     """
     ARTIFACTS.mkdir(exist_ok=True)
     archives = [fetch_toolkit(), *(vis.fetch(build) for build in vis.builds())]
-    archives += [fetch_kmet(), fetch_wisp(), fetch_xi(), fetch_samizdat()]
+    archives += [fetch_kmet(), fetch_wisp(), fetch_xi(), fetch_samizdat(), *fetch_npm()]
     for archive in archives:
         print(f"{archive.name}: {archive.stat().st_size} B")
 
@@ -571,6 +587,7 @@ def pins() -> dict:
         "jolt": samizdat.JOLT_VERSION,
         "wisp": wisp.COMMIT,
         "harbor": metadata.version("harbor"),
+        "node": node.VERSION,
         "harnesses": {
             "codex": AGENTS["codex"].version,
             "opencode": opencode.OPENCODE_VERSION,

@@ -639,20 +639,12 @@ def test_opencode_data_stays_off_the_host_mounted_logs_directory():
 
 
 def test_opencode_installs_the_pinned_opencode_2_package():
-    opencode = agent(OpenCode, "openai/gpt-6.2-sol")
-    commands = []
-
-    async def fake_exec(environment, command, env=None, **kwargs):
-        commands.append(command)
-
-    opencode.ensure_system_dependencies = AsyncMock()
-    opencode.exec_as_agent = fake_exec
-    asyncio.run(opencode.install(None))
-    assert "npm i -g @opencode/cli@2.6.7 && opencode --version" in commands[0]
-    assert "opencode-ai" not in commands[0]
+    package = agent(OpenCode, "openai/gpt-6.2-sol").package()
+    assert (package.name, package.version) == ("@opencode/cli", "2.6.7")
 
 
-def test_opencode_setup_writes_its_config_and_database_without_a_login():
+def test_opencode_setup_writes_its_config_and_database_without_a_login(monkeypatch):
+    monkeypatch.setattr("ctb.node.install", AsyncMock())
     opencode = agent(OpenCode, "openai/gpt-6.2-sol")
     calls = []
 

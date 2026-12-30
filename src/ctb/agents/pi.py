@@ -10,11 +10,12 @@ from harbor.agents.model_connection import ResolvedModelConnection
 from harbor.environments.base import BaseEnvironment
 from harbor.models.agent.context import AgentContext
 
-from ctb import credentials
+from ctb import credentials, node
 from ctb.agents.base import EFFORT, agent_home, min_token_seconds, split_model, stage_files
 from ctb.resources import npm_footprint
 from ctb.toolkit import TOOLKIT, Toolkit
 
+PI_PACKAGE = "@earendil-works/pi-coding-agent"
 PI_VERSION = "1.12.0"
 AUTH = ".pi/agent/auth.json"
 
@@ -52,7 +53,7 @@ def validate_completion(text: str) -> str:
 class Pi(Toolkit, HarborPi):
     """Run the benchmark model with medium effort, the subscription login and the toolkit."""
 
-    FOOTPRINT = npm_footprint("@earendil-works/pi-coding-agent")
+    FOOTPRINT = npm_footprint(PI_PACKAGE)
     #: Tool selection passed as `--tools`; empty keeps Pi's defaults.
     TOOLS = ""
 
@@ -60,6 +61,14 @@ class Pi(Toolkit, HarborPi):
         kwargs.setdefault("reasoning_effort", EFFORT)
         super().__init__(*args, version=version or PI_VERSION, **kwargs)
         split_model(self.model_name)
+
+    def package(self) -> node.Package:
+        return node.Package(PI_PACKAGE, self._version, "pi", "--ignore-scripts")
+
+    async def install(self, environment: BaseEnvironment) -> None:
+        # Harbor's install brings curl for its downloads. The task container keeps that tool.
+        await self.ensure_system_dependencies(environment, ("curl",))
+        await node.install(self, environment, self.package())
 
     def build_cli_flags(self) -> str:
         flags = super().build_cli_flags()

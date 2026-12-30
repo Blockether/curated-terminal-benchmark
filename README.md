@@ -36,6 +36,8 @@ Every agent gets the same Python toolkit in `/installed-agent/ctb-python`:
 Each agent command adds `ctb-python/bin` to the end of `PATH`. A Python of the task image still comes first.
 The verifier gets the same toolkit at the same path and `PATH` (see below).
 
+Codex, OpenCode and Pi come from archives that `ctb fetch` builds once: the pinned Node 22 of `src/ctb/node.py` and the pinned npm package. Their setup downloads no Node and no npm package, so a lost download cannot stop a trial. The rounds on `1037039` and before still got them from the network in each trial.
+
 Vis also imports these packages in its sandbox through `VIS_PYTHON_PACKAGES`. Vis gets the `py` extension (`Blockether/vis-lang-python`), installed by `ctb fetch` with the pinned Vis build.
 Each Vis trial keeps its runtime files in `$HOME/.vis-runtime` through `VIS_RUNTIME_DIR`, away from the task workspace.
 

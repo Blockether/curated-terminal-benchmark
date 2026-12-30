@@ -10,12 +10,11 @@ from pathlib import Path
 from typing import override
 
 from harbor.agents.installed.base import NonZeroAgentExitCodeError, with_prompt_template
-from harbor.agents.installed.node_install import nvm_node_install_snippet
 from harbor.agents.installed.opencode import OpenCode as HarborOpenCode
 from harbor.environments.base import BaseEnvironment
 from harbor.models.agent.context import AgentContext
 
-from ctb import credentials, resources
+from ctb import credentials, node, resources
 from ctb.agents.base import EFFORT, VERBOSITY, min_token_seconds, split_model, stage_files
 from ctb.lines import lines
 from ctb.toolkit import Toolkit, shared_instruction
@@ -30,7 +29,7 @@ LOCAL_DATA = "/tmp/ctb-opencode"
 FINAL_GRACE_S = 120
 #: The session export under the trial's opencode log directory; it has the usage of every step.
 SESSION_FILE = "session.json"
-#: ~/.nvm is absent on musl images, where Node comes from apk.
+#: node.install writes this file. It puts Node and OpenCode on PATH.
 NVM = "[ -f ~/.nvm/nvm.sh ] && . ~/.nvm/nvm.sh; "
 #: OpenCode's database, with the login of a run, and its log.
 DATA = f"{LOCAL_DATA}/xdg-data/opencode"
@@ -192,23 +191,14 @@ class OpenCode(Toolkit, HarborOpenCode):
             },
         }
 
+    def package(self) -> node.Package:
+        return node.Package(OPENCODE_PACKAGE, self._version, "opencode")
+
     @override
     async def install(self, environment: BaseEnvironment) -> None:
         # Harbor's install runs `npm i -g opencode-ai`, which has no 2.x release.
-        await self.ensure_system_dependencies(
-            environment, ("curl", "bash", "coreutils", "nodejs", "npm")
-        )
-        await self.exec_as_agent(
-            environment,
-            command=(
-                "set -euo pipefail; "
-                "if ldd --version 2>&1 | grep -qi musl || [ -f /etc/alpine-release ]; then "
-                "node --version && npm --version; "
-                f"else {nvm_node_install_snippet()}; fi && "
-                f"npm i -g {OPENCODE_PACKAGE}@{self._version or OPENCODE_VERSION} && "
-                "opencode --version"
-            ),
-        )
+        await self.ensure_system_dependencies(environment, ("curl", "bash", "coreutils"))
+        await node.install(self, environment, self.package())
         # The timed run then does not pay for these files or for the database migrations.
         await self.exec_as_agent(environment, command=self.prepare_command(), env=self.setup_env())
 
